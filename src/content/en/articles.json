@@ -323,7 +323,8 @@
         "paragraphs": [
           "A team loses when no main brute or boss remains alive: a pet or backup with a designated master does not prolong the fight on its own. The result and replay show which team won.",
           "The engine enters overtime after 1,000 turns: at the end of a living fighter’s turn, poison can deal one quarter of maximum HP rounded up if an eligible main opponent exists. If there is no loser after 2,000 turns, generation fails rather than automatically choosing a winner.",
-          "Bare hands have base damage 5. Martial Arts can also apply to Mug in the relevant branch, but not to throws or Piledriver. A weapon can have multiple types: a label identifies the rules that check it and does not by itself guarantee a bonus."
+          "Bare hands have base damage 5. Martial Arts can also apply to Mug in the relevant branch, but not to throws or Piledriver. A weapon can have multiple types: a label identifies the rules that check it and does not by itself guarantee a bonus.",
+          "Without a weapon, hits use base damage 5; Martial Arts can improve that branch. Drawing a weapon changes active modifiers and can change your attack plan."
         ],
         "links": [
           {
@@ -337,6 +338,25 @@
           {
             "label": "Bare hands and modifiers",
             "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/utils/fight/getDamage.ts"
+          }
+        ]
+      },
+      {
+        "id": "weapon-types",
+        "title": "Six weapon types: examples",
+        "paragraphs": [
+          "These examples use tier 1 card values. One weapon can have multiple types; the label alone does not imply a bonus.",
+          "Fast: Fan has 4 damage and 0.28 tempo; sharp: Sword has 28 damage and 1.8 tempo; heavy and blunt: Hammer has 55 damage and 2.3 tempo. Long: Whip has 5 reach and 10 damage; thrown: Shuriken has 3 damage and 0.12 tempo.",
+          "For melee damage per hit, Hammer benefits more from each point of Strength than Whip. Whip offers more reach for counter checks; Shuriken normally throws and benefits from Agility in that branch. Accuracy, delay, the opponent, skills, and which weapons are actually drawn can change the decision."
+        ],
+        "links": [
+          {
+            "label": "Compare Hammer, Whip and Shuriken",
+            "href": "/en/weapons/compare/?w1=axe&t1=1&w2=whip&t2=1&w3=shuriken&t3=1"
+          },
+          {
+            "label": "Weapon catalogue",
+            "href": "/en/weapons/"
           }
         ]
       }

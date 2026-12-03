@@ -323,7 +323,8 @@
         "paragraphs": [
           "El equipo pierde cuando no queda con vida ningún bruto o jefe principal: una mascota o refuerzo cuyo maestro está indicado no prolonga por sí solo la pelea. El resultado y la repetición muestran qué equipo ganó.",
           "El motor entra en tiempo extra después de 1.000 turnos: al final del turno de un combatiente vivo puede aplicarle veneno de un cuarto de sus PV máximos, redondeado hacia arriba, si hay un rival principal elegible. Si no hay perdedor tras 2.000 turnos, la generación falla en lugar de asignar automáticamente un ganador.",
-          "Las manos descubiertas tienen daño base 5. Artes Marciales también puede aplicarse a Taza en la rama correspondiente, pero no al lanzamiento ni a Rompecuellos. Un arma puede pertenecer a varios tipos: una etiqueta identifica qué reglas la consultan, no garantiza por sí sola una bonificación."
+          "Las manos descubiertas tienen daño base 5. Artes Marciales también puede aplicarse a Taza en la rama correspondiente, pero no al lanzamiento ni a Rompecuellos. Un arma puede pertenecer a varios tipos: una etiqueta identifica qué reglas la consultan, no garantiza por sí sola una bonificación.",
+          "Sin arma, los golpes usan daño base 5; Artes Marciales puede mejorar esta rama. Sacar un arma cambia los modificadores activos y puede cambiar tu plan de ataque."
         ],
         "links": [
           {
@@ -337,6 +338,25 @@
           {
             "label": "Manos y modificadores",
             "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/utils/fight/getDamage.ts"
+          }
+        ]
+      },
+      {
+        "id": "tipos-armas",
+        "title": "Seis tipos de arma: ejemplos",
+        "paragraphs": [
+          "Estos ejemplos son de grado 1 y comparan datos de ficha. Una misma arma puede tener varios tipos; la etiqueta no implica por sí sola una bonificación.",
+          "Rápida: Abanico tiene daño 4 y tempo 0,28; afilada: Espada tiene daño 28 y tempo 1,8; pesada y contundente: Martillo tiene daño 55 y tempo 2,3. De alcance: Látigo tiene alcance 5 y daño 10; arrojadiza: Shuriken tiene daño 3 y tempo 0,12.",
+          "Para daño cuerpo a cuerpo por golpe, Martillo aprovecha más cada punto de Fuerza que Látigo. Látigo ofrece mayor alcance para la contra; Shuriken normalmente se lanza y aprovecha Agilidad en esa rama. La precisión, la demora, el rival, las habilidades y las armas que efectivamente se extraen pueden cambiar la decisión."
+        ],
+        "links": [
+          {
+            "label": "Comparar Martillo, Látigo y Shuriken",
+            "href": "/es/armas/comparar/?w1=axe&t1=1&w2=whip&t2=1&w3=shuriken&t3=1"
+          },
+          {
+            "label": "Catálogo de armas",
+            "href": "/es/armas/"
           }
         ]
       }

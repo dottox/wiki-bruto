@@ -61,33 +61,33 @@ Los conteos sirven como referencia del commit fijado. La validación del sitio d
 
 ### Armas (26)
 
-- [ ] Abanico / Fan — `fan`
-- [ ] Teclado / Keyboard — `keyboard`
-- [ ] Cuchillo / Knife — `knife`
-- [ ] Puerro / Leek — `leek`
-- [ ] Taza / Mug — `mug`
-- [ ] Sai / Sai — `sai`
-- [ ] Raqueta / Racquet — `racquet`
-- [ ] Martillo / Hammer — `axe`
-- [ ] Maza / Bumps — `bumps`
-- [ ] Mangual / Flail — `flail`
-- [ ] Sartén / Frying Pan — `fryingPan`
-- [ ] Hacha / Axe — `hatchet`
-- [ ] Hueso de Mamut / Mammoth Bone — `mammothBone`
-- [ ] Lucero del alba / Morning Star — `morningStar`
-- [ ] Trombón / Trombone — `trombone`
-- [ ] Bastón / Baton — `baton`
-- [ ] Alabarda / Halbard — `halbard`
-- [ ] Lanza / Lance — `lance`
-- [ ] Tridente / Trident — `trident`
-- [ ] Látigo / Whip — `whip`
-- [ ] Cuenco de fideos / Noodle Bowl — `noodleBowl`
-- [ ] Pajarito / Pio Pio — `piopio`
-- [ ] Shuriken / Shuriken — `shuriken`
-- [ ] Espada corta / Broadsword — `broadsword`
-- [ ] Cimitarra / Scimitar — `scimitar`
-- [ ] Espada / Sword — `sword`
-- [ ] Manos descubiertas / Bare hands — referencia adicional
+- [x] Abanico / Fan — `fan`
+- [x] Teclado / Keyboard — `keyboard`
+- [x] Cuchillo / Knife — `knife`
+- [x] Puerro / Leek — `leek`
+- [x] Taza / Mug — `mug`
+- [x] Sai / Sai — `sai`
+- [x] Raqueta / Racquet — `racquet`
+- [x] Martillo / Hammer — `axe`
+- [x] Maza / Bumps — `bumps`
+- [x] Mangual / Flail — `flail`
+- [x] Sartén / Frying Pan — `fryingPan`
+- [x] Hacha / Axe — `hatchet`
+- [x] Hueso de Mamut / Mammoth Bone — `mammothBone`
+- [x] Lucero del alba / Morning Star — `morningStar`
+- [x] Trombón / Trombone — `trombone`
+- [x] Bastón / Baton — `baton`
+- [x] Alabarda / Halbard — `halbard`
+- [x] Lanza / Lance — `lance`
+- [x] Tridente / Trident — `trident`
+- [x] Látigo / Whip — `whip`
+- [x] Cuenco de fideos / Noodle Bowl — `noodleBowl`
+- [x] Pajarito / Pio Pio — `piopio`
+- [x] Shuriken / Shuriken — `shuriken`
+- [x] Espada corta / Broadsword — `broadsword`
+- [x] Cimitarra / Scimitar — `scimitar`
+- [x] Espada / Sword — `sword`
+- [x] Manos descubiertas / Bare hands — referencia adicional
 
 ### Habilidades (55)
 

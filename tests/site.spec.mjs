@@ -120,3 +120,14 @@ test('combat guide presents damage, statuses and a complete example in both lang
     for (const section of [sample.melee, sample.ranged, sample.healing, sample.reload, sample.end]) await expect(page.locator(`${section} a[href*="fec565d6800c022e4e906255cb625603c9de4e94"]`).first()).toBeVisible();
   }
 });
+test('all weapons expose the source tiers, reach and contextual draw in both languages', async ({ page }) => {
+  const { default: weapons } = await import('../data/game/weapons.json', { with: { type: 'json' } });
+  for (const locale of ['es', 'en']) for (const weapon of weapons) {
+    await page.goto(`${base}/${locale === 'es' ? 'es/armas' : 'en/weapons'}/${weapon.localized[locale].slug}/`);
+    const table = page.locator('table').first();
+    const values = (field) => weapon[field].map((v) => new Intl.NumberFormat(locale === 'es' ? 'es-ES' : 'en-US', { maximumFractionDigits: 2 }).format(v));
+    await expect(table.getByRole('row', { name: locale === 'es' ? /^Daño base/ : /^Base damage/ }).locator('td')).toHaveText(values('damage'));
+    await expect(table.getByRole('row', { name: locale === 'es' ? /^Alcance/ : /^Reach/ }).locator('td')).toHaveText([String(weapon.reach), String(weapon.reach), String(weapon.reach)]);
+    await expect(page.getByText(locale === 'es' ? 'Ejemplo de extracción:' : 'Draw example:', { exact: false })).toBeVisible();
+  }
+});
