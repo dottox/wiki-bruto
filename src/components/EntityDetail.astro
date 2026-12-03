@@ -1,0 +1,127 @@
+---
+import { catalogRoot, sourceForEntity, ui, type Locale } from '../lib/site-data';
+const { entity, category, locale, base } = Astro.props as { entity: any; category: string; locale: Locale; base: string };
+const t = ui[locale];
+const otherLocale: Locale = locale === 'es' ? 'en' : 'es';
+const local = entity.localized?.[locale] ?? { label: entity.id };
+const alternate = entity.localized?.[otherLocale]?.label;
+const pctFields = new Set(['reversal','evasion','dexterity','block','accuracy','disarm','combo','deflect','criticalChance','criticalDamage','counter','hpMalus','armor']);
+const statNames: Record<string, Record<Locale, string>> = {
+  strength: { es: 'Fuerza', en: 'Strength' }, agility: { es: 'Agilidad', en: 'Agility' }, speed: { es: 'Velocidad', en: 'Speed' }, hp: { es: 'Puntos de vida de la mascota', en: 'Pet hit points' }, initiative: { es: 'Iniciativa', en: 'Initiative' }, damage: { es: 'Daño base', en: 'Base damage' }, tempo: { es: 'Tempo del arma', en: 'Weapon tempo' }, reversal: { es: 'Reversión', en: 'Reversal' }, evasion: { es: 'Evasión', en: 'Evasion' }, dexterity: { es: 'Destreza', en: 'Dexterity' }, block: { es: 'Bloqueo', en: 'Block' }, accuracy: { es: 'Precisión', en: 'Accuracy' }, disarm: { es: 'Desarme', en: 'Disarm' }, combo: { es: 'Combo', en: 'Combo' }, deflect: { es: 'Desvío', en: 'Deflection' }, criticalChance: { es: 'Probabilidad crítica', en: 'Critical chance' }, criticalDamage: { es: 'Daño crítico', en: 'Critical damage' }, toss: { es: 'Peso de extracción', en: 'Draw weight' }, hpMalus: { es: 'Penalización de PV del dueño', en: 'Owner HP penalty' }, counter: { es: 'Contra', en: 'Counter' }, armor: { es: 'Armadura', en: 'Armour' }, size: { es: 'Tamaño', en: 'Size' }, hitSpeed: { es: 'Velocidad de golpe', en: 'Hit speed' }, weaponGrip: { es: 'Agarre del arma', en: 'Weapon grip' }, sabotage: { es: 'Sabotaje', en: 'Sabotage' }, regeneration: { es: 'Regeneración', en: 'Regeneration' }
+};
+const typeNames: Record<string, Record<Locale, string>> = {
+  fast: { es: 'Rápida', en: 'Fast' }, sharp: { es: 'Afilada', en: 'Sharp' }, heavy: { es: 'Pesada', en: 'Heavy' }, long: { es: 'De alcance', en: 'Long' }, thrown: { es: 'Arrojadiza', en: 'Thrown' }, blunt: { es: 'Contundente', en: 'Blunt' }, booster: { es: 'Potenciador', en: 'Booster' }, passive: { es: 'Pasiva', en: 'Passive' }, super: { es: 'Especial', en: 'Super' }, talent: { es: 'Talento', en: 'Talent' }, common: { es: 'Común', en: 'Common' }, uncommon: { es: 'Poco común', en: 'Uncommon' }, rare: { es: 'Raro', en: 'Rare' }, epic: { es: 'Épico', en: 'Epic' }, legendary: { es: 'Legendario', en: 'Legendary' }
+};
+const number = (value: number) => new Intl.NumberFormat(locale === 'es' ? 'es-ES' : 'en-US', { maximumFractionDigits: 2 }).format(value);
+const signedPercent = (v: number) => v === 0 ? t.zero : `${v > 0 ? '+' : '−'}${number(Math.abs(v) * 100)}%`;
+const signed = (v: number) => v === 0 ? t.zero : `${v > 0 ? '+' : '−'}${number(Math.abs(v))}`;
+const display = (field: string, value: any) => {
+  if (value === null || value === undefined) return t.zero;
+  if (typeof value !== 'number') return String(value);
+  if (pctFields.has(field)) return signedPercent(value);
+  if (['damage','hp','strength','agility','speed','initiative','toss','odds','reach','count','reward','scale','max'].includes(field)) return number(value);
+  return signed(value);
+};
+const sourceUrl = sourceForEntity(entity);
+const path = `${base}${catalogRoot(category, locale).replace(/^\/+/, '')}/${local.slug ?? entity.id}/`;
+const types = Array.isArray(entity.types) ? entity.types : [];
+const tierFields = category === 'weapons'
+  ? ['damage','tempo','reach','toss','accuracy','dexterity','evasion','block','combo','criticalChance','criticalDamage','reversal','disarm','deflect']
+  : category === 'pets'
+    ? ['hp','strength','agility','speed','damage','initiative','hpMalus','combo','evasion','accuracy','block','counter','disarm']
+    : [];
+const tierLabel = (i: number) => locale === 'es' ? `Grado ${i + 1}` : `Tier ${i + 1}`;
+const modifierInfo: Record<string, Record<Locale, string>> = {
+  noThrows: { es: 'No se pueden lanzar armas durante esta pelea.', en: 'Weapons cannot be thrown during this fight.' }, focusOpponent: { es: 'El bruto mantiene el foco en un rival en vez de cambiar de objetivo libremente.', en: 'The brute keeps focus on an opponent instead of freely changing targets.' }, alwaysUseSupers: { es: 'Las habilidades especiales no compiten con la opción normal al decidir qué habilidad activar.', en: 'Super skills do not compete with the normal option when choosing which skill to activate.' }, drawEveryWeapon: { es: 'El bruto puede extraer sus armas sin la opción de quedarse con las manos descubiertas.', en: 'The brute draws from their weapons without the option to remain bare-handed.' }, doubleAgility: { es: 'Duplica el valor de Agilidad efectivo en este combate.', en: 'Doubles effective Agility for this fight.' }, randomSkill: { es: 'El combate usa una habilidad temporal elegida al azar.', en: 'The fight uses a randomly selected temporary skill.' }, randomWeapon: { es: 'El combate usa un arma temporal elegida al azar.', en: 'The fight uses a randomly selected temporary weapon.' }, bareHandsFirstHit: { es: 'El primer golpe se realiza con las manos descubiertas.', en: 'The first hit is made with bare hands.' }, startWithWeapon: { es: 'El bruto empieza con un arma equipada.', en: 'The brute starts with a weapon equipped.' }, chaos: { es: 'Los valores compatibles se escalan aleatoriamente para esta pelea; no todas las estadísticas cambian de la misma forma.', en: 'Eligible values are randomly scaled for this fight; not every stat changes in the same way.' }
+};
+const skillEffect = (skill: any, tier: number) => {
+  const source = skill.localized?.[locale]?.effectText || '';
+  const extra = skill.extraTierData?.[tier - 1];
+  return source
+    .replaceAll('<uses />', String(skill.uses?.[tier - 1] ?? 0))
+    .replaceAll('<stats percent />', typeof extra === 'number' ? `${number(extra * 100)}%` : '—')
+    .replaceAll('<stats minus percent />', typeof extra === 'number' ? `${number(Math.abs(extra) * 100)}%` : '—')
+    .replaceAll('<stats minus />', typeof extra === 'number' ? number(extra) : '—')
+    .replaceAll('<stats />', typeof extra === 'number' ? number(extra) : '—');
+};
+const skillModifiers = Object.entries(entity.modifiers ?? {}).flatMap(([key, value]: [string, any]) => [
+  ...(value.flat ? [{ key, type: 'flat', values: value.flat, weaponType: value.weaponType, opponent: value.opponent, details: value.details }] : []),
+  ...(value.percent ? [{ key, type: 'percent', values: value.percent, weaponType: value.weaponType, opponent: value.opponent, details: value.details }] : [])
+]);
+const ownerScales: Record<string, number> = entity.id === 'bear'
+  ? { strength: .4, agility: .1, speed: .1, hp: .4 }
+  : entity.id === 'panther'
+    ? { strength: .25, agility: .3, speed: .3, hp: .15 }
+    : { strength: .1, agility: .2, speed: .4, hp: .1 };
+const advice: Record<string, string> | null = category === 'weapons' ? (locale === 'es' ? {
+  fast: 'Considerala si querés más oportunidades de actuar y encadenar ataques. El daño por golpe puede ser menor, por lo que Fuerza y una buena probabilidad de conectar cambian cuánto rinde.', sharp: 'Puede encajar con una estrategia de golpes afilados y con habilidades que consultan ese tipo. Compará su precisión y cadencia con el daño base antes de especializarte.', heavy: 'Conviene mirar su daño base y el aporte de Fuerza por golpe. Su tempo puede ser más lento: si necesitás muchos turnos, una opción rápida puede rendir mejor.', long: 'El alcance puede habilitar ataques o respuestas a distancia. No significa que cada golpe pegue más; compará tempo, precisión y daño.', thrown: 'Al lanzarla, el término de daño usa Fuerza y Agilidad con coeficientes distintos y omite la mitigación normal por armadura. Si el combate impide lanzamientos, ese plan deja de aplicar.', blunt: 'Revisá si tus habilidades interactúan con armas contundentes. El tipo sirve como filtro de reglas; la etiqueta sola no garantiza un efecto adicional.'
+} : {
+  fast: 'Consider it if you want more opportunities to act and chain attacks. Per-hit damage may be lower, so Strength and a good chance to connect affect its value.', sharp: 'It can fit a sharp-weapon strategy and skills that check this type. Compare Accuracy and cadence with base damage before specializing.', heavy: 'Look at its base damage and Strength contribution per hit. Tempo can be slower; if you need frequent turns, a faster option may work better.', long: 'Reach can enable attacks or responses at a distance. It does not mean every hit deals more damage; compare tempo, Accuracy, and damage.', thrown: 'When thrown, damage uses Strength and Agility with different coefficients and skips ordinary armour mitigation. If a fight prevents throws, that plan no longer applies.', blunt: 'Check whether your skills interact with blunt weapons. The type filters rules; the label alone does not guarantee an extra effect.'
+}) : null;
+---
+<header class="page-heading">
+  <div class="breadcrumbs"><a href={`${base}${locale}/`}>{locale === 'es' ? 'Inicio' : 'Home'}</a><span aria-hidden="true">/</span><a href={`${base}${catalogRoot(category, locale).replace(/^\/+/, '')}/`}>{category === 'weapons' ? t.weapons : category === 'skills' ? t.skills : category === 'pets' ? t.pets : category === 'modifiers' ? (locale === 'es' ? 'Modificadores' : 'Modifiers') : category === 'bosses' ? (locale === 'es' ? 'Jefes de clan' : 'Clan bosses') : category === 'inventory' ? (locale === 'es' ? 'Inventario' : 'Inventory') : t.catalog}</a><span aria-hidden="true">/</span><span aria-current="page">{local.label}</span></div>
+  <p class="eyebrow">{category === 'weapons' ? t.weapons : category === 'skills' ? t.skills : category === 'pets' ? t.pets : category === 'modifiers' ? (locale === 'es' ? 'Modificador de combate' : 'Fight modifier') : category === 'bosses' ? (locale === 'es' ? 'Jefe de clan' : 'Clan boss') : category === 'inventory' ? (locale === 'es' ? 'Objeto de inventario' : 'Inventory item') : category === 'achievements' ? (locale === 'es' ? 'Logro' : 'Achievement') : t.catalog}</p>
+  <h1>{local.label}</h1>
+  {alternate && alternate !== local.label && <p class="muted alias-line">{t.aliases}: <span lang={otherLocale}>{alternate}</span></p>}
+  {entity.localized?.[locale]?.description && <p class="lead">{entity.localized[locale].description}</p>}
+  <div class="inline-links"><a class="button-secondary" href={`${base}${catalogRoot(category, locale).replace(/^\/+/, '')}/`}>{locale === 'es' ? 'Volver al índice' : 'Back to index'}</a>{category === 'weapons' && <a class="button-secondary" href={`${base}${locale === 'es' ? 'es/armas/comparar' : 'en/weapons/compare'}/`}>{t.compare}</a>}</div>
+</header>
+<article class="entity-content" data-pagefind-body data-pagefind-meta={`title:${local.label}`}>
+  {(category === 'weapons' || category === 'pets') && <section class="section-block">
+    <div class="section-heading-row"><div><p class="section-eyebrow">{t.tierValues}</p><h2>{locale === 'es' ? 'Cómo leer la ficha' : 'How to read the card'}</h2></div></div>
+    {category === 'weapons' && <p class="muted">{t.baseDamage} {t.tempoNote} {t.oddsNote}</p>}
+    {category === 'pets' && <p class="muted">{locale === 'es' ? 'Fuerza, Agilidad, Velocidad y PV de la mascota escalan con los valores efectivos de su dueño; otros modificadores se leen como datos de la mascota.' : 'Pet Strength, Agility, Speed, and HP scale with their owner’s effective values; other modifiers are read as pet values.'}</p>}
+    <div class="data-table-wrap"><table class="data-table"><thead><tr><th scope="col">{t.stat}</th>{[1,2,3].map((tier) => <th scope="col">{tierLabel(tier - 1)}</th>)}</tr></thead><tbody>
+      {tierFields.map((field) => <tr><th scope="row">{statNames[field]?.[locale] ?? field}</th>{[0,1,2].map((i) => <td class="numeric">{Array.isArray(entity[field]) ? display(field, entity[field][i]) : i === 0 ? display(field, entity[field]) : t.zero}</td>)}</tr>)}
+    </tbody></table></div>
+  </section>}
+
+  {category === 'weapons' && <>
+    <section class="section-block content-card"><p class="section-eyebrow">{t.effect}</p><h2>{locale === 'es' ? 'Cuándo elegirla' : 'When to choose it'}</h2>
+      <ul class="tag-list">{types.map((type: string) => <li class="tag">{typeNames[type]?.[locale] ?? type}</li>)}</ul>
+      <p>{advice?.[types.find((type: string) => advice[type]) ?? ''] ?? (locale === 'es' ? 'Compará sus valores por grado con la acción que querés mejorar.' : 'Compare its tier values with the action you want to improve.')}</p>
+      <p>{locale === 'es' ? `En grado 1 hace ${entity.damage[0]} de daño base, tiene alcance ${entity.reach} y peso de extracción ${entity.toss[0]}.` : `At tier 1 it has ${entity.damage[0]} base damage, reach ${entity.reach}, and draw weight ${entity.toss[0]}.`}</p>
+      <p class="muted">{locale === 'es' ? 'El peso de extracción compite con el peso de las otras armas que lleva el bruto y con la opción de manos descubiertas. No es un porcentaje fijo de extracción.' : 'Draw weight competes with the weights of the brute’s other weapons and the bare-hands option. It is not a fixed draw percentage.'}</p>
+    </section>
+    <section class="section-block content-card"><p class="section-eyebrow">{locale === 'es' ? 'Relaciones' : 'Related mechanics'}</p><h2>{locale === 'es' ? 'Qué cambia su rendimiento' : 'What changes its performance'}</h2>
+      <ul><li><a href={`${base}${locale === 'es' ? 'es/atributos/fuerza' : 'en/stats/strength'}/`}>{t.strength}</a>: {locale === 'es' ? 'añade más daño cuerpo a cuerpo cuanto más alto es el daño base del arma.' : 'adds more melee damage as weapon base damage rises.'}</li><li><a href={`${base}${locale === 'es' ? 'es/atributos/agilidad' : 'en/stats/agility'}/`}>{t.agility}</a>: {locale === 'es' ? 'afecta evasión, combo y daño al lanzarla.' : 'affects Evasion, combos, and damage when thrown.'}</li><li><a href={`${base}${locale === 'es' ? 'es/atributos/destreza' : 'en/stats/dexterity'}/`}>{t.dexterity}</a>: {locale === 'es' ? 'la Destreza del arma afecta la tirada de evasión del rival.' : 'weapon Dexterity affects the opponent’s evasion check.'}</li></ul>
+      <a class="button-secondary" href={`${base}${locale === 'es' ? 'es/armas/comparar' : 'en/weapons/compare'}/`}>{t.compare}</a>
+    </section>
+  </>}
+
+  {category === 'skills' && <>
+    {entity.localized?.[locale]?.effectText && <section class="section-block content-card"><p class="section-eyebrow">{t.effect}</p><h2>{locale === 'es' ? 'Qué cambia en el combate' : 'What changes in combat'}</h2>
+      {[1,2,3].map((tier) => <p><strong>{tierLabel(tier - 1)}: </strong>{skillEffect(entity, tier)}</p>)}
+      {entity.localized[locale].description && <p class="muted"><strong>{t.gameDescription}: </strong>{entity.localized[locale].description}</p>}
+    </section>}
+    <section class="section-block content-card"><p class="section-eyebrow">{t.category}</p><h2>{typeNames[entity.type]?.[locale] ?? entity.type}</h2>
+      <dl class="detail-list"><div><dt>{t.uses}</dt><dd>{entity.uses ? entity.uses.map((n: number) => number(n)).join(' / ') : (locale === 'es' ? 'No aplica' : 'Not applicable')}</dd></div><div><dt>{t.reload}</dt><dd>{entity.canReload ? t.yes : t.no}</dd></div><div><dt>{t.odds}</dt><dd>{number(entity.odds)} <span class="muted">{t.oddsNote}</span></dd></div>{entity.toss && <div><dt>{locale === 'es' ? 'Peso al elegir una habilidad especial' : 'Weight when a super skill is selected'}</dt><dd>{entity.toss.map((n: number) => number(n)).join(' / ')} <span class="muted">{locale === 'es' ? 'Compite con otras habilidades especiales disponibles.' : 'Competes with other available super skills.'}</span></dd></div>}</dl>
+    </section>
+    {skillModifiers.length > 0 && <section class="section-block"><div class="section-heading-row"><div><p class="section-eyebrow">{t.tierValues}</p><h2>{t.modifiers}</h2></div></div>
+      <div class="data-table-wrap"><table class="data-table"><thead><tr><th scope="col">{t.stat}</th>{[1,2,3].map((tier) => <th scope="col">{tierLabel(tier - 1)}</th>)}</tr></thead><tbody>
+      {skillModifiers.map((row) => <tr><th scope="row">{statNames[row.key]?.[locale] ?? row.key}</th>{row.values.map((v: number) => <td class="numeric">{row.type === 'percent' ? signedPercent(v) : signed(v)}{row.weaponType && <span class="table-context"> · {typeNames[row.weaponType]?.[locale] ?? row.weaponType}</span>}{row.opponent && <span class="table-context"> · {locale === 'es' ? 'rival' : 'opponent'}</span>}</td>)}</tr>)}
+      {entity.extraTierData && <tr><th scope="row">{locale === 'es' ? 'Dato adicional por grado' : 'Additional tier value'}</th>{entity.extraTierData.map((v: number) => <td class="numeric">{number(v)}</td>)}</tr>}
+      </tbody></table></div>
+      <p class="muted">{locale === 'es' ? 'Los cambios de la tabla son modificadores declarados; la condición de activación y el objetivo se explican en el efecto de arriba o en las reglas enlazadas.' : 'The table lists declared modifiers; activation conditions and targets are explained in the effect above or the linked rules.'}</p>
+    </section>}
+    {skillModifiers.length === 0 && !entity.localized?.[locale]?.effectText && <aside class="note"><h3>{locale === 'es' ? 'Efecto condicional' : 'Conditional effect'}</h3><p>{locale === 'es' ? 'Esta habilidad se resuelve por una regla del combate en lugar de modificadores numéricos generales. La descripción del juego y el archivo de activación en la fuente describen el efecto.' : 'This skill is resolved by a combat rule rather than general numeric modifiers. The game description and activation source describe its effect.'}</p></aside>}
+    <p class="muted">{locale === 'es' ? 'Para elegirla, compará su acción o modificación con el arma y el objetivo que esperás encontrar; la categoría por sí sola no garantiza una activación.' : 'When choosing it, compare its action or modifier with the weapon and target you expect to face; its category alone does not guarantee activation.'}</p>
+  </>}
+
+  {category === 'pets' && <section class="section-block content-card"><p class="section-eyebrow">{locale === 'es' ? 'Relación con el dueño' : 'Owner interaction'}</p><h2>{locale === 'es' ? 'El bruto también influye' : 'The brute also matters'}</h2>
+    <p>{locale === 'es' ? `En cada grado, los valores efectivos de Fuerza, Agilidad, Velocidad y PV de esta mascota suman una fracción de los valores efectivos de su dueño, redondeada hacia arriba. Esta mascota escala: Fuerza ${number(ownerScales.strength * 100)}%, Agilidad ${number(ownerScales.agility * 100)}%, Velocidad ${number(ownerScales.speed * 100)}% y PV ${number(ownerScales.hp * 100)}%.` : `At each tier, this pet’s effective Strength, Agility, Speed, and HP add a fraction of its owner’s effective values, rounded up. This pet scales: Strength ${number(ownerScales.strength * 100)}%, Agility ${number(ownerScales.agility * 100)}%, Speed ${number(ownerScales.speed * 100)}%, and HP ${number(ownerScales.hp * 100)}%.`}</p>
+    <p>{locale === 'es' ? `La penalización de PV de esta ficha es ${number((entity.hpMalus?.[0] ?? 0) * 100)}% para el dueño. Los perros comparten fórmula de escalado, pero el juego limita qué compañero puede aparecer según los perros ya obtenidos.` : `This card’s owner HP penalty is ${number((entity.hpMalus?.[0] ?? 0) * 100)}%. Dogs share the scaling formula, but the game limits which companion can appear based on dogs already obtained.`}</p>
+    <a class="button-secondary" href={`${base}${locale === 'es' ? 'es/atributos/agilidad' : 'en/stats/agility'}/`}>{locale === 'es' ? 'Cómo funcionan los atributos' : 'How stats work'}</a>
+  </section>}
+
+  {category === 'modifiers' && <section class="section-block content-card"><p class="section-eyebrow">{t.effect}</p><h2>{locale === 'es' ? 'Efecto en la pelea' : 'Fight effect'}</h2><p>{modifierInfo[entity.id]?.[locale] ?? entity.localized?.[locale]?.description}</p><p class="muted">{entity.localized?.[locale]?.description}</p><p class="muted">{locale === 'es' ? 'El peso indica la selección relativa del modificador diario; el efecto se aplica solo en las modalidades que reciben ese modificador.' : 'The weight indicates relative daily-modifier selection; the effect applies only in modes that receive the modifier.'}</p></section>}
+
+  {category === 'bosses' && <section class="section-block content-card"><p class="section-eyebrow">{locale === 'es' ? 'Datos del jefe' : 'Boss data'}</p><h2>{locale === 'es' ? 'Valores declarados' : 'Declared values'}</h2><dl class="detail-list">{['base','scale','initiative','strength','agility','speed','hp','counter','combo','block','evasion','accuracy','disarm','damage','reach','count','reward','odds'].map((key) => <div><dt>{statNames[key]?.[locale] ?? key}</dt><dd>{Array.isArray(entity[key]) ? entity[key].map((v: number) => display(key, v)).join(' / ') : display(key, entity[key])}</dd></div>)}</dl><p class="muted">{locale === 'es' ? 'Estos valores identifican la configuración del jefe; el acceso, los intentos y el premio dependen de la actividad de clan.' : 'These values identify the boss configuration; access, attempts, and rewards depend on the clan activity.'}</p></section>}
+
+  {category === 'inventory' && <section class="section-block content-card"><p class="section-eyebrow">{locale === 'es' ? 'Uso del objeto' : 'Item use'}</p><h2>{locale === 'es' ? 'Antes de activarlo' : 'Before using it'}</h2><p>{locale === 'es' ? 'Consultá Inventario y la actividad asociada para confirmar el requisito, el coste, el alcance sobre cuenta o bruto y si el objeto se consume. La lista de objetos declarados no garantiza que haya unidades en tu cuenta.' : 'Check Inventory and the related activity to confirm requirements, cost, account or brute scope, and whether the item is consumed. A declared item entry does not guarantee that your account has one.'}</p><a class="button-secondary" href={`${base}${locale === 'es' ? 'es/inventario/guia' : 'en/inventory/guide'}/`}>{locale === 'es' ? 'Guía de inventario' : 'Inventory guide'}</a></section>}
+
+  {category === 'achievements' && <section class="section-block content-card"><p class="section-eyebrow">{locale === 'es' ? 'Condición y títulos' : 'Condition and titles'}</p><h2>{locale === 'es' ? 'Requisitos registrados' : 'Recorded requirements'}</h2><dl class="detail-list"><div><dt>{locale === 'es' ? 'Rareza' : 'Rarity'}</dt><dd>{typeNames[entity.rarety]?.[locale] ?? entity.rarety}</dd></div>{entity.max != null && <div><dt>{locale === 'es' ? 'Umbral registrado' : 'Recorded threshold'}</dt><dd>{number(entity.max)}</dd></div>}<div><dt>{locale === 'es' ? 'Una vez por combate' : 'Once per fight'}</dt><dd>{entity.onePerFight ? t.yes : t.no}</dd></div><div><dt>{locale === 'es' ? 'Título por bruto' : 'Brute-specific title'}</dt><dd>{entity.perBrute ? t.yes : t.no}</dd></div><div><dt>{locale === 'es' ? 'Umbrales de títulos' : 'Title thresholds'}</dt><dd>{entity.titleRequirements?.join(' · ') || (locale === 'es' ? 'Se determina por rareza' : 'Determined by rarity')}</dd></div></dl><a class="button-secondary" href={`${base}${locale === 'es' ? 'es/titulos' : 'en/titles'}/`}>{locale === 'es' ? 'Guía de títulos' : 'Title guide'}</a></section>}
+
+  <section class="source-card"><h2>{t.source}</h2><p><a href={sourceUrl} rel="external">{entity.source?.file ?? 'EternalTwin source'} · {entity.source?.symbol ?? entity.id}</a></p><p class="muted">{t.reviewed}: <code>{entity.source?.commit ?? 'fec565d6800c022e4e906255cb625603c9de4e94'}</code></p></section>
+</article>

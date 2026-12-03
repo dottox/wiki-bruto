@@ -1,0 +1,232 @@
+[
+  {
+    "id": "noThrows",
+    "odds": 1,
+    "localized": {
+      "es": {
+        "label": "Manos pegajosas",
+        "alias": "noThrows",
+        "description": "¿Quién ha pegado esas armas? Ya no puedes lanzar tus armas."
+      },
+      "en": {
+        "label": "Sticky hands",
+        "alias": "noThrows",
+        "description": "Who superglued those weapons ?! You can't throw your weapons anymore."
+      }
+    },
+    "source": {
+      "file": "core/src/constants.ts",
+      "symbol": "DailyModifierOdds",
+      "line": 124,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/constants.ts"
+    }
+  },
+  {
+    "id": "focusOpponent",
+    "odds": 1,
+    "localized": {
+      "es": {
+        "label": "Enfoque",
+        "alias": "focusOpponent",
+        "description": "Nunca has perdido duelo de miradas. Siempre atacarás a tu oponente principal."
+      },
+      "en": {
+        "label": "Focus",
+        "alias": "focusOpponent",
+        "description": "You never lost a staring battle. You will always focus your main opponent."
+      }
+    },
+    "source": {
+      "file": "core/src/constants.ts",
+      "symbol": "DailyModifierOdds",
+      "line": 124,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/constants.ts"
+    }
+  },
+  {
+    "id": "alwaysUseSupers",
+    "odds": 1,
+    "localized": {
+      "es": {
+        "label": "Poder ilimitado",
+        "alias": "alwaysUseSupers",
+        "description": "Invertiste mucho tiempo mejorando tus habilidades, sería una pena no usarlas. Siempre usarás tus habilidades disponibles."
+      },
+      "en": {
+        "label": "Unlimited power",
+        "alias": "alwaysUseSupers",
+        "description": "You spent time learning those skills, it would be a shame not to use them. You will always use your available skills."
+      }
+    },
+    "source": {
+      "file": "core/src/constants.ts",
+      "symbol": "DailyModifierOdds",
+      "line": 124,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/constants.ts"
+    }
+  },
+  {
+    "id": "drawEveryWeapon",
+    "odds": 1,
+    "localized": {
+      "es": {
+        "label": "Suministros inagotables",
+        "alias": "drawEveryWeapon",
+        "description": "Tu desenfunde es extremadamente rápido. Siempre sacarás un arma si hay alguna disponible."
+      },
+      "en": {
+        "label": "Endless supplies",
+        "alias": "drawEveryWeapon",
+        "description": "Your pullout game is extremely strong. You will always draw a weapon if one is available."
+      }
+    },
+    "source": {
+      "file": "core/src/constants.ts",
+      "symbol": "DailyModifierOdds",
+      "line": 124,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/constants.ts"
+    }
+  },
+  {
+    "id": "doubleAgility",
+    "odds": 1,
+    "localized": {
+      "es": {
+        "label": "Baja Gravedad",
+        "alias": "doubleAgility",
+        "description": "Te sientes más ligero de lo habitual. Tu agilidad se duplica."
+      },
+      "en": {
+        "label": "Low Gravity",
+        "alias": "doubleAgility",
+        "description": "You feel lighter than usual today. Your agility is doubled."
+      }
+    },
+    "source": {
+      "file": "core/src/constants.ts",
+      "symbol": "DailyModifierOdds",
+      "line": 124,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/constants.ts"
+    }
+  },
+  {
+    "id": "randomSkill",
+    "odds": 1,
+    "localized": {
+      "es": {
+        "label": "Habilidad de la suerte",
+        "alias": "randomSkill",
+        "description": "Has visto tantos combates que puedes aprender una nueva habilidad. Obtienes una habilidad aleatoria durante el día."
+      },
+      "en": {
+        "label": "Lucky skill",
+        "alias": "randomSkill",
+        "description": "You watched so many fights that you can managed to learn a new skill. You gain a random skill for the day."
+      }
+    },
+    "source": {
+      "file": "core/src/constants.ts",
+      "symbol": "DailyModifierOdds",
+      "line": 124,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/constants.ts"
+    }
+  },
+  {
+    "id": "randomWeapon",
+    "odds": 1,
+    "localized": {
+      "es": {
+        "label": "Arma de la suerte",
+        "alias": "randomWeapon",
+        "description": "Has encontrado un arma en el suelo. Ganas un arma aleatoria durante el día."
+      },
+      "en": {
+        "label": "Lucky weapon",
+        "alias": "randomWeapon",
+        "description": "You found a weapon on the ground. You gain a random weapon for the day."
+      }
+    },
+    "source": {
+      "file": "core/src/constants.ts",
+      "symbol": "DailyModifierOdds",
+      "line": 124,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/constants.ts"
+    }
+  },
+  {
+    "id": "bareHandsFirstHit",
+    "odds": 1,
+    "localized": {
+      "es": {
+        "label": "Combate Honorable",
+        "alias": "bareHandsFirstHit",
+        "description": "Un verdadero caballero saluda a su enemigo con sus puños. No sacarás ningún arma hasta que golpees a tu oponente con tus manos."
+      },
+      "en": {
+        "label": "Honorable Combat",
+        "alias": "bareHandsFirstHit",
+        "description": "A true gentleman greets their enemy with their fists. You will not draw a weapon until you hit your opponent with your bare hands."
+      }
+    },
+    "source": {
+      "file": "core/src/constants.ts",
+      "symbol": "DailyModifierOdds",
+      "line": 124,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/constants.ts"
+    }
+  },
+  {
+    "id": "startWithWeapon",
+    "odds": 1,
+    "localized": {
+      "es": {
+        "label": "Armado y Preparado",
+        "alias": "startWithWeapon",
+        "description": "No hay tiempo para bromear, ¡es hora de luchar! Empezarás el combate con un arma en las manos."
+      },
+      "en": {
+        "label": "Armed and Ready",
+        "alias": "startWithWeapon",
+        "description": "No time for pleasantries, it's time to fight! You will start the fight with a weapon already drawn."
+      }
+    },
+    "source": {
+      "file": "core/src/constants.ts",
+      "symbol": "DailyModifierOdds",
+      "line": 124,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/constants.ts"
+    }
+  },
+  {
+    "id": "chaos",
+    "odds": 0,
+    "localized": {
+      "es": {
+        "label": "Caos controlado",
+        "alias": "chaos",
+        "description": "Hoy todo parece extraño. Todas las estadísticas se han vuelto aleatorias."
+      },
+      "en": {
+        "label": "Controlled Chaos",
+        "alias": "chaos",
+        "description": "Everything seems weird today. All stats are randomized."
+      }
+    },
+    "source": {
+      "file": "core/src/constants.ts",
+      "symbol": "DailyModifierOdds",
+      "line": 124,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/constants.ts"
+    }
+  }
+]

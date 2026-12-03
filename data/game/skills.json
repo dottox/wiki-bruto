@@ -1,0 +1,2421 @@
+[
+  {
+    "id": "herculeanStrength",
+    "name": "herculeanStrength",
+    "odds": 60,
+    "type": "booster",
+    "canReload": false,
+    "modifiers": {
+      "strength": {
+        "flat": [
+          3,
+          5,
+          7
+        ],
+        "percent": [
+          0.5,
+          0.6,
+          0.7
+        ]
+      }
+    },
+    "extraTierData": null,
+    "localized": {
+      "es": {
+        "label": "Fuerza de Hércules",
+        "alias": "herculeanStrength",
+        "slug": "fuerza-de-hercules",
+        "description": "¡Eres capaz de desplazar montañas con tu fuerza! Pero de momento nada de eso... ¡tienes un adversario que destrozar!",
+        "effectText": ""
+      },
+      "en": {
+        "label": "Herculean Strength",
+        "alias": "herculeanStrength",
+        "slug": "herculean-strength",
+        "description": "You're strong enough to move mountains, but first you must defeat your opponent.",
+        "effectText": ""
+      }
+    },
+    "source": {
+      "file": "core/src/brute/skills.ts",
+      "symbol": "skills",
+      "line": 222,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/skills.ts"
+    }
+  },
+  {
+    "id": "felineAgility",
+    "name": "felineAgility",
+    "odds": 60,
+    "type": "booster",
+    "canReload": false,
+    "modifiers": {
+      "agility": {
+        "flat": [
+          3,
+          5,
+          7
+        ],
+        "percent": [
+          0.5,
+          0.6,
+          0.7
+        ]
+      }
+    },
+    "extraTierData": null,
+    "localized": {
+      "es": {
+        "label": "Agilidad felina",
+        "alias": "felineAgility",
+        "slug": "agilidad-felina",
+        "description": "No tienes una bola de lana para entretenerte, pero siempre puedes ir a dar golpecitos al Bruto de enfrente.",
+        "effectText": ""
+      },
+      "en": {
+        "label": "Feline Agility",
+        "alias": "felineAgility",
+        "slug": "feline-agility",
+        "description": "You don't even have a ball of string to play with, but you can always thump an opponent.",
+        "effectText": ""
+      }
+    },
+    "source": {
+      "file": "core/src/brute/skills.ts",
+      "symbol": "skills",
+      "line": 222,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/skills.ts"
+    }
+  },
+  {
+    "id": "lightningBolt",
+    "name": "lightningBolt",
+    "odds": 60,
+    "type": "booster",
+    "canReload": false,
+    "modifiers": {
+      "speed": {
+        "flat": [
+          3,
+          5,
+          7
+        ],
+        "percent": [
+          0.5,
+          0.6,
+          0.7
+        ]
+      }
+    },
+    "extraTierData": null,
+    "localized": {
+      "es": {
+        "label": "Golpe del rayo",
+        "alias": "lightningBolt",
+        "slug": "golpe-del-rayo",
+        "description": "Eres más rápido que tu propia sombra para dar golpes y muerdes más rápido que tu adversario.",
+        "effectText": ""
+      },
+      "en": {
+        "label": "Lightning Bolt",
+        "alias": "lightningBolt",
+        "slug": "lightning-bolt",
+        "description": "You strike faster than your shadow and bite harder than your opponents",
+        "effectText": ""
+      }
+    },
+    "source": {
+      "file": "core/src/brute/skills.ts",
+      "symbol": "skills",
+      "line": 222,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/skills.ts"
+    }
+  },
+  {
+    "id": "vitality",
+    "name": "vitality",
+    "odds": 60,
+    "type": "booster",
+    "canReload": false,
+    "modifiers": {
+      "hp": {
+        "flat": [
+          18,
+          30,
+          42
+        ],
+        "percent": [
+          0.5,
+          0.6,
+          0.7
+        ]
+      }
+    },
+    "extraTierData": null,
+    "localized": {
+      "es": {
+        "label": "Vitalidad",
+        "alias": "vitality",
+        "slug": "vitalidad",
+        "description": "¡Tu esperanza de vida ha aumentado! Ahora podrás resistir más tiempo en pie frente a tu adversario.",
+        "effectText": ""
+      },
+      "en": {
+        "label": "Vitality",
+        "alias": "vitality",
+        "slug": "vitality",
+        "description": "Your life expectancy has increased! You'll now be able to fight for longer in the arena.",
+        "effectText": ""
+      }
+    },
+    "source": {
+      "file": "core/src/brute/skills.ts",
+      "symbol": "skills",
+      "line": 222,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/skills.ts"
+    }
+  },
+  {
+    "id": "immortality",
+    "name": "immortality",
+    "odds": 0.14,
+    "type": "booster",
+    "canReload": false,
+    "modifiers": {
+      "hp": {
+        "percent": [
+          2.5,
+          3,
+          3.5
+        ]
+      },
+      "strength": {
+        "percent": [
+          -0.25,
+          -0.25,
+          -0.25
+        ]
+      },
+      "agility": {
+        "percent": [
+          -0.25,
+          -0.25,
+          -0.25
+        ]
+      },
+      "speed": {
+        "percent": [
+          -0.25,
+          -0.25,
+          -0.25
+        ]
+      }
+    },
+    "extraTierData": null,
+    "localized": {
+      "es": {
+        "label": "Inmortalidad",
+        "alias": "immortality",
+        "slug": "inmortalidad",
+        "description": "¡Tu salud ha aumentado drásticamente! ¡Haces que sea realmente difícil para tus oponentes matarte!",
+        "effectText": ""
+      },
+      "en": {
+        "label": "Immortality",
+        "alias": "immortality",
+        "slug": "immortality",
+        "description": "Your health has increases dramatically! You make it really hard for your opponents to kill you!",
+        "effectText": ""
+      }
+    },
+    "source": {
+      "file": "core/src/brute/skills.ts",
+      "symbol": "skills",
+      "line": 222,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/skills.ts"
+    }
+  },
+  {
+    "id": "reconnaissance",
+    "name": "reconnaissance",
+    "odds": 1,
+    "type": "booster",
+    "canReload": false,
+    "modifiers": {
+      "initiative": {
+        "flat": [
+          -200,
+          -200,
+          -200
+        ]
+      },
+      "speed": {
+        "flat": [
+          5,
+          10,
+          15
+        ],
+        "percent": [
+          1.5,
+          2,
+          2.5
+        ]
+      },
+      "criticalDamage": {
+        "percent": [
+          0.5,
+          0.6,
+          0.7
+        ]
+      }
+    },
+    "extraTierData": null,
+    "localized": {
+      "es": {
+        "label": "Reconocimiento",
+        "alias": "reconnaissance",
+        "slug": "reconocimiento",
+        "description": "Te tomas tu tiempo para analizar las debilidades de tu oponente, por lo que una vez que comienzas a combatir, nada te detendrá.",
+        "effectText": ""
+      },
+      "en": {
+        "label": "Reconnaissance",
+        "alias": "reconnaissance",
+        "slug": "reconnaissance",
+        "description": "You're prepared to take your time in order to analyse your opponent's weaknesses, but once you start fighting, nothing will stop you.",
+        "effectText": ""
+      }
+    },
+    "source": {
+      "file": "core/src/brute/skills.ts",
+      "symbol": "skills",
+      "line": 222,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/skills.ts"
+    }
+  },
+  {
+    "id": "deity",
+    "name": "deity",
+    "odds": 2,
+    "type": "booster",
+    "canReload": false,
+    "modifiers": {
+      "size": {
+        "percent": [
+          0.5,
+          0.5,
+          0.5
+        ]
+      },
+      "hp": {
+        "percent": [
+          1,
+          1.25,
+          1.5
+        ]
+      },
+      "strength": {
+        "percent": [
+          1,
+          1.25,
+          1.5
+        ]
+      },
+      "reversal": {
+        "percent": [
+          0.4,
+          0.5,
+          0.6
+        ]
+      },
+      "agility": {
+        "percent": [
+          -1,
+          -1,
+          -1
+        ]
+      },
+      "speed": {
+        "percent": [
+          -1,
+          -1,
+          -1
+        ]
+      },
+      "dexterity": {
+        "percent": [
+          -1,
+          -1,
+          -1
+        ]
+      },
+      "evasion": {
+        "percent": [
+          -1,
+          -1,
+          -1
+        ]
+      },
+      "initiative": {
+        "flat": [
+          -200,
+          -200,
+          -200
+        ]
+      }
+    },
+    "extraTierData": null,
+    "localized": {
+      "es": {
+        "label": "Deidad",
+        "alias": "deity",
+        "slug": "deidad",
+        "description": "Potencia ilimitada. Capacidad limitada.",
+        "effectText": ""
+      },
+      "en": {
+        "label": "Deity",
+        "alias": "deity",
+        "slug": "deity",
+        "description": "Unlimited power. Limited jogging capacity.",
+        "effectText": ""
+      }
+    },
+    "source": {
+      "file": "core/src/brute/skills.ts",
+      "symbol": "skills",
+      "line": 222,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/skills.ts"
+    }
+  },
+  {
+    "id": "weaponsMaster",
+    "name": "weaponsMaster",
+    "odds": 10,
+    "type": "passive",
+    "canReload": false,
+    "modifiers": {
+      "damage": {
+        "percent": [
+          0.5,
+          0.75,
+          1
+        ],
+        "weaponType": "sharp"
+      }
+    },
+    "extraTierData": null,
+    "localized": {
+      "es": {
+        "label": "Maestro de Armas",
+        "alias": "weaponsMaster",
+        "slug": "maestro-de-armas",
+        "description": "Te has vuelto un individuo muy peligroso gracias a tu maestría en el arma blanca.",
+        "effectText": "La habilidad Espía no puede intercambiar tus armas afiladas."
+      },
+      "en": {
+        "label": "Weapons Master",
+        "alias": "weaponsMaster",
+        "slug": "weapons-master",
+        "description": "After having mastered all edged weapons, you're a much bigger threat to your opponents.",
+        "effectText": "The Spy can't swap your sharp weapons."
+      }
+    },
+    "source": {
+      "file": "core/src/brute/skills.ts",
+      "symbol": "skills",
+      "line": 222,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/skills.ts"
+    }
+  },
+  {
+    "id": "martialArts",
+    "name": "martialArts",
+    "odds": 10,
+    "type": "passive",
+    "canReload": false,
+    "modifiers": {
+      "damage": {
+        "percent": [
+          1,
+          1.5,
+          2
+        ],
+        "weaponType": null
+      }
+    },
+    "extraTierData": null,
+    "localized": {
+      "es": {
+        "label": "Artes Marciales",
+        "alias": "martialArts",
+        "slug": "artes-marciales",
+        "description": "¡Las clases de Chuck Norris han dado sus frutos! Ya puedes poner los pies donde quieras... y a menudo en la cara.",
+        "effectText": ""
+      },
+      "en": {
+        "label": "Martial Arts",
+        "alias": "martialArts",
+        "slug": "martial-arts",
+        "description": "The Chuck Norris course you took has really paid off! Now you can walk wherever you want... and more often than not it'll be all over your opponent's ugly face!",
+        "effectText": ""
+      }
+    },
+    "source": {
+      "file": "core/src/brute/skills.ts",
+      "symbol": "skills",
+      "line": 222,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/skills.ts"
+    }
+  },
+  {
+    "id": "sixthSense",
+    "name": "sixthSense",
+    "odds": 20,
+    "type": "passive",
+    "canReload": false,
+    "modifiers": {
+      "counter": {
+        "percent": [
+          0.1,
+          0.15,
+          0.2
+        ]
+      }
+    },
+    "extraTierData": null,
+    "localized": {
+      "es": {
+        "label": "6º sentido",
+        "alias": "sixthSense",
+        "slug": "6o-sentido",
+        "description": "¡Tu vigilancia de águila te permite anticipar las triquiñuelas de tu adversario y golpear antes que él!",
+        "effectText": ""
+      },
+      "en": {
+        "label": "Sixth Sense",
+        "alias": "sixthSense",
+        "slug": "sixth-sense",
+        "description": "Your eagle-eyed vigilance allows you to anticipate when your opponents are sneaking up on you. Now when you attack they won't know what hit them.",
+        "effectText": ""
+      }
+    },
+    "source": {
+      "file": "core/src/brute/skills.ts",
+      "symbol": "skills",
+      "line": 222,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/skills.ts"
+    }
+  },
+  {
+    "id": "hostility",
+    "name": "hostility",
+    "odds": 4,
+    "type": "passive",
+    "canReload": false,
+    "modifiers": {
+      "reversal": {
+        "percent": [
+          0.3,
+          0.35,
+          0.4
+        ]
+      }
+    },
+    "extraTierData": null,
+    "localized": {
+      "es": {
+        "label": "Pugnaz",
+        "alias": "hostility",
+        "slug": "pugnaz",
+        "description": "Después de todo, no eres tan ingrato en la arena... ¡Cuando te golpean respondes enseguida y sin costo alguno!",
+        "effectText": ""
+      },
+      "en": {
+        "label": "Hostility",
+        "alias": "hostility",
+        "slug": "hostility",
+        "description": "You're very polite when you're fighting in the arena. Whenever one of your opponents attacks you, you return the favor......for free!",
+        "effectText": ""
+      }
+    },
+    "source": {
+      "file": "core/src/brute/skills.ts",
+      "symbol": "skills",
+      "line": 222,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/skills.ts"
+    }
+  },
+  {
+    "id": "fistsOfFury",
+    "name": "fistsOfFury",
+    "odds": 10,
+    "type": "passive",
+    "canReload": false,
+    "modifiers": {
+      "combo": {
+        "percent": [
+          0.2,
+          0.3,
+          0.4
+        ]
+      }
+    },
+    "extraTierData": null,
+    "localized": {
+      "es": {
+        "label": "Tornado de golpes",
+        "alias": "fistsOfFury",
+        "slug": "tornado-de-golpes",
+        "description": "... y golpeas, golpeas, golpeas. Simplemente eres así, ¡no es sino tu forma de amar! Despierta en ti un auténtico tornado de amor incomprendido.",
+        "effectText": ""
+      },
+      "en": {
+        "label": "Fists of Fury",
+        "alias": "fistsOfFury",
+        "slug": "fists-of-fury",
+        "description": "...and you scratch, claw, bite, that's just your little way of showing love! You're a mad torrent of misdirected love!",
+        "effectText": ""
+      }
+    },
+    "source": {
+      "file": "core/src/brute/skills.ts",
+      "symbol": "skills",
+      "line": 222,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/skills.ts"
+    }
+  },
+  {
+    "id": "shield",
+    "name": "shield",
+    "odds": 10,
+    "type": "passive",
+    "canReload": false,
+    "modifiers": {
+      "block": {
+        "percent": [
+          0.45,
+          0.5,
+          0.55
+        ]
+      },
+      "damage": {
+        "percent": [
+          -0.25,
+          -0.25,
+          -0.25
+        ]
+      }
+    },
+    "extraTierData": null,
+    "localized": {
+      "es": {
+        "label": "Escudo",
+        "alias": "shield",
+        "slug": "escudo",
+        "description": "Un escudo. Para parar los golpes... a veces.",
+        "effectText": ""
+      },
+      "en": {
+        "label": "Shield",
+        "alias": "shield",
+        "slug": "shield",
+        "description": "A shield. To stop the blows...well, some of them at least.",
+        "effectText": ""
+      }
+    },
+    "source": {
+      "file": "core/src/brute/skills.ts",
+      "symbol": "skills",
+      "line": 222,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/skills.ts"
+    }
+  },
+  {
+    "id": "armor",
+    "name": "armor",
+    "odds": 4,
+    "type": "passive",
+    "canReload": false,
+    "modifiers": {
+      "armor": {
+        "percent": [
+          0.25,
+          0.3,
+          0.35
+        ]
+      },
+      "speed": {
+        "percent": [
+          -0.15,
+          -0.15,
+          -0.15
+        ]
+      }
+    },
+    "extraTierData": null,
+    "localized": {
+      "es": {
+        "label": "Armadura",
+        "alias": "armor",
+        "slug": "armadura",
+        "description": "Esto es una armadura. Es una cosa que te pones encima de la camiseta para no mancharla. También sirve para resitir los ataques.",
+        "effectText": ""
+      },
+      "en": {
+        "label": "Armor",
+        "alias": "armor",
+        "slug": "armor",
+        "description": "What's this? It's a coat of armour. The idea is that you put it on over your t-shirt so it doesn't get dirty. It also helps to protect you from your opponent's blows",
+        "effectText": ""
+      }
+    },
+    "source": {
+      "file": "core/src/brute/skills.ts",
+      "symbol": "skills",
+      "line": 222,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/skills.ts"
+    }
+  },
+  {
+    "id": "toughenedSkin",
+    "name": "toughenedSkin",
+    "odds": 30,
+    "type": "passive",
+    "canReload": false,
+    "modifiers": {
+      "armor": {
+        "percent": [
+          0.1,
+          0.15,
+          0.2
+        ]
+      }
+    },
+    "extraTierData": null,
+    "localized": {
+      "es": {
+        "label": "Piel reforzada",
+        "alias": "toughenedSkin",
+        "slug": "piel-reforzada",
+        "description": "A base de recibir golpes uno acaba evolucionando. Tu Bruto posee ahora una piel más resistente.",
+        "effectText": ""
+      },
+      "en": {
+        "label": "Toughened Skin",
+        "alias": "toughenedSkin",
+        "slug": "toughened-skin",
+        "description": "All the knocks you've taken up until now have actually helped you to develop. Your Brute is now much tougher and has a much thicker skin.",
+        "effectText": ""
+      }
+    },
+    "source": {
+      "file": "core/src/brute/skills.ts",
+      "symbol": "skills",
+      "line": 222,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/skills.ts"
+    }
+  },
+  {
+    "id": "untouchable",
+    "name": "untouchable",
+    "odds": 1,
+    "type": "passive",
+    "canReload": false,
+    "modifiers": {
+      "evasion": {
+        "percent": [
+          0.3,
+          0.4,
+          0.5
+        ]
+      }
+    },
+    "extraTierData": null,
+    "localized": {
+      "es": {
+        "label": "Intocable",
+        "alias": "untouchable",
+        "slug": "intocable",
+        "description": "Evitas los golpes fácilmente. Es muy molesto. Sobre todo para tu enemigo.",
+        "effectText": ""
+      },
+      "en": {
+        "label": "Untouchable",
+        "alias": "untouchable",
+        "slug": "untouchable",
+        "description": "You can now avoid attacks much more easily. This is really annoying..........but only for your opponents!",
+        "effectText": ""
+      }
+    },
+    "source": {
+      "file": "core/src/brute/skills.ts",
+      "symbol": "skills",
+      "line": 222,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/skills.ts"
+    }
+  },
+  {
+    "id": "sabotage",
+    "name": "sabotage",
+    "odds": 3,
+    "type": "passive",
+    "canReload": false,
+    "modifiers": {
+      "sabotage": {
+        "percent": [
+          0.5,
+          0.75,
+          0.9
+        ]
+      }
+    },
+    "extraTierData": null,
+    "localized": {
+      "es": {
+        "label": "Vandalismo",
+        "alias": "sabotage",
+        "slug": "vandalismo",
+        "description": "Algunos Brutos vandalizan las calles, pero tú prefieres vandalizar a tus adversarios. Cada golpe puede destruir una de sus armas.",
+        "effectText": ""
+      },
+      "en": {
+        "label": "Sabotage",
+        "alias": "sabotage",
+        "slug": "sabotage",
+        "description": "Some Brutes choose to vandalize the streets, but you prefer to vandalize your opponents! Each blow can destroy one of your opponent's weapons.",
+        "effectText": ""
+      }
+    },
+    "source": {
+      "file": "core/src/brute/skills.ts",
+      "symbol": "skills",
+      "line": 222,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/skills.ts"
+    }
+  },
+  {
+    "id": "shock",
+    "name": "shock",
+    "odds": 4,
+    "type": "passive",
+    "canReload": false,
+    "modifiers": {
+      "disarm": {
+        "percent": [
+          0.5,
+          0.6,
+          0.7
+        ]
+      }
+    },
+    "extraTierData": null,
+    "localized": {
+      "es": {
+        "label": "Choque",
+        "alias": "shock",
+        "slug": "choque",
+        "description": "Tu ataque pilla por sorpresa a tu oponente y hace que se le caiga el arma. ¡Ahora puedes enseñársela a tus amigos!",
+        "effectText": ""
+      },
+      "en": {
+        "label": "Shock",
+        "alias": "shock",
+        "slug": "shock",
+        "description": "Your attack takes your opponent by surprise and they drop their weapon. Now you can show it off you your friends!",
+        "effectText": ""
+      }
+    },
+    "source": {
+      "file": "core/src/brute/skills.ts",
+      "symbol": "skills",
+      "line": 222,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/skills.ts"
+    }
+  },
+  {
+    "id": "bodybuilder",
+    "name": "bodybuilder",
+    "odds": 5,
+    "type": "passive",
+    "canReload": false,
+    "modifiers": {
+      "hitSpeed": {
+        "percent": [
+          0.4,
+          0.5,
+          0.6
+        ],
+        "weaponType": "heavy"
+      },
+      "dexterity": {
+        "percent": [
+          0.1,
+          0.15,
+          0.2
+        ],
+        "weaponType": "heavy"
+      }
+    },
+    "extraTierData": null,
+    "localized": {
+      "es": {
+        "label": "Culturista",
+        "alias": "bodybuilder",
+        "slug": "culturista",
+        "description": "Manipulas las armas pesadas más fácilmente gracias a tus brazos de gimnasio. Eres el Conan de la maza.",
+        "effectText": ""
+      },
+      "en": {
+        "label": "Bodybuilder",
+        "alias": "bodybuilder",
+        "slug": "bodybuilder",
+        "description": "Thanks to your huge biceps you can now use heavy weapons. Bravo Mr Muscle!",
+        "effectText": ""
+      }
+    },
+    "source": {
+      "file": "core/src/brute/skills.ts",
+      "symbol": "skills",
+      "line": 222,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/skills.ts"
+    }
+  },
+  {
+    "id": "relentless",
+    "name": "relentless",
+    "odds": 4,
+    "type": "passive",
+    "canReload": false,
+    "modifiers": {
+      "accuracy": {
+        "percent": [
+          0.3,
+          0.4,
+          0.5
+        ]
+      }
+    },
+    "extraTierData": null,
+    "localized": {
+      "es": {
+        "label": "Implacable",
+        "alias": "relentless",
+        "slug": "implacable",
+        "description": "Cuando repartes tortas, éstas siempre llegan a su destino y nadie puede pararlas. ¡Ya puede ir preparándose tu enemigo!",
+        "effectText": ""
+      },
+      "en": {
+        "label": "Relentless",
+        "alias": "relentless",
+        "slug": "relentless",
+        "description": "When you attack, you're always on target. Nobody can stop you. Most certainly not your opponent!",
+        "effectText": ""
+      }
+    },
+    "source": {
+      "file": "core/src/brute/skills.ts",
+      "symbol": "skills",
+      "line": 222,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/skills.ts"
+    }
+  },
+  {
+    "id": "survival",
+    "name": "survival",
+    "odds": 4,
+    "type": "passive",
+    "canReload": false,
+    "modifiers": {
+      "block": {
+        "percent": [
+          0.2,
+          0.3,
+          0.4
+        ],
+        "details": "atOneHp"
+      },
+      "evasion": {
+        "percent": [
+          0.2,
+          0.3,
+          0.4
+        ],
+        "details": "atOneHp"
+      }
+    },
+    "extraTierData": null,
+    "localized": {
+      "es": {
+        "label": "Supervivencia",
+        "alias": "survival",
+        "slug": "supervivencia",
+        "description": "Los años de lucha te han vuelto casi invencible. Los golpes mortales te dejan en 1 punto de vida en lugar de dejarte KO.",
+        "effectText": "Resiste el primer golpe mortal del combate con 1PV en vez de fallecer."
+      },
+      "en": {
+        "label": "Survival",
+        "alias": "survival",
+        "slug": "survival",
+        "description": "Years of fighting have made you invincible. Mortal blows have gained you 1 life point instead of knocking you out.",
+        "effectText": "The first blow that would kill you leaves you with 1HP instead."
+      }
+    },
+    "source": {
+      "file": "core/src/brute/skills.ts",
+      "symbol": "skills",
+      "line": 222,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/skills.ts"
+    }
+  },
+  {
+    "id": "leadSkeleton",
+    "name": "leadSkeleton",
+    "odds": 4,
+    "type": "passive",
+    "canReload": false,
+    "modifiers": {
+      "armor": {
+        "percent": [
+          0.15,
+          0.25,
+          0.35
+        ]
+      },
+      "damage": {
+        "percent": [
+          -0.15,
+          -0.2,
+          -0.25
+        ],
+        "weaponType": "blunt",
+        "opponent": true
+      },
+      "evasion": {
+        "percent": [
+          -0.15,
+          -0.15,
+          -0.15
+        ]
+      }
+    },
+    "extraTierData": null,
+    "localized": {
+      "es": {
+        "label": "Esqueleto de plomo",
+        "alias": "leadSkeleton",
+        "slug": "esqueleto-de-plomo",
+        "description": "Aunque es extremadamente pesado, un esqueleto de plomo es indispensable para reducir considerablemente el daño recibido, especialmente el de armas contundentes.",
+        "effectText": ""
+      },
+      "en": {
+        "label": "Lead Skeleton",
+        "alias": "leadSkeleton",
+        "slug": "lead-skeleton",
+        "description": "Although it's extremely heavy, a lead skeleton is essential as it considerably reduces damage, especially from blunt weapons.",
+        "effectText": ""
+      }
+    },
+    "source": {
+      "file": "core/src/brute/skills.ts",
+      "symbol": "skills",
+      "line": 222,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/skills.ts"
+    }
+  },
+  {
+    "id": "balletShoes",
+    "name": "balletShoes",
+    "odds": 4,
+    "type": "passive",
+    "canReload": false,
+    "modifiers": {
+      "evasion": {
+        "percent": [
+          0.1,
+          0.15,
+          0.2
+        ]
+      }
+    },
+    "extraTierData": null,
+    "localized": {
+      "es": {
+        "label": "Bailarín",
+        "alias": "balletShoes",
+        "slug": "bailarin",
+        "description": "¡Has dominado el baile del cisne para que tu oponente no te pueda alcanzar, a menos que lo haya dominado también!",
+        "effectText": "El primer golpe de cada combate es automáticamente evitado"
+      },
+      "en": {
+        "label": "Ballet Shoes",
+        "alias": "balletShoes",
+        "slug": "ballet-shoes",
+        "description": "You've mastered the swan dance making it impossible for your opponent to reach you, as long as they hasn't mastered it too!",
+        "effectText": "The first blow of each fight will be automatically avoided"
+      }
+    },
+    "source": {
+      "file": "core/src/brute/skills.ts",
+      "symbol": "skills",
+      "line": 222,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/skills.ts"
+    }
+  },
+  {
+    "id": "determination",
+    "name": "determination",
+    "odds": 4,
+    "type": "passive",
+    "canReload": false,
+    "modifiers": {},
+    "extraTierData": [
+      0.6,
+      0.7,
+      0.8
+    ],
+    "localized": {
+      "es": {
+        "label": "Determinación",
+        "alias": "determination",
+        "slug": "determinacion",
+        "description": "¡Nada puede pararte! Cada derrota te hace más fuerte, si uno de tus golpes falla, ¡golpeas inmediatamente de nuevo!",
+        "effectText": "Si el golpe de tu Bruto no daña al oponente, tiene <stats percent /> de probabilidades de lanzar otro ataque."
+      },
+      "en": {
+        "label": "Determination",
+        "alias": "determination",
+        "slug": "determination",
+        "description": "Nothing can stop you! Each defeat makes you stronger, if one of your blows fails to land, you immediately strike again!",
+        "effectText": "If your blow does not hurt your opponent, there is a <stats percent /> chance of your Brute launching another attack."
+      }
+    },
+    "source": {
+      "file": "core/src/brute/skills.ts",
+      "symbol": "skills",
+      "line": 222,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/skills.ts"
+    }
+  },
+  {
+    "id": "firstStrike",
+    "name": "firstStrike",
+    "odds": 8,
+    "type": "passive",
+    "canReload": false,
+    "modifiers": {
+      "initiative": {
+        "flat": [
+          200,
+          300,
+          400
+        ]
+      }
+    },
+    "extraTierData": null,
+    "localized": {
+      "es": {
+        "label": "Sangre caliente",
+        "alias": "firstStrike",
+        "slug": "sangre-caliente",
+        "description": "Tus oponentes parece que entran lentos a la arena, pero ese no es tu estilo. Al comienzo de un combate, ¡siempre atacas primero!",
+        "effectText": ""
+      },
+      "en": {
+        "label": "First Strike",
+        "alias": "firstStrike",
+        "slug": "first-strike",
+        "description": "Your opponents enter the arena slowly, but you prefer to get stuck in straight away! You're always the first to attack!",
+        "effectText": ""
+      }
+    },
+    "source": {
+      "file": "core/src/brute/skills.ts",
+      "symbol": "skills",
+      "line": 222,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/skills.ts"
+    }
+  },
+  {
+    "id": "resistant",
+    "name": "resistant",
+    "odds": 3,
+    "type": "passive",
+    "canReload": false,
+    "modifiers": {},
+    "extraTierData": [
+      0.25,
+      0.2,
+      0.17
+    ],
+    "localized": {
+      "es": {
+        "label": "Resistente",
+        "alias": "resistant",
+        "slug": "resistente",
+        "description": "Tus oponentes necesitan una infinidad de golpes para noquearte. Se necesitan al menos 5 golpes antes de sentir algo.",
+        "effectText": "Cada golpe de tus oponentes reduce tu vida como máximo un <stats percent />"
+      },
+      "en": {
+        "label": "Resistant",
+        "alias": "resistant",
+        "slug": "resistant",
+        "description": "It takes your opponents endless blows to knock you out. It takes at least 5 blows before you feel anything",
+        "effectText": "Opponent's blows can only decrease your health bar by <stats percent />."
+      }
+    },
+    "source": {
+      "file": "core/src/brute/skills.ts",
+      "symbol": "skills",
+      "line": 222,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/skills.ts"
+    }
+  },
+  {
+    "id": "counterAttack",
+    "name": "counterAttack",
+    "odds": 10,
+    "type": "passive",
+    "canReload": false,
+    "modifiers": {
+      "block": {
+        "percent": [
+          0.1,
+          0.15,
+          0.2
+        ]
+      },
+      "reversal": {
+        "percent": [
+          0.9,
+          0.95,
+          0.99
+        ],
+        "details": "afterBlock"
+      }
+    },
+    "extraTierData": null,
+    "localized": {
+      "es": {
+        "label": "Contra-ataque",
+        "alias": "counterAttack",
+        "slug": "contra-ataque",
+        "description": "¿Intentaron golpearte? ¡Eso no se puede quedar así! Por cada golpe evitado, respondes al instante.",
+        "effectText": ""
+      },
+      "en": {
+        "label": "Counter Attack",
+        "alias": "counterAttack",
+        "slug": "counter-attack",
+        "description": "What's the best form of attack? Defense of course! You'll immediately strike back after blocking your opponent's blow.",
+        "effectText": ""
+      }
+    },
+    "source": {
+      "file": "core/src/brute/skills.ts",
+      "symbol": "skills",
+      "line": 222,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/skills.ts"
+    }
+  },
+  {
+    "id": "ironHead",
+    "name": "ironHead",
+    "odds": 4,
+    "type": "passive",
+    "canReload": false,
+    "modifiers": {},
+    "extraTierData": [
+      0.4,
+      0.5,
+      0.6
+    ],
+    "localized": {
+      "es": {
+        "label": "Cabeza de acero",
+        "alias": "ironHead",
+        "slug": "cabeza-de-acero",
+        "description": "Tu cabeza es más dura que tu armadura, ¡tanto que quizás tu oponente pierda su arma si te alcanza!",
+        "effectText": "Por cada ataque dirigido a ti, tu oponente tendrá <stats percent /> de probabilidades de perder su arma."
+      },
+      "en": {
+        "label": "Iron Head",
+        "alias": "ironHead",
+        "slug": "iron-head",
+        "description": "Your opponent will be damaged by their own blows!",
+        "effectText": "For each attack targeted at you, your opponent will have a <stats percent /> chance of losing their weapon."
+      }
+    },
+    "source": {
+      "file": "core/src/brute/skills.ts",
+      "symbol": "skills",
+      "line": 222,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/skills.ts"
+    }
+  },
+  {
+    "id": "thief",
+    "name": "thief",
+    "odds": 2.5,
+    "type": "super",
+    "toss": [
+      8,
+      10,
+      12
+    ],
+    "uses": [
+      2,
+      3,
+      4
+    ],
+    "canReload": true,
+    "modifiers": {},
+    "extraTierData": null,
+    "localized": {
+      "es": {
+        "label": "Ladrón",
+        "alias": "thief",
+        "slug": "ladron",
+        "description": "Esta habilidad te permite robar discretamente el arma de tu oponente y usarla contra él.",
+        "effectText": "Acción x<uses /> Tu bruto roba el arma equipada de tu oponente"
+      },
+      "en": {
+        "label": "Thief",
+        "alias": "thief",
+        "slug": "thief",
+        "description": "This skill allows you to discreetly steal your opponent's weapon and then use it against them.",
+        "effectText": "Action x<uses /> Your brute picks up their opponent's weapon"
+      }
+    },
+    "source": {
+      "file": "core/src/brute/skills.ts",
+      "symbol": "skills",
+      "line": 222,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/skills.ts"
+    }
+  },
+  {
+    "id": "fierceBrute",
+    "name": "fierceBrute",
+    "odds": 20,
+    "type": "super",
+    "toss": [
+      5,
+      8,
+      11
+    ],
+    "uses": [
+      1,
+      2,
+      3
+    ],
+    "canReload": true,
+    "modifiers": {
+      "criticalChance": {
+        "percent": [
+          0.1,
+          0.2,
+          0.3
+        ]
+      }
+    },
+    "extraTierData": null,
+    "localized": {
+      "es": {
+        "label": "Bruto Feroz",
+        "alias": "fierceBrute",
+        "slug": "bruto-feroz",
+        "description": "Ahora eres un auténtico Bruto. ¡Incluso más que antes! Tus descargas son aún más violentas durante el combate.",
+        "effectText": "Acción x<uses /> El siguiente ataque de tu Bruto hará el doble daño. Ganas un uso más cada 30 puntos de fuerza."
+      },
+      "en": {
+        "label": "Fierce Brute",
+        "alias": "fierceBrute",
+        "slug": "fierce-brute",
+        "description": "Now you're a real brute. You are more powerful and violent than ever during fights.",
+        "effectText": "Action x<uses /> Your Brute's blows will cause double damage during the next attack. Gain one more use every 30 strength."
+      }
+    },
+    "source": {
+      "file": "core/src/brute/skills.ts",
+      "symbol": "skills",
+      "line": 222,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/skills.ts"
+    }
+  },
+  {
+    "id": "tragicPotion",
+    "name": "tragicPotion",
+    "odds": 8,
+    "type": "super",
+    "toss": [
+      10,
+      12,
+      14
+    ],
+    "uses": [
+      1,
+      2,
+      3
+    ],
+    "canReload": false,
+    "modifiers": {},
+    "extraTierData": null,
+    "localized": {
+      "es": {
+        "label": "Poción trágica",
+        "alias": "tragicPotion",
+        "slug": "pocion-tragica",
+        "description": "Beber un poquito puede ponerte mecedora. Bueno, depende de tu constitución... este zumo de melocotón restaura parte de tu energía.",
+        "effectText": "Acción x<uses /> Tu Bruto recupera entre 25% y 50% PV. También cura el veneno del Chef."
+      },
+      "en": {
+        "label": "Tragic Potion",
+        "alias": "tragicPotion",
+        "slug": "tragic-potion",
+        "description": "Have a little sip of this. It Could make you a bit drunk. Hic.. hic... This peach juice restored some of the health lost during the fight.",
+        "effectText": "Action x<uses /> Your Brute regains between 25% and 50% HP. It also cures the Chef poison."
+      }
+    },
+    "source": {
+      "file": "core/src/brute/skills.ts",
+      "symbol": "skills",
+      "line": 222,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/skills.ts"
+    }
+  },
+  {
+    "id": "net",
+    "name": "net",
+    "odds": 16,
+    "type": "super",
+    "toss": [
+      5,
+      7,
+      9
+    ],
+    "uses": [
+      1,
+      2,
+      3
+    ],
+    "canReload": true,
+    "modifiers": {},
+    "extraTierData": null,
+    "localized": {
+      "es": {
+        "label": "Red",
+        "alias": "net",
+        "slug": "red",
+        "description": "Una red clásica. No es tan guay como la de Spiderman, pero es suficientemente buena para tu oponente... Tu enemigo será inmovilizado hasta que vuelvas a golpearlo.",
+        "effectText": "Acción x<uses /> La red evita que el objetivo esquive tu próximo ataque"
+      },
+      "en": {
+        "label": "Net",
+        "alias": "net",
+        "slug": "net",
+        "description": "A classic net. Not as cool as Spiderman's, but it's good enough for your opponent... Your enemy will be immobilised until you hit them again.",
+        "effectText": "Action x<uses /> The net stops the target from evading your next attack"
+      }
+    },
+    "source": {
+      "file": "core/src/brute/skills.ts",
+      "symbol": "skills",
+      "line": 222,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/skills.ts"
+    }
+  },
+  {
+    "id": "bomb",
+    "name": "bomb",
+    "odds": 6,
+    "type": "super",
+    "toss": [
+      2,
+      4,
+      6
+    ],
+    "uses": [
+      2,
+      3,
+      4
+    ],
+    "canReload": true,
+    "modifiers": {},
+    "extraTierData": null,
+    "localized": {
+      "es": {
+        "label": "Bomba",
+        "alias": "bomb",
+        "slug": "bomba",
+        "description": "Es como un globito de agua, pero con más mala idea.",
+        "effectText": "Acción x<uses /> Inflige entre 15 y 25 de daño a todos tus oponentes."
+      },
+      "en": {
+        "label": "Bomb",
+        "alias": "bomb",
+        "slug": "bomb",
+        "description": "A bit like a water bomb, but far more deadly!",
+        "effectText": "Action x<uses /> Between 15 and 25 damage inflicted on all your opponents."
+      }
+    },
+    "source": {
+      "file": "core/src/brute/skills.ts",
+      "symbol": "skills",
+      "line": 222,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/skills.ts"
+    }
+  },
+  {
+    "id": "hammer",
+    "name": "hammer",
+    "odds": 1,
+    "type": "super",
+    "toss": [
+      2,
+      4,
+      6
+    ],
+    "uses": [
+      1,
+      2,
+      3
+    ],
+    "canReload": true,
+    "modifiers": {},
+    "extraTierData": null,
+    "localized": {
+      "es": {
+        "label": "Rompecuellos",
+        "alias": "hammer",
+        "slug": "rompecuellos",
+        "description": "Una técnica de agarre que consiste en levantar por los aires a tu oponente y luego aplastarlo.",
+        "effectText": "Acción x<uses /> Tu Bruto inflige un gran daño dependiendo de la fuerza de tu oponente. Suelta tu escudo si tienes uno."
+      },
+      "en": {
+        "label": "Piledriver",
+        "alias": "hammer",
+        "slug": "piledriver",
+        "description": "A catching technique which consist of jumping into the air with your opponent, and then falling on top of them.",
+        "effectText": "Action x<uses /> Your Brute inflicts heavy damage depending on the strength of your opponent. Drops your shield if you have one."
+      }
+    },
+    "source": {
+      "file": "core/src/brute/skills.ts",
+      "symbol": "skills",
+      "line": 222,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/skills.ts"
+    }
+  },
+  {
+    "id": "cryOfTheDamned",
+    "name": "cryOfTheDamned",
+    "odds": 4,
+    "type": "super",
+    "toss": [
+      8,
+      10,
+      12
+    ],
+    "uses": [
+      2,
+      3,
+      4
+    ],
+    "canReload": true,
+    "modifiers": {},
+    "extraTierData": null,
+    "localized": {
+      "es": {
+        "label": "Grito-maldito",
+        "alias": "cryOfTheDamned",
+        "slug": "grito-maldito",
+        "description": "¿Bestias feroces? ¡Ja, ja, ja! Pégales un grito bien agudo y saldrán pitando...",
+        "effectText": "Acción x<uses /> Tu bruto hace huir a las mascotas de tu oponente o se recupera de un aturdimiento (50% de probabilidad de éxito)"
+      },
+      "en": {
+        "label": "Cry of the Damned",
+        "alias": "cryOfTheDamned",
+        "slug": "cry-of-the-damned",
+        "description": "Fierce beasts? Pfffff... You only need to scream and they'll run for their lives!",
+        "effectText": "Action x<uses /> Your brute repels your opponent's animals or wakes up from a stun (50% chance of success)"
+      }
+    },
+    "source": {
+      "file": "core/src/brute/skills.ts",
+      "symbol": "skills",
+      "line": 222,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/skills.ts"
+    }
+  },
+  {
+    "id": "hypnosis",
+    "name": "hypnosis",
+    "odds": 0.5,
+    "type": "super",
+    "toss": [
+      6,
+      8,
+      10
+    ],
+    "uses": [
+      1,
+      2,
+      3
+    ],
+    "canReload": true,
+    "modifiers": {},
+    "extraTierData": null,
+    "localized": {
+      "es": {
+        "label": "Hipnosis",
+        "alias": "hypnosis",
+        "slug": "hipnosis",
+        "description": "No hay nadie como tú cuando se trata de controlar animales domésticos (o incluso a sus dueños). Te seguirán como un pollito a su mamá.",
+        "effectText": "Acción x<uses /> Tu Bruto toma el control de las mascotas de tu oponente o convence al oponente para no hacerte daño (90% de probabilidades de éxito)."
+      },
+      "en": {
+        "label": "Hypnosis",
+        "alias": "hypnosis",
+        "slug": "hypnosis",
+        "description": "When it comes to training domestic animals or even their master, no one comes close to you. They follow you every beck and call.",
+        "effectText": "Action x<uses /> Your Brute takes control of your opponent's animals or convinces the opponent to spare them (90% chance of success)."
+      }
+    },
+    "source": {
+      "file": "core/src/brute/skills.ts",
+      "symbol": "skills",
+      "line": 222,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/skills.ts"
+    }
+  },
+  {
+    "id": "flashFlood",
+    "name": "flashFlood",
+    "odds": 0.5,
+    "type": "super",
+    "toss": [
+      2,
+      4,
+      6
+    ],
+    "uses": [
+      3,
+      4,
+      5
+    ],
+    "canReload": true,
+    "modifiers": {},
+    "extraTierData": null,
+    "localized": {
+      "es": {
+        "label": "Diluvio",
+        "alias": "flashFlood",
+        "slug": "diluvio",
+        "description": "Pasearse por la calle con 100 kilos de armas es un lastre (sobre todo por la imagen pública). Has encontrado un modo eficaz para aligerar tu carga.",
+        "effectText": "Acción x<uses /> Tu bruto inflige un daño descomunal a su oponente lanzando 3 armas."
+      },
+      "en": {
+        "label": "Flash Flood",
+        "alias": "flashFlood",
+        "slug": "flash-flood",
+        "description": "Walking around carrying 100 kilos of weapons is very tiring but you have found a clever way of traveling light.",
+        "effectText": "Action x<uses /> Your Brute instantly deals massive damage to their opponent with 3 weapons."
+      }
+    },
+    "source": {
+      "file": "core/src/brute/skills.ts",
+      "symbol": "skills",
+      "line": 222,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/skills.ts"
+    }
+  },
+  {
+    "id": "tamer",
+    "name": "tamer",
+    "odds": 4,
+    "type": "super",
+    "toss": [
+      20,
+      22,
+      24
+    ],
+    "uses": [
+      4,
+      5,
+      6
+    ],
+    "canReload": false,
+    "modifiers": {},
+    "extraTierData": null,
+    "localized": {
+      "es": {
+        "label": "Carroñero",
+        "alias": "tamer",
+        "slug": "carronero",
+        "description": "¡Hay que reciclar! Engulles todos los cadáveres de la arena.",
+        "effectText": "Acción x<uses />. Tu bruto recupera entre el 20 y el 50% de su salud dependiendo de la calidad de la carne."
+      },
+      "en": {
+        "label": "Tamer",
+        "alias": "tamer",
+        "slug": "tamer",
+        "description": "Recycle! Make it part of your everyday cycle! You gobble up all the dead bodies in the arena.",
+        "effectText": "Action x<uses />. Your brute regains between 20 and 50% of their health depending on the quality of the meat."
+      }
+    },
+    "source": {
+      "file": "core/src/brute/skills.ts",
+      "symbol": "skills",
+      "line": 222,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/skills.ts"
+    }
+  },
+  {
+    "id": "regeneration",
+    "name": "regeneration",
+    "odds": 3,
+    "type": "talent",
+    "canReload": false,
+    "modifiers": {
+      "armor": {
+        "percent": [
+          0,
+          0.02,
+          0.05
+        ]
+      }
+    },
+    "extraTierData": null,
+    "localized": {
+      "es": {
+        "label": "Vendaje",
+        "alias": "regeneration",
+        "slug": "vendaje",
+        "description": "Gracias a tu extraordinaria habilidad para curarte a ti mismo, ¡nunca pierdes un combate!",
+        "effectText": "Puedes combatir dos veces más cada día."
+      },
+      "en": {
+        "label": "Bandage",
+        "alias": "regeneration",
+        "slug": "bandage",
+        "description": "Who says bandages are just for boo-boos? Your mastery of battlefield medicine means you never have to stop fighting!",
+        "effectText": "You can fight twice more each day."
+      }
+    },
+    "source": {
+      "file": "core/src/brute/skills.ts",
+      "symbol": "skills",
+      "line": 222,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/skills.ts"
+    }
+  },
+  {
+    "id": "chef",
+    "name": "chef",
+    "odds": 1,
+    "type": "talent",
+    "canReload": false,
+    "modifiers": {},
+    "extraTierData": [
+      1.5,
+      2,
+      2.5
+    ],
+    "localized": {
+      "es": {
+        "label": "Chef",
+        "alias": "chef",
+        "slug": "chef",
+        "description": "Todos los Brutos lo saben, el combate empieza antes de entrar a la arena. Y terminan... en la cantina.",
+        "effectText": "Tus oponentes sufrirán <stats percent /> de daño al final de cada una de sus acciones."
+      },
+      "en": {
+        "label": "Chef",
+        "alias": "chef",
+        "slug": "chef",
+        "description": "All brutes know that the biggest fight is in the canteen, not the arena!",
+        "effectText": "Your opponents will suffer <stats percent /> damage at the end of each of their actions."
+      }
+    },
+    "source": {
+      "file": "core/src/brute/skills.ts",
+      "symbol": "skills",
+      "line": 222,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/skills.ts"
+    }
+  },
+  {
+    "id": "spy",
+    "name": "spy",
+    "odds": 3,
+    "type": "talent",
+    "canReload": false,
+    "modifiers": {},
+    "extraTierData": [
+      0.2,
+      0.25,
+      0.3
+    ],
+    "localized": {
+      "es": {
+        "label": "Espía",
+        "alias": "spy",
+        "slug": "espia",
+        "description": "Te has convertido en un maestro en el arte del despiste. Tus oponentes nunca sabrán \"qué\" les golpeó.",
+        "effectText": "Intercambia una versión ligeramente dañada de tus armas con las de tu oponente (daño de arma del oponente <stats minus percent />)"
+      },
+      "en": {
+        "label": "Spy",
+        "alias": "spy",
+        "slug": "spy",
+        "description": "You've become a master in the art of misdirection. Your opponents will never know \"what\" hit them.",
+        "effectText": "Swap a slightly damaged version of some of your weapons with your opponent's (Opponent <stats minus percent /> weapon damage)"
+      }
+    },
+    "source": {
+      "file": "core/src/brute/skills.ts",
+      "symbol": "skills",
+      "line": 222,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/skills.ts"
+    }
+  },
+  {
+    "id": "saboteur",
+    "name": "saboteur",
+    "odds": 3,
+    "type": "talent",
+    "canReload": false,
+    "modifiers": {},
+    "extraTierData": [
+      100,
+      150,
+      200
+    ],
+    "localized": {
+      "es": {
+        "label": "Saboteador",
+        "alias": "saboteur",
+        "slug": "saboteador",
+        "description": "Desde pequeño ya les sacabas la lengua a tus amigos, hoy eres un verdadero carnicero.",
+        "effectText": "Destruye un arma de tu oponente (también sufre iniciativa <stats minus />)"
+      },
+      "en": {
+        "label": "Saboteur",
+        "alias": "saboteur",
+        "slug": "saboteur",
+        "description": "From foam hammers to plastic swords, you're the fake weapon king! Your opponents won't notice until it's too late.",
+        "effectText": "Destroy one of your opponent's weapon (opponent initiative <stats minus /> when used)"
+      }
+    },
+    "source": {
+      "file": "core/src/brute/skills.ts",
+      "symbol": "skills",
+      "line": 222,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/skills.ts"
+    }
+  },
+  {
+    "id": "backup",
+    "name": "backup",
+    "odds": 5,
+    "type": "talent",
+    "canReload": false,
+    "modifiers": {},
+    "extraTierData": [
+      2.8,
+      3.3,
+      3.8
+    ],
+    "localized": {
+      "es": {
+        "label": "Apoyo táctico",
+        "alias": "backup",
+        "slug": "apoyo-tactico",
+        "description": "Compartir es vivir. ¡Afortunadamente para ti, has aprendido a compartir tus golpes con tus oponentes para que ellos también puedan recibir algunos!",
+        "effectText": "\"Tu bruto invoca a un aliado más débil para que lo ayude en combate (permanece <stats /> por turnos normales).\""
+      },
+      "en": {
+        "label": "Backup",
+        "alias": "backup",
+        "slug": "backup",
+        "description": "Friendship is all about sharing. Luckily for you, you've learnt to share your blows with your opponents so that they can have some too!",
+        "effectText": "Your brute calls on a weaker ally to assist them in combat (stays for <stats /> normal turns)."
+      }
+    },
+    "source": {
+      "file": "core/src/brute/skills.ts",
+      "symbol": "skills",
+      "line": 222,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/skills.ts"
+    }
+  },
+  {
+    "id": "hideaway",
+    "name": "hideaway",
+    "odds": 5,
+    "type": "talent",
+    "canReload": false,
+    "modifiers": {
+      "block": {
+        "percent": [
+          0.25,
+          0.3,
+          0.35
+        ],
+        "details": "againstThrows"
+      }
+    },
+    "extraTierData": null,
+    "localized": {
+      "es": {
+        "label": "Escondite",
+        "alias": "hideaway",
+        "slug": "escondite",
+        "description": "Hoy no quieres salir de casa. Es mejor quedarse lejos y lanzarle todo tu arsenal a tu oponente a la cara.",
+        "effectText": "Probabilidad de lanzar armas: 50%. Las armas no desaparecen después de un lanzamiento."
+      },
+      "en": {
+        "label": "Hideaway",
+        "alias": "hideaway",
+        "slug": "hideaway",
+        "description": "You really don't want to approach your opponent, you prefer to stay away and throw your whole arsenal in their face.",
+        "effectText": "Chance to throw weapon: 50%. Weapons do not disappear after throwing"
+      }
+    },
+    "source": {
+      "file": "core/src/brute/skills.ts",
+      "symbol": "skills",
+      "line": 222,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/skills.ts"
+    }
+  },
+  {
+    "id": "monk",
+    "name": "monk",
+    "odds": 5,
+    "type": "talent",
+    "canReload": false,
+    "modifiers": {
+      "counter": {
+        "percent": [
+          0.4,
+          0.45,
+          0.5
+        ]
+      },
+      "initiative": {
+        "flat": [
+          -200,
+          -200,
+          -200
+        ]
+      },
+      "hitSpeed": {
+        "percent": [
+          -1,
+          -1,
+          -1
+        ]
+      }
+    },
+    "extraTierData": null,
+    "localized": {
+      "es": {
+        "label": "Monje",
+        "alias": "monk",
+        "slug": "monje",
+        "description": "Puedes visualizar los golpes antes de que tu oponente pueda siquiera pensar en ellos... si te quedas perfectamente quieto.",
+        "effectText": ""
+      },
+      "en": {
+        "label": "Monk",
+        "alias": "monk",
+        "slug": "monk",
+        "description": "You can visualize the hits before your opponent can even think about them if you stay perfectly still.",
+        "effectText": ""
+      }
+    },
+    "source": {
+      "file": "core/src/brute/skills.ts",
+      "symbol": "skills",
+      "line": 222,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/skills.ts"
+    }
+  },
+  {
+    "id": "vampirism",
+    "name": "vampirism",
+    "odds": 10,
+    "type": "super",
+    "toss": [
+      5,
+      8,
+      11
+    ],
+    "uses": [
+      1,
+      2,
+      3
+    ],
+    "canReload": false,
+    "modifiers": {},
+    "extraTierData": null,
+    "localized": {
+      "es": {
+        "label": "Vampirismo",
+        "alias": "vampirism",
+        "slug": "vampirismo",
+        "description": "Drácula puede descansar tranquilo, porque en su ausencia, ¡eres tú quien toma el relevo!",
+        "effectText": "Acción x<uses /> Inflige el 25% de la salud que te falte y te cura hasta el doble de la misma cantidad."
+      },
+      "en": {
+        "label": "Vampirism",
+        "alias": "vampirism",
+        "slug": "vampirism",
+        "description": "Dracula can rest peacefully, because in his absence, it's you who takes over!",
+        "effectText": "Action x<uses /> Deals 25% of your missing health as damage and heals you for up to twice that amount."
+      }
+    },
+    "source": {
+      "file": "core/src/brute/skills.ts",
+      "symbol": "skills",
+      "line": 222,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/skills.ts"
+    }
+  },
+  {
+    "id": "chaining",
+    "name": "chaining",
+    "odds": 5,
+    "type": "passive",
+    "canReload": false,
+    "modifiers": {
+      "combo": {
+        "percent": [
+          0,
+          0.1,
+          0.2
+        ]
+      }
+    },
+    "extraTierData": null,
+    "localized": {
+      "es": {
+        "label": "Encadenamiento",
+        "alias": "chaining",
+        "slug": "encadenamiento",
+        "description": "¿Tu pasatiempo es hacer sonar campanas? ¡Ese combo es para ti!",
+        "effectText": "Cada 3er golpe cuerpo a cuerpo consecutivo aturdirá a tu oponente."
+      },
+      "en": {
+        "label": "Chaining",
+        "alias": "chaining",
+        "slug": "chaining",
+        "description": "Your hobby is ringing bells? This combo is made for you!",
+        "effectText": "Every 3rd consecutive melee hit will stun your opponent."
+      }
+    },
+    "source": {
+      "file": "core/src/brute/skills.ts",
+      "symbol": "skills",
+      "line": 222,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/skills.ts"
+    }
+  },
+  {
+    "id": "haste",
+    "name": "haste",
+    "odds": 5,
+    "type": "super",
+    "toss": [
+      3,
+      5,
+      7
+    ],
+    "uses": [
+      1,
+      2,
+      3
+    ],
+    "canReload": true,
+    "modifiers": {
+      "criticalChance": {
+        "percent": [
+          0.05,
+          0.1,
+          0.15
+        ]
+      }
+    },
+    "extraTierData": null,
+    "localized": {
+      "es": {
+        "label": "Prisa",
+        "alias": "haste",
+        "slug": "prisa",
+        "description": "¿Siempre has soñado con moverte tan rápido como un ninja? ¡Es el momento!",
+        "effectText": "Acción x<uses /> Tu Bruto arrollará a su oponente, infligiendo daño adicional que aumenta con tu velocidad."
+      },
+      "en": {
+        "label": "Haste",
+        "alias": "haste",
+        "slug": "haste",
+        "description": "Have you always dreamed of moving as fast as a ninja? That's good, it's time!",
+        "effectText": "Action x<uses /> Your brute will rush through your opponent, dealing additional damage that scales with your speed."
+      }
+    },
+    "source": {
+      "file": "core/src/brute/skills.ts",
+      "symbol": "skills",
+      "line": 222,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/skills.ts"
+    }
+  },
+  {
+    "id": "treat",
+    "name": "treat",
+    "odds": 20,
+    "type": "super",
+    "toss": [
+      5,
+      8,
+      11
+    ],
+    "uses": [
+      4,
+      5,
+      6
+    ],
+    "canReload": false,
+    "modifiers": {},
+    "extraTierData": null,
+    "localized": {
+      "es": {
+        "label": "Golosina",
+        "alias": "treat",
+        "slug": "golosina",
+        "description": "Los combates pasan factura. ¡Por eso, siempre traigo una golosina para reanimar a mis mascotas!",
+        "effectText": "Acción x<uses /> Tu bruto curará el 50% de la vida de una de sus mascotas, la hará inmune al siguiente ataque y la obligará a atacar."
+      },
+      "en": {
+        "label": "Treat",
+        "alias": "treat",
+        "slug": "treat",
+        "description": "Fighting takes a toll. That's why I always bring a treat to put my pets back on their feet!",
+        "effectText": "Action x<uses /> Your brute will heal one of their pets for 50% of their health, make them immune to the next attack and force them to attack."
+      }
+    },
+    "source": {
+      "file": "core/src/brute/skills.ts",
+      "symbol": "skills",
+      "line": 222,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/skills.ts"
+    }
+  },
+  {
+    "id": "repulse",
+    "name": "repulse",
+    "odds": 10,
+    "type": "passive",
+    "canReload": false,
+    "modifiers": {
+      "deflect": {
+        "percent": [
+          0.3,
+          0.35,
+          0.4
+        ]
+      },
+      "criticalChance": {
+        "percent": [
+          0.05,
+          0.1,
+          0.15
+        ]
+      }
+    },
+    "extraTierData": null,
+    "localized": {
+      "es": {
+        "label": "Rechazo",
+        "alias": "repulse",
+        "slug": "rechazo",
+        "description": "¿Unas estrellas ninja se dirigen a tu cabeza? ¡No hay problema! Canaliza tu héroe de artes marciales interior y rechaza las armas arrojadas como si fueran moscas.",
+        "effectText": ""
+      },
+      "en": {
+        "label": "Repulse",
+        "alias": "repulse",
+        "slug": "repulse",
+        "description": "Got ninja stars headed your way? No problem! Channel your inner martial arts movie hero and swat away thrown weapons like they're pesky flies.",
+        "effectText": ""
+      }
+    },
+    "source": {
+      "file": "core/src/brute/skills.ts",
+      "symbol": "skills",
+      "line": 222,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/skills.ts"
+    }
+  },
+  {
+    "id": "fastMetabolism",
+    "name": "fastMetabolism",
+    "odds": 5,
+    "type": "passive",
+    "canReload": false,
+    "modifiers": {
+      "regeneration": {
+        "percent": [
+          0.01,
+          0.02,
+          0.03
+        ]
+      },
+      "hitSpeed": {
+        "percent": [
+          -0.5,
+          -0.65,
+          -0.8
+        ]
+      },
+      "criticalChance": {
+        "percent": [
+          -0.05,
+          -0.1,
+          -0.15
+        ]
+      }
+    },
+    "extraTierData": null,
+    "localized": {
+      "es": {
+        "label": "Metabolismo rápido",
+        "alias": "fastMetabolism",
+        "slug": "metabolismo-rapido",
+        "description": "Tus células trabajan a la velocidad de la luz. Tu oponente te hace daño, pero puedes regenerarte más rápido... Quizás.",
+        "effectText": "Al 50% de PV, tu bruto puede regenerar un 5% de sus PV hasta 10 veces si no recibe daño."
+      },
+      "en": {
+        "label": "Fast Metabolism",
+        "alias": "fastMetabolism",
+        "slug": "fast-metabolism",
+        "description": "Your cells work at the speed of light. You can regenerate faster than your opponent can damage you... Maybe.",
+        "effectText": "At 50% HP, your brute can regenerate up to 10 times 5% HP if they don't take damage."
+      }
+    },
+    "source": {
+      "file": "core/src/brute/skills.ts",
+      "symbol": "skills",
+      "line": 222,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/skills.ts"
+    }
+  },
+  {
+    "id": "mimic",
+    "name": "mimic",
+    "odds": 5,
+    "type": "super",
+    "uses": [
+      1,
+      2,
+      3
+    ],
+    "canReload": true,
+    "modifiers": {},
+    "extraTierData": null,
+    "localized": {
+      "es": {
+        "label": "Imitador",
+        "alias": "mimic",
+        "slug": "imitador",
+        "description": "Es una buena habilidad lo que tienes allí. Es una pena si alguien lo ha aprendido al instante.",
+        "effectText": "Acción x<uses /> Copias la habilidad utilizada de un oponente."
+      },
+      "en": {
+        "label": "Mimic",
+        "alias": "mimic",
+        "slug": "mimic",
+        "description": "That's a nice skill you have there. Be a shame if someone learned it instantly.",
+        "effectText": "Action x<uses /> You copy an opponent's used skill."
+      }
+    },
+    "source": {
+      "file": "core/src/brute/skills.ts",
+      "symbol": "skills",
+      "line": 222,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/skills.ts"
+    }
+  },
+  {
+    "id": "stickyHands",
+    "name": "stickyHands",
+    "odds": 5,
+    "type": "passive",
+    "canReload": false,
+    "modifiers": {
+      "weaponGrip": {
+        "percent": [
+          0.5,
+          0.6,
+          0.7
+        ]
+      }
+    },
+    "extraTierData": null,
+    "localized": {
+      "es": {
+        "label": "Manos pegajosas",
+        "alias": "stickyHands",
+        "slug": "manos-pegajosas",
+        "description": "Tu arma parece extrañamente comprometida con la relación. Le cuesta mucho dejar tu mano, ¡pero también le cuesta mucho dejar la cara de tu oponente!",
+        "effectText": "Tu bruto tiene la oportunidad de evitar que le desarmen o que lances un arma cuando ya tienes una."
+      },
+      "en": {
+        "label": "Sticky hands",
+        "alias": "stickyHands",
+        "slug": "sticky-hands",
+        "description": "Your weapon seems oddly committed to the relationship. It has a hard time leaving your hand, but it also has a hard time leaving your opponent's face!",
+        "effectText": "Your brute has a chance to prevent being disarmed or throwing away a weapon when you already have one."
+      }
+    },
+    "source": {
+      "file": "core/src/brute/skills.ts",
+      "symbol": "skills",
+      "line": 222,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/skills.ts"
+    }
+  },
+  {
+    "id": "rewind",
+    "name": "rewind",
+    "odds": 5,
+    "type": "super",
+    "uses": [
+      1,
+      1,
+      1
+    ],
+    "canReload": false,
+    "modifiers": {},
+    "extraTierData": [
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "Retroceso",
+        "alias": "rewind",
+        "slug": "retroceso",
+        "description": "Cuando tu Bruto está a punto de recibir un golpe letal, el tiempo retrocede para evitar la derrota.",
+        "effectText": "Acción x<uses /> Cuando un golpe eliminaría a tu Bruto, retrocede el combate en <stats /> turnos y dale 3 turnos de iniciativa normales."
+      },
+      "en": {
+        "label": "Rewind",
+        "alias": "rewind",
+        "slug": "rewind",
+        "description": "When a blow would knock your Brute out, they turn back time to avert defeat.",
+        "effectText": "Action x<uses /> When a blow would kill your Brute, rewind the fight by <stats /> turns, then give them 3 normal turns of initiative."
+      }
+    },
+    "source": {
+      "file": "core/src/brute/skills.ts",
+      "symbol": "skills",
+      "line": 222,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/skills.ts"
+    }
+  },
+  {
+    "id": "reload",
+    "name": "reload",
+    "odds": 5,
+    "type": "super",
+    "uses": [
+      1,
+      2,
+      3
+    ],
+    "canReload": false,
+    "modifiers": {},
+    "extraTierData": null,
+    "localized": {
+      "es": {
+        "label": "Recarga",
+        "alias": "reload",
+        "slug": "recarga",
+        "description": "¿Te quedaste sin recursos? No por mucho. Tu Bruto se aferra con todo y recupera casi todo su equipamiento.",
+        "effectText": "Acción x<uses /> Cuando tu Bruto ha utilizado todas sus armas y habilidades recargables, las recupera."
+      },
+      "en": {
+        "label": "Reload",
+        "alias": "reload",
+        "slug": "reload",
+        "description": "Out of tricks? Not for long. Your Brute digs deep and gets most of their gear back.",
+        "effectText": "Action x<uses /> When your Brute has used all their reloadable weapons and skills, they get them back."
+      }
+    },
+    "source": {
+      "file": "core/src/brute/skills.ts",
+      "symbol": "skills",
+      "line": 222,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/skills.ts"
+    }
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "TournamentType": [
+    "DAILY",
+    "GLOBAL",
+    "UNLIMITED_GLOBAL",
+    "CUSTOM",
+    "BATTLE_ROYALE"
+  ],
+  "EventType": [
+    "battleRoyale"
+  ],
+  "ClanWarType": [
+    "friendly",
+    "official"
+  ]
+}

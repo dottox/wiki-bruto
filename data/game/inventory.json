@@ -1,0 +1,97 @@
+[
+  {
+    "id": "visualReset",
+    "localized": {
+      "es": {
+        "label": "Reinicio visual",
+        "alias": "visualReset"
+      },
+      "en": {
+        "label": "Visual reset",
+        "alias": "visualReset"
+      }
+    },
+    "source": {
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "repository": "https://gitlab.com/eternaltwin/labrute/labrute-react.git",
+      "file": "server/prisma/schema.prisma",
+      "symbol": "InventoryItemType"
+    }
+  },
+  {
+    "id": "bossTicket",
+    "localized": {
+      "es": {
+        "label": "Ticket de jefe",
+        "alias": "bossTicket"
+      },
+      "en": {
+        "label": "Boss ticket",
+        "alias": "bossTicket"
+      }
+    },
+    "source": {
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "repository": "https://gitlab.com/eternaltwin/labrute/labrute-react.git",
+      "file": "server/prisma/schema.prisma",
+      "symbol": "InventoryItemType"
+    }
+  },
+  {
+    "id": "nameChange",
+    "localized": {
+      "es": {
+        "label": "Cambio de nombre",
+        "alias": "nameChange"
+      },
+      "en": {
+        "label": "Name change",
+        "alias": "nameChange"
+      }
+    },
+    "source": {
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "repository": "https://gitlab.com/eternaltwin/labrute/labrute-react.git",
+      "file": "server/prisma/schema.prisma",
+      "symbol": "InventoryItemType"
+    }
+  },
+  {
+    "id": "favoriteFight",
+    "localized": {
+      "es": {
+        "label": "Combate favorito",
+        "alias": "favoriteFight"
+      },
+      "en": {
+        "label": "Favorite fight",
+        "alias": "favoriteFight"
+      }
+    },
+    "source": {
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "repository": "https://gitlab.com/eternaltwin/labrute/labrute-react.git",
+      "file": "server/prisma/schema.prisma",
+      "symbol": "InventoryItemType"
+    }
+  },
+  {
+    "id": "customizationToken",
+    "localized": {
+      "es": {
+        "label": "Ficha de personalización",
+        "alias": "customizationToken"
+      },
+      "en": {
+        "label": "Customization token",
+        "alias": "customizationToken"
+      }
+    },
+    "source": {
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "repository": "https://gitlab.com/eternaltwin/labrute/labrute-react.git",
+      "file": "server/prisma/schema.prisma",
+      "symbol": "InventoryItemType"
+    }
+  }
+]

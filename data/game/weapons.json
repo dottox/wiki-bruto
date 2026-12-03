@@ -1,0 +1,2460 @@
+[
+  {
+    "id": "axe",
+    "name": "axe",
+    "odds": 3,
+    "types": [
+      "heavy",
+      "blunt"
+    ],
+    "tempo": [
+      2.3,
+      2.3,
+      2.3
+    ],
+    "reversal": [
+      -0.2,
+      -0.2,
+      -0.2
+    ],
+    "evasion": [
+      -0.4,
+      -0.4,
+      -0.4
+    ],
+    "dexterity": [
+      -0.8,
+      -0.8,
+      -0.8
+    ],
+    "block": [
+      -0.5,
+      -0.5,
+      -0.5
+    ],
+    "accuracy": [
+      0.5,
+      0.6,
+      0.7
+    ],
+    "disarm": [
+      0.1,
+      0.15,
+      0.2
+    ],
+    "combo": [
+      -0.4,
+      -0.4,
+      -0.4
+    ],
+    "deflect": [
+      0,
+      0,
+      0
+    ],
+    "criticalChance": [
+      0,
+      0,
+      0
+    ],
+    "criticalDamage": [
+      0,
+      0,
+      0
+    ],
+    "damage": [
+      55,
+      75,
+      95
+    ],
+    "toss": [
+      5,
+      7,
+      9
+    ],
+    "reach": 1,
+    "animation": "slash",
+    "localized": {
+      "es": {
+        "label": "Martillo",
+        "alias": "axe",
+        "slug": "martillo"
+      },
+      "en": {
+        "label": "Hammer",
+        "alias": "axe",
+        "slug": "hammer"
+      }
+    },
+    "source": {
+      "file": "core/src/brute/weapons.ts",
+      "symbol": "weapons",
+      "line": 143,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/weapons.ts"
+    }
+  },
+  {
+    "id": "baton",
+    "name": "baton",
+    "odds": 70,
+    "types": [
+      "long"
+    ],
+    "tempo": [
+      1,
+      1,
+      1
+    ],
+    "reversal": [
+      0.3,
+      0.35,
+      0.4
+    ],
+    "evasion": [
+      0.05,
+      0.1,
+      0.15
+    ],
+    "dexterity": [
+      0,
+      0,
+      0
+    ],
+    "block": [
+      0.25,
+      0.3,
+      0.35
+    ],
+    "accuracy": [
+      0,
+      0,
+      0
+    ],
+    "disarm": [
+      0.25,
+      0.3,
+      0.35
+    ],
+    "combo": [
+      0.1,
+      0.15,
+      0.2
+    ],
+    "deflect": [
+      0,
+      0,
+      0
+    ],
+    "criticalChance": [
+      0.2,
+      0.25,
+      0.3
+    ],
+    "criticalDamage": [
+      0,
+      0,
+      0
+    ],
+    "damage": [
+      6,
+      8,
+      10
+    ],
+    "toss": [
+      3,
+      5,
+      7
+    ],
+    "reach": 3,
+    "animation": "estoc",
+    "localized": {
+      "es": {
+        "label": "Bastón",
+        "alias": "baton",
+        "slug": "baston"
+      },
+      "en": {
+        "label": "Baton",
+        "alias": "baton",
+        "slug": "baton"
+      }
+    },
+    "source": {
+      "file": "core/src/brute/weapons.ts",
+      "symbol": "weapons",
+      "line": 143,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/weapons.ts"
+    }
+  },
+  {
+    "id": "broadsword",
+    "name": "broadsword",
+    "odds": 100,
+    "types": [
+      "sharp"
+    ],
+    "tempo": [
+      1.2,
+      1.2,
+      1.2
+    ],
+    "reversal": [
+      0.1,
+      0.15,
+      0.2
+    ],
+    "evasion": [
+      0,
+      0,
+      0
+    ],
+    "dexterity": [
+      0,
+      0,
+      0
+    ],
+    "block": [
+      0.15,
+      0.25,
+      0.35
+    ],
+    "accuracy": [
+      0,
+      0,
+      0
+    ],
+    "disarm": [
+      0.15,
+      0.2,
+      0.25
+    ],
+    "combo": [
+      0,
+      0,
+      0
+    ],
+    "deflect": [
+      0,
+      0,
+      0
+    ],
+    "criticalChance": [
+      0.3,
+      0.35,
+      0.4
+    ],
+    "criticalDamage": [
+      0,
+      0,
+      0
+    ],
+    "damage": [
+      10,
+      13,
+      16
+    ],
+    "toss": [
+      5,
+      7,
+      9
+    ],
+    "reach": 1,
+    "animation": "slash",
+    "localized": {
+      "es": {
+        "label": "Espada corta",
+        "alias": "broadsword",
+        "slug": "espada-corta"
+      },
+      "en": {
+        "label": "Broadsword",
+        "alias": "broadsword",
+        "slug": "broadsword"
+      }
+    },
+    "source": {
+      "file": "core/src/brute/weapons.ts",
+      "symbol": "weapons",
+      "line": 143,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/weapons.ts"
+    }
+  },
+  {
+    "id": "bumps",
+    "name": "bumps",
+    "odds": 50,
+    "types": [
+      "heavy",
+      "blunt"
+    ],
+    "tempo": [
+      2,
+      2,
+      2
+    ],
+    "reversal": [
+      -0.3,
+      -0.3,
+      -0.3
+    ],
+    "evasion": [
+      -0.3,
+      -0.3,
+      -0.3
+    ],
+    "dexterity": [
+      -0.65,
+      -0.6,
+      -0.55
+    ],
+    "block": [
+      -0.3,
+      -0.3,
+      -0.3
+    ],
+    "accuracy": [
+      0.3,
+      0.4,
+      0.5
+    ],
+    "disarm": [
+      0.1,
+      0.15,
+      0.2
+    ],
+    "combo": [
+      -0.6,
+      -0.55,
+      -0.5
+    ],
+    "deflect": [
+      0,
+      0,
+      0
+    ],
+    "criticalChance": [
+      0.2,
+      0.3,
+      0.4
+    ],
+    "criticalDamage": [
+      0,
+      0,
+      0
+    ],
+    "damage": [
+      30,
+      40,
+      50
+    ],
+    "toss": [
+      5,
+      7,
+      9
+    ],
+    "reach": 1,
+    "animation": "slash",
+    "localized": {
+      "es": {
+        "label": "Maza",
+        "alias": "bumps",
+        "slug": "maza"
+      },
+      "en": {
+        "label": "Bumps",
+        "alias": "bumps",
+        "slug": "bumps"
+      }
+    },
+    "source": {
+      "file": "core/src/brute/weapons.ts",
+      "symbol": "weapons",
+      "line": 143,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/weapons.ts"
+    }
+  },
+  {
+    "id": "fan",
+    "name": "fan",
+    "odds": 2,
+    "types": [
+      "fast"
+    ],
+    "tempo": [
+      0.28,
+      0.28,
+      0.28
+    ],
+    "reversal": [
+      0.5,
+      0.55,
+      0.6
+    ],
+    "evasion": [
+      0.6,
+      0.65,
+      0.7
+    ],
+    "dexterity": [
+      0.5,
+      0.55,
+      0.6
+    ],
+    "block": [
+      -0.5,
+      -0.5,
+      -0.5
+    ],
+    "accuracy": [
+      0,
+      0,
+      0
+    ],
+    "disarm": [
+      -0.5,
+      -0.5,
+      -0.5
+    ],
+    "combo": [
+      0.45,
+      0.5,
+      0.55
+    ],
+    "deflect": [
+      0.25,
+      0.3,
+      0.35
+    ],
+    "criticalChance": [
+      0,
+      0,
+      0
+    ],
+    "criticalDamage": [
+      0,
+      0,
+      0
+    ],
+    "damage": [
+      4,
+      6,
+      8
+    ],
+    "toss": [
+      5,
+      7,
+      9
+    ],
+    "reach": 0,
+    "animation": "slash",
+    "localized": {
+      "es": {
+        "label": "Abanico",
+        "alias": "fan",
+        "slug": "abanico"
+      },
+      "en": {
+        "label": "Fan",
+        "alias": "fan",
+        "slug": "fan"
+      }
+    },
+    "source": {
+      "file": "core/src/brute/weapons.ts",
+      "symbol": "weapons",
+      "line": 143,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/weapons.ts"
+    }
+  },
+  {
+    "id": "flail",
+    "name": "flail",
+    "odds": 4,
+    "types": [
+      "heavy",
+      "blunt"
+    ],
+    "tempo": [
+      2.2,
+      2.2,
+      2.2
+    ],
+    "reversal": [
+      0,
+      0,
+      0
+    ],
+    "evasion": [
+      -0.3,
+      -0.3,
+      -0.3
+    ],
+    "dexterity": [
+      -1.6,
+      -1.6,
+      -1.6
+    ],
+    "block": [
+      -0.5,
+      -0.5,
+      -0.5
+    ],
+    "accuracy": [
+      1.5,
+      2,
+      2.5
+    ],
+    "disarm": [
+      -0.2,
+      -0.2,
+      -0.2
+    ],
+    "combo": [
+      0.3,
+      0.35,
+      0.4
+    ],
+    "deflect": [
+      0,
+      0,
+      0
+    ],
+    "criticalChance": [
+      -0.2,
+      -0.2,
+      -0.2
+    ],
+    "criticalDamage": [
+      0,
+      0,
+      0
+    ],
+    "damage": [
+      36,
+      42,
+      48
+    ],
+    "toss": [
+      5,
+      7,
+      9
+    ],
+    "reach": 1,
+    "animation": "slash",
+    "localized": {
+      "es": {
+        "label": "Mangual",
+        "alias": "flail",
+        "slug": "mangual"
+      },
+      "en": {
+        "label": "Flail",
+        "alias": "flail",
+        "slug": "flail"
+      }
+    },
+    "source": {
+      "file": "core/src/brute/weapons.ts",
+      "symbol": "weapons",
+      "line": 143,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/weapons.ts"
+    }
+  },
+  {
+    "id": "fryingPan",
+    "name": "fryingPan",
+    "odds": 0.4,
+    "types": [
+      "heavy",
+      "blunt"
+    ],
+    "tempo": [
+      1.2,
+      1.2,
+      1.2
+    ],
+    "reversal": [
+      0,
+      0,
+      0
+    ],
+    "evasion": [
+      0,
+      0,
+      0
+    ],
+    "dexterity": [
+      0,
+      0,
+      0
+    ],
+    "block": [
+      0.4,
+      0.45,
+      0.5
+    ],
+    "accuracy": [
+      0,
+      0,
+      0
+    ],
+    "disarm": [
+      0,
+      0,
+      0
+    ],
+    "combo": [
+      -0.4,
+      -0.4,
+      -0.4
+    ],
+    "deflect": [
+      0.4,
+      0.5,
+      0.6
+    ],
+    "criticalChance": [
+      0,
+      0,
+      0
+    ],
+    "criticalDamage": [
+      0,
+      0,
+      0
+    ],
+    "damage": [
+      17,
+      22,
+      27
+    ],
+    "toss": [
+      2,
+      4,
+      6
+    ],
+    "reach": 1,
+    "animation": "slash",
+    "localized": {
+      "es": {
+        "label": "Sartén",
+        "alias": "fryingPan",
+        "slug": "sarten"
+      },
+      "en": {
+        "label": "Frying Pan",
+        "alias": "fryingPan",
+        "slug": "frying-pan"
+      }
+    },
+    "source": {
+      "file": "core/src/brute/weapons.ts",
+      "symbol": "weapons",
+      "line": 143,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/weapons.ts"
+    }
+  },
+  {
+    "id": "halbard",
+    "name": "halbard",
+    "odds": 2,
+    "types": [
+      "long",
+      "heavy",
+      "sharp"
+    ],
+    "tempo": [
+      1.8,
+      1.8,
+      1.8
+    ],
+    "reversal": [
+      0,
+      0,
+      0
+    ],
+    "evasion": [
+      0,
+      0,
+      0
+    ],
+    "dexterity": [
+      -0.4,
+      -0.4,
+      -0.4
+    ],
+    "block": [
+      0,
+      0,
+      0
+    ],
+    "accuracy": [
+      0,
+      0,
+      0
+    ],
+    "disarm": [
+      0.1,
+      0.15,
+      0.2
+    ],
+    "combo": [
+      0.1,
+      0.15,
+      0.2
+    ],
+    "deflect": [
+      0,
+      0,
+      0
+    ],
+    "criticalChance": [
+      0,
+      0,
+      0
+    ],
+    "criticalDamage": [
+      0,
+      0,
+      0
+    ],
+    "damage": [
+      24,
+      30,
+      36
+    ],
+    "toss": [
+      2,
+      4,
+      6
+    ],
+    "reach": 4,
+    "animation": "slash",
+    "localized": {
+      "es": {
+        "label": "Alabarda",
+        "alias": "halbard",
+        "slug": "alabarda"
+      },
+      "en": {
+        "label": "Halbard",
+        "alias": "halbard",
+        "slug": "halbard"
+      }
+    },
+    "source": {
+      "file": "core/src/brute/weapons.ts",
+      "symbol": "weapons",
+      "line": 143,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/weapons.ts"
+    }
+  },
+  {
+    "id": "hatchet",
+    "name": "hatchet",
+    "odds": 40,
+    "types": [
+      "heavy",
+      "sharp"
+    ],
+    "tempo": [
+      1.5,
+      1.5,
+      1.5
+    ],
+    "reversal": [
+      0,
+      0,
+      0
+    ],
+    "evasion": [
+      0,
+      0,
+      0
+    ],
+    "dexterity": [
+      0,
+      0,
+      0
+    ],
+    "block": [
+      -0.1,
+      -0.1,
+      -0.1
+    ],
+    "accuracy": [
+      0,
+      0,
+      0
+    ],
+    "disarm": [
+      0,
+      0,
+      0
+    ],
+    "combo": [
+      0,
+      0,
+      0
+    ],
+    "deflect": [
+      0,
+      0,
+      0
+    ],
+    "criticalChance": [
+      0.15,
+      0.25,
+      0.35
+    ],
+    "criticalDamage": [
+      0,
+      0,
+      0
+    ],
+    "damage": [
+      17,
+      22,
+      27
+    ],
+    "toss": [
+      3,
+      5,
+      7
+    ],
+    "reach": 1,
+    "animation": "slash",
+    "localized": {
+      "es": {
+        "label": "Hacha",
+        "alias": "hatchet",
+        "slug": "hacha"
+      },
+      "en": {
+        "label": "Axe",
+        "alias": "hatchet",
+        "slug": "axe"
+      }
+    },
+    "source": {
+      "file": "core/src/brute/weapons.ts",
+      "symbol": "weapons",
+      "line": 143,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/weapons.ts"
+    }
+  },
+  {
+    "id": "keyboard",
+    "name": "keyboard",
+    "odds": 0.4,
+    "types": [
+      "fast",
+      "blunt"
+    ],
+    "tempo": [
+      1,
+      1,
+      1
+    ],
+    "reversal": [
+      0,
+      0,
+      0
+    ],
+    "evasion": [
+      0.1,
+      0.15,
+      0.2
+    ],
+    "dexterity": [
+      0.2,
+      0.3,
+      0.4
+    ],
+    "block": [
+      0,
+      0,
+      0
+    ],
+    "accuracy": [
+      0,
+      0,
+      0
+    ],
+    "disarm": [
+      0,
+      0,
+      0
+    ],
+    "combo": [
+      0.5,
+      0.55,
+      0.6
+    ],
+    "deflect": [
+      0.3,
+      0.35,
+      0.4
+    ],
+    "criticalChance": [
+      0,
+      0,
+      0
+    ],
+    "criticalDamage": [
+      0,
+      0,
+      0
+    ],
+    "damage": [
+      7,
+      10,
+      13
+    ],
+    "toss": [
+      2,
+      4,
+      6
+    ],
+    "reach": 1,
+    "animation": "slash",
+    "localized": {
+      "es": {
+        "label": "Teclado",
+        "alias": "keyboard",
+        "slug": "teclado"
+      },
+      "en": {
+        "label": "Keyboard",
+        "alias": "keyboard",
+        "slug": "keyboard"
+      }
+    },
+    "source": {
+      "file": "core/src/brute/weapons.ts",
+      "symbol": "weapons",
+      "line": 143,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/weapons.ts"
+    }
+  },
+  {
+    "id": "knife",
+    "name": "knife",
+    "odds": 80,
+    "types": [
+      "fast",
+      "sharp"
+    ],
+    "tempo": [
+      0.6,
+      0.6,
+      0.6
+    ],
+    "reversal": [
+      0,
+      0,
+      0
+    ],
+    "evasion": [
+      0.1,
+      0.15,
+      0.2
+    ],
+    "dexterity": [
+      0.5,
+      0.55,
+      0.6
+    ],
+    "block": [
+      0,
+      0,
+      0
+    ],
+    "accuracy": [
+      0,
+      0,
+      0
+    ],
+    "disarm": [
+      0,
+      0,
+      0
+    ],
+    "combo": [
+      0.3,
+      0.4,
+      0.5
+    ],
+    "deflect": [
+      0,
+      0,
+      0
+    ],
+    "criticalChance": [
+      0.25,
+      0.25,
+      0.25
+    ],
+    "criticalDamage": [
+      0,
+      0,
+      0
+    ],
+    "damage": [
+      7,
+      10,
+      13
+    ],
+    "toss": [
+      5,
+      7,
+      9
+    ],
+    "reach": 0,
+    "animation": "estoc",
+    "localized": {
+      "es": {
+        "label": "Cuchillo",
+        "alias": "knife",
+        "slug": "cuchillo"
+      },
+      "en": {
+        "label": "Knife",
+        "alias": "knife",
+        "slug": "knife"
+      }
+    },
+    "source": {
+      "file": "core/src/brute/weapons.ts",
+      "symbol": "weapons",
+      "line": 143,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/weapons.ts"
+    }
+  },
+  {
+    "id": "lance",
+    "name": "lance",
+    "odds": 40,
+    "types": [
+      "long"
+    ],
+    "tempo": [
+      1.2,
+      1.2,
+      1.2
+    ],
+    "reversal": [
+      -0.1,
+      -0.1,
+      -0.1
+    ],
+    "evasion": [
+      0,
+      0,
+      0
+    ],
+    "dexterity": [
+      0,
+      0,
+      0
+    ],
+    "block": [
+      0,
+      0,
+      0
+    ],
+    "accuracy": [
+      0,
+      0,
+      0
+    ],
+    "disarm": [
+      0.1,
+      0.15,
+      0.2
+    ],
+    "combo": [
+      0,
+      0,
+      0
+    ],
+    "deflect": [
+      0,
+      0,
+      0
+    ],
+    "criticalChance": [
+      0.15,
+      0.25,
+      0.35
+    ],
+    "criticalDamage": [
+      0,
+      0,
+      0
+    ],
+    "damage": [
+      12,
+      16,
+      20
+    ],
+    "toss": [
+      2,
+      4,
+      6
+    ],
+    "reach": 3,
+    "animation": "estoc",
+    "localized": {
+      "es": {
+        "label": "Lanza",
+        "alias": "lance",
+        "slug": "lanza"
+      },
+      "en": {
+        "label": "Lance",
+        "alias": "lance",
+        "slug": "lance"
+      }
+    },
+    "source": {
+      "file": "core/src/brute/weapons.ts",
+      "symbol": "weapons",
+      "line": 143,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/weapons.ts"
+    }
+  },
+  {
+    "id": "leek",
+    "name": "leek",
+    "odds": 0.4,
+    "types": [
+      "fast",
+      "blunt"
+    ],
+    "tempo": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "reversal": [
+      1,
+      1,
+      1
+    ],
+    "evasion": [
+      0,
+      0,
+      0
+    ],
+    "dexterity": [
+      -1,
+      -1,
+      -1
+    ],
+    "block": [
+      -0.5,
+      -0.5,
+      -0.5
+    ],
+    "accuracy": [
+      2,
+      3,
+      4
+    ],
+    "disarm": [
+      0,
+      0,
+      0
+    ],
+    "combo": [
+      2,
+      3,
+      4
+    ],
+    "deflect": [
+      0,
+      0,
+      0
+    ],
+    "criticalChance": [
+      0,
+      0,
+      0
+    ],
+    "criticalDamage": [
+      0,
+      0,
+      0
+    ],
+    "damage": [
+      5,
+      8,
+      11
+    ],
+    "toss": [
+      2,
+      4,
+      6
+    ],
+    "reach": 1,
+    "animation": "slash",
+    "localized": {
+      "es": {
+        "label": "Puerro",
+        "alias": "leek",
+        "slug": "puerro"
+      },
+      "en": {
+        "label": "Leek",
+        "alias": "leek",
+        "slug": "leek"
+      }
+    },
+    "source": {
+      "file": "core/src/brute/weapons.ts",
+      "symbol": "weapons",
+      "line": 143,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/weapons.ts"
+    }
+  },
+  {
+    "id": "mammothBone",
+    "name": "mammothBone",
+    "odds": 20,
+    "types": [
+      "heavy",
+      "blunt"
+    ],
+    "tempo": [
+      1.6,
+      1.6,
+      1.6
+    ],
+    "reversal": [
+      0,
+      0,
+      0
+    ],
+    "evasion": [
+      0,
+      0,
+      0
+    ],
+    "dexterity": [
+      -0.5,
+      -0.5,
+      -0.5
+    ],
+    "block": [
+      0,
+      0,
+      0
+    ],
+    "accuracy": [
+      0.5,
+      0.55,
+      0.6
+    ],
+    "disarm": [
+      0.1,
+      0.15,
+      0.2
+    ],
+    "combo": [
+      -0.1,
+      -0.1,
+      -0.1
+    ],
+    "deflect": [
+      0,
+      0,
+      0
+    ],
+    "criticalChance": [
+      0.15,
+      0.25,
+      0.35
+    ],
+    "criticalDamage": [
+      0,
+      0,
+      0
+    ],
+    "damage": [
+      14,
+      18,
+      22
+    ],
+    "toss": [
+      5,
+      7,
+      9
+    ],
+    "reach": 1,
+    "animation": "slash",
+    "localized": {
+      "es": {
+        "label": "Hueso de Mamut",
+        "alias": "mammothBone",
+        "slug": "hueso-de-mamut"
+      },
+      "en": {
+        "label": "Mammoth Bone",
+        "alias": "mammothBone",
+        "slug": "mammoth-bone"
+      }
+    },
+    "source": {
+      "file": "core/src/brute/weapons.ts",
+      "symbol": "weapons",
+      "line": 143,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/weapons.ts"
+    }
+  },
+  {
+    "id": "morningStar",
+    "name": "morningStar",
+    "odds": 6,
+    "types": [
+      "heavy",
+      "blunt"
+    ],
+    "tempo": [
+      1.5,
+      1.5,
+      1.5
+    ],
+    "reversal": [
+      0,
+      0,
+      0
+    ],
+    "evasion": [
+      -0.1,
+      -0.1,
+      -0.1
+    ],
+    "block": [
+      0,
+      0,
+      0
+    ],
+    "accuracy": [
+      0.3,
+      0.4,
+      0.5
+    ],
+    "dexterity": [
+      -0.35,
+      -0.35,
+      -0.35
+    ],
+    "disarm": [
+      0.1,
+      0.15,
+      0.2
+    ],
+    "combo": [
+      0,
+      0,
+      0
+    ],
+    "deflect": [
+      0,
+      0,
+      0
+    ],
+    "criticalChance": [
+      0.05,
+      0.1,
+      0.15
+    ],
+    "criticalDamage": [
+      0,
+      0,
+      0
+    ],
+    "damage": [
+      20,
+      30,
+      40
+    ],
+    "toss": [
+      5,
+      7,
+      9
+    ],
+    "reach": 1,
+    "animation": "slash",
+    "localized": {
+      "es": {
+        "label": "Lucero del alba",
+        "alias": "morningStar",
+        "slug": "lucero-del-alba"
+      },
+      "en": {
+        "label": "Morning Star",
+        "alias": "morningStar",
+        "slug": "morning-star"
+      }
+    },
+    "source": {
+      "file": "core/src/brute/weapons.ts",
+      "symbol": "weapons",
+      "line": 143,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/weapons.ts"
+    }
+  },
+  {
+    "id": "mug",
+    "name": "mug",
+    "odds": 0.4,
+    "types": [
+      "fast"
+    ],
+    "tempo": [
+      0.9,
+      0.9,
+      0.9
+    ],
+    "reversal": [
+      0,
+      0,
+      0
+    ],
+    "evasion": [
+      0.15,
+      0.2,
+      0.25
+    ],
+    "dexterity": [
+      0.3,
+      0.4,
+      0.5
+    ],
+    "block": [
+      -0.1,
+      -0.1,
+      -0.1
+    ],
+    "accuracy": [
+      0,
+      0,
+      0
+    ],
+    "disarm": [
+      0,
+      0,
+      0
+    ],
+    "combo": [
+      0.4,
+      0.5,
+      0.6
+    ],
+    "deflect": [
+      0,
+      0,
+      0
+    ],
+    "criticalChance": [
+      0,
+      0,
+      0
+    ],
+    "criticalDamage": [
+      0,
+      0,
+      0
+    ],
+    "damage": [
+      8,
+      12,
+      16
+    ],
+    "toss": [
+      2,
+      4,
+      6
+    ],
+    "reach": 0,
+    "animation": "estoc",
+    "localized": {
+      "es": {
+        "label": "Taza",
+        "alias": "mug",
+        "slug": "taza"
+      },
+      "en": {
+        "label": "Mug",
+        "alias": "mug",
+        "slug": "mug"
+      }
+    },
+    "source": {
+      "file": "core/src/brute/weapons.ts",
+      "symbol": "weapons",
+      "line": 143,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/weapons.ts"
+    }
+  },
+  {
+    "id": "noodleBowl",
+    "name": "noodleBowl",
+    "odds": 0.4,
+    "types": [
+      "thrown"
+    ],
+    "tempo": [
+      0.45,
+      0.45,
+      0.45
+    ],
+    "reversal": [
+      0,
+      0,
+      0
+    ],
+    "evasion": [
+      0.1,
+      0.15,
+      0.2
+    ],
+    "dexterity": [
+      0,
+      0,
+      0
+    ],
+    "block": [
+      -0.1,
+      -0.1,
+      -0.1
+    ],
+    "accuracy": [
+      0,
+      0,
+      0
+    ],
+    "disarm": [
+      0,
+      0,
+      0
+    ],
+    "combo": [
+      0.3,
+      0.4,
+      0.5
+    ],
+    "deflect": [
+      0,
+      0,
+      0
+    ],
+    "criticalChance": [
+      0,
+      0,
+      0
+    ],
+    "criticalDamage": [
+      0,
+      0,
+      0
+    ],
+    "damage": [
+      10,
+      15,
+      20
+    ],
+    "toss": [
+      2,
+      4,
+      6
+    ],
+    "reach": 0,
+    "animation": "fist",
+    "localized": {
+      "es": {
+        "label": "Cuenco de fideos",
+        "alias": "noodleBowl",
+        "slug": "cuenco-de-fideos"
+      },
+      "en": {
+        "label": "Noodle Bowl",
+        "alias": "noodleBowl",
+        "slug": "noodle-bowl"
+      }
+    },
+    "source": {
+      "file": "core/src/brute/weapons.ts",
+      "symbol": "weapons",
+      "line": 143,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/weapons.ts"
+    }
+  },
+  {
+    "id": "piopio",
+    "name": "piopio",
+    "odds": 0.4,
+    "types": [
+      "thrown"
+    ],
+    "tempo": [
+      0.32,
+      0.32,
+      0.32
+    ],
+    "reversal": [
+      0,
+      0,
+      0
+    ],
+    "evasion": [
+      0.5,
+      0.55,
+      0.6
+    ],
+    "dexterity": [
+      0,
+      0,
+      0
+    ],
+    "block": [
+      -0.1,
+      -0.1,
+      -0.1
+    ],
+    "accuracy": [
+      0,
+      0,
+      0
+    ],
+    "disarm": [
+      0.5,
+      0.55,
+      0.6
+    ],
+    "combo": [
+      0,
+      0,
+      0
+    ],
+    "deflect": [
+      0,
+      0,
+      0
+    ],
+    "criticalChance": [
+      0,
+      0,
+      0
+    ],
+    "criticalDamage": [
+      0,
+      0,
+      0
+    ],
+    "damage": [
+      5,
+      8,
+      11
+    ],
+    "toss": [
+      2,
+      4,
+      6
+    ],
+    "reach": 0,
+    "animation": "fist",
+    "localized": {
+      "es": {
+        "label": "Pajarito",
+        "alias": "piopio",
+        "slug": "pajarito"
+      },
+      "en": {
+        "label": "Pio Pio",
+        "alias": "piopio",
+        "slug": "pio-pio"
+      }
+    },
+    "source": {
+      "file": "core/src/brute/weapons.ts",
+      "symbol": "weapons",
+      "line": 143,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/weapons.ts"
+    }
+  },
+  {
+    "id": "racquet",
+    "name": "racquet",
+    "odds": 0.4,
+    "types": [
+      "fast",
+      "blunt"
+    ],
+    "tempo": [
+      0.8,
+      0.8,
+      0.8
+    ],
+    "reversal": [
+      1,
+      1.5,
+      2
+    ],
+    "evasion": [
+      0.1,
+      0.15,
+      0.2
+    ],
+    "dexterity": [
+      0,
+      0,
+      0
+    ],
+    "block": [
+      0.2,
+      0.25,
+      0.3
+    ],
+    "accuracy": [
+      0,
+      0,
+      0
+    ],
+    "disarm": [
+      0,
+      0,
+      0
+    ],
+    "combo": [
+      0,
+      0,
+      0
+    ],
+    "deflect": [
+      0.5,
+      0.55,
+      0.6
+    ],
+    "criticalChance": [
+      0,
+      0,
+      0
+    ],
+    "criticalDamage": [
+      0,
+      0,
+      0
+    ],
+    "damage": [
+      6,
+      9,
+      12
+    ],
+    "toss": [
+      2,
+      4,
+      6
+    ],
+    "reach": 1,
+    "animation": "slash",
+    "localized": {
+      "es": {
+        "label": "Raqueta",
+        "alias": "racquet",
+        "slug": "raqueta"
+      },
+      "en": {
+        "label": "Racquet",
+        "alias": "racquet",
+        "slug": "racquet"
+      }
+    },
+    "source": {
+      "file": "core/src/brute/weapons.ts",
+      "symbol": "weapons",
+      "line": 143,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/weapons.ts"
+    }
+  },
+  {
+    "id": "sai",
+    "name": "sai",
+    "odds": 6,
+    "types": [
+      "fast"
+    ],
+    "tempo": [
+      0.6,
+      0.6,
+      0.6
+    ],
+    "reversal": [
+      0,
+      0,
+      0
+    ],
+    "evasion": [
+      0.1,
+      0.15,
+      0.2
+    ],
+    "dexterity": [
+      0.25,
+      0.35,
+      0.45
+    ],
+    "block": [
+      0.3,
+      0.35,
+      0.4
+    ],
+    "accuracy": [
+      0,
+      0,
+      0
+    ],
+    "disarm": [
+      0.75,
+      0.8,
+      0.85
+    ],
+    "combo": [
+      0.3,
+      0.35,
+      0.4
+    ],
+    "deflect": [
+      0.25,
+      0.35,
+      0.45
+    ],
+    "criticalChance": [
+      0,
+      0,
+      0
+    ],
+    "criticalDamage": [
+      0,
+      0,
+      0
+    ],
+    "damage": [
+      8,
+      12,
+      16
+    ],
+    "toss": [
+      5,
+      7,
+      9
+    ],
+    "reach": 0,
+    "animation": "estoc",
+    "localized": {
+      "es": {
+        "label": "Sai",
+        "alias": "sai",
+        "slug": "sai"
+      },
+      "en": {
+        "label": "Sai",
+        "alias": "sai",
+        "slug": "sai"
+      }
+    },
+    "source": {
+      "file": "core/src/brute/weapons.ts",
+      "symbol": "weapons",
+      "line": 143,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/weapons.ts"
+    }
+  },
+  {
+    "id": "scimitar",
+    "name": "scimitar",
+    "odds": 6,
+    "types": [
+      "sharp"
+    ],
+    "tempo": [
+      0.8,
+      0.8,
+      0.8
+    ],
+    "reversal": [
+      0,
+      0,
+      0
+    ],
+    "evasion": [
+      0,
+      0,
+      0
+    ],
+    "dexterity": [
+      0.2,
+      0.3,
+      0.4
+    ],
+    "block": [
+      0.1,
+      0.15,
+      0.2
+    ],
+    "accuracy": [
+      0,
+      0,
+      0
+    ],
+    "disarm": [
+      0,
+      0,
+      0
+    ],
+    "combo": [
+      0.15,
+      0.25,
+      0.35
+    ],
+    "deflect": [
+      0,
+      0,
+      0
+    ],
+    "criticalChance": [
+      0.05,
+      0.1,
+      0.15
+    ],
+    "criticalDamage": [
+      0,
+      0,
+      0
+    ],
+    "damage": [
+      10,
+      15,
+      20
+    ],
+    "toss": [
+      3,
+      5,
+      7
+    ],
+    "reach": 1,
+    "animation": "slash",
+    "localized": {
+      "es": {
+        "label": "Cimitarra",
+        "alias": "scimitar",
+        "slug": "cimitarra"
+      },
+      "en": {
+        "label": "Scimitar",
+        "alias": "scimitar",
+        "slug": "scimitar"
+      }
+    },
+    "source": {
+      "file": "core/src/brute/weapons.ts",
+      "symbol": "weapons",
+      "line": 143,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/weapons.ts"
+    }
+  },
+  {
+    "id": "shuriken",
+    "name": "shuriken",
+    "odds": 8,
+    "types": [
+      "thrown"
+    ],
+    "tempo": [
+      0.12,
+      0.12,
+      0.12
+    ],
+    "reversal": [
+      0,
+      0,
+      0
+    ],
+    "evasion": [
+      0.15,
+      0.2,
+      0.25
+    ],
+    "dexterity": [
+      0,
+      0,
+      0
+    ],
+    "block": [
+      -0.1,
+      -0.1,
+      -0.1
+    ],
+    "accuracy": [
+      0,
+      0,
+      0
+    ],
+    "disarm": [
+      -0.5,
+      -0.5,
+      -0.5
+    ],
+    "combo": [
+      0.3,
+      0.4,
+      0.5
+    ],
+    "deflect": [
+      0,
+      0,
+      0
+    ],
+    "criticalChance": [
+      0,
+      0,
+      0
+    ],
+    "criticalDamage": [
+      0,
+      0,
+      0
+    ],
+    "damage": [
+      3,
+      5,
+      7
+    ],
+    "toss": [
+      5,
+      7,
+      9
+    ],
+    "reach": 0,
+    "animation": "fist",
+    "localized": {
+      "es": {
+        "label": "Shuriken",
+        "alias": "shuriken",
+        "slug": "shuriken"
+      },
+      "en": {
+        "label": "Shuriken",
+        "alias": "shuriken",
+        "slug": "shuriken"
+      }
+    },
+    "source": {
+      "file": "core/src/brute/weapons.ts",
+      "symbol": "weapons",
+      "line": 143,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/weapons.ts"
+    }
+  },
+  {
+    "id": "sword",
+    "name": "sword",
+    "odds": 4,
+    "types": [
+      "sharp"
+    ],
+    "tempo": [
+      1.8,
+      1.8,
+      1.8
+    ],
+    "reversal": [
+      0,
+      0,
+      0
+    ],
+    "evasion": [
+      -0.2,
+      -0.2,
+      -0.2
+    ],
+    "dexterity": [
+      0.1,
+      0.15,
+      0.2
+    ],
+    "block": [
+      0,
+      0,
+      0
+    ],
+    "accuracy": [
+      -0.2,
+      -0.2,
+      -0.2
+    ],
+    "disarm": [
+      0.1,
+      0.15,
+      0.2
+    ],
+    "combo": [
+      0,
+      0,
+      0
+    ],
+    "deflect": [
+      0,
+      0,
+      0
+    ],
+    "criticalChance": [
+      0.05,
+      0.1,
+      0.15
+    ],
+    "criticalDamage": [
+      0,
+      0,
+      0
+    ],
+    "damage": [
+      28,
+      36,
+      44
+    ],
+    "toss": [
+      5,
+      7,
+      9
+    ],
+    "reach": 2,
+    "animation": "slash",
+    "localized": {
+      "es": {
+        "label": "Espada",
+        "alias": "sword",
+        "slug": "espada"
+      },
+      "en": {
+        "label": "Sword",
+        "alias": "sword",
+        "slug": "sword"
+      }
+    },
+    "source": {
+      "file": "core/src/brute/weapons.ts",
+      "symbol": "weapons",
+      "line": 143,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/weapons.ts"
+    }
+  },
+  {
+    "id": "trident",
+    "name": "trident",
+    "odds": 10,
+    "types": [
+      "long"
+    ],
+    "tempo": [
+      1.4,
+      1.4,
+      1.4
+    ],
+    "reversal": [
+      0.05,
+      0.1,
+      0.15
+    ],
+    "evasion": [
+      0,
+      0,
+      0
+    ],
+    "dexterity": [
+      0,
+      0,
+      0
+    ],
+    "block": [
+      0,
+      0,
+      0
+    ],
+    "accuracy": [
+      0,
+      0,
+      0
+    ],
+    "disarm": [
+      0.2,
+      0.3,
+      0.4
+    ],
+    "combo": [
+      0,
+      0,
+      0
+    ],
+    "deflect": [
+      0,
+      0,
+      0
+    ],
+    "criticalChance": [
+      0.05,
+      0.1,
+      0.15
+    ],
+    "criticalDamage": [
+      0,
+      0,
+      0
+    ],
+    "damage": [
+      14,
+      18,
+      22
+    ],
+    "toss": [
+      3,
+      5,
+      7
+    ],
+    "reach": 3,
+    "animation": "estoc",
+    "localized": {
+      "es": {
+        "label": "Tridente",
+        "alias": "trident",
+        "slug": "tridente"
+      },
+      "en": {
+        "label": "Trident",
+        "alias": "trident",
+        "slug": "trident"
+      }
+    },
+    "source": {
+      "file": "core/src/brute/weapons.ts",
+      "symbol": "weapons",
+      "line": 143,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/weapons.ts"
+    }
+  },
+  {
+    "id": "trombone",
+    "name": "trombone",
+    "odds": 0.4,
+    "types": [
+      "heavy",
+      "blunt"
+    ],
+    "tempo": [
+      2.5,
+      2.5,
+      2.5
+    ],
+    "reversal": [
+      0,
+      0,
+      0
+    ],
+    "evasion": [
+      0,
+      0,
+      0
+    ],
+    "dexterity": [
+      -0.3,
+      -0.3,
+      -0.3
+    ],
+    "block": [
+      0.2,
+      0.25,
+      0.3
+    ],
+    "accuracy": [
+      0.2,
+      0.25,
+      0.3
+    ],
+    "disarm": [
+      0.5,
+      0.55,
+      0.6
+    ],
+    "combo": [
+      0.3,
+      0.35,
+      0.4
+    ],
+    "deflect": [
+      0,
+      0,
+      0
+    ],
+    "criticalChance": [
+      -0.1,
+      -0.1,
+      -0.1
+    ],
+    "criticalDamage": [
+      0,
+      0,
+      0
+    ],
+    "damage": [
+      20,
+      25,
+      30
+    ],
+    "toss": [
+      2,
+      4,
+      6
+    ],
+    "reach": 2,
+    "animation": "slash",
+    "localized": {
+      "es": {
+        "label": "Trombón",
+        "alias": "trombone",
+        "slug": "trombon"
+      },
+      "en": {
+        "label": "Trombone",
+        "alias": "trombone",
+        "slug": "trombone"
+      }
+    },
+    "source": {
+      "file": "core/src/brute/weapons.ts",
+      "symbol": "weapons",
+      "line": 143,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/weapons.ts"
+    }
+  },
+  {
+    "id": "whip",
+    "name": "whip",
+    "odds": 3,
+    "types": [
+      "long"
+    ],
+    "tempo": [
+      1.5,
+      1.5,
+      1.5
+    ],
+    "reversal": [
+      -0.1,
+      -0.1,
+      -0.1
+    ],
+    "evasion": [
+      0.3,
+      0.35,
+      0.4
+    ],
+    "dexterity": [
+      0.5,
+      0.55,
+      0.6
+    ],
+    "block": [
+      -0.2,
+      -0.2,
+      -0.2
+    ],
+    "accuracy": [
+      -0.2,
+      -0.2,
+      -0.2
+    ],
+    "disarm": [
+      0.3,
+      0.35,
+      0.4
+    ],
+    "combo": [
+      0.35,
+      0.4,
+      0.45
+    ],
+    "deflect": [
+      0,
+      0,
+      0
+    ],
+    "criticalChance": [
+      0,
+      0,
+      0
+    ],
+    "criticalDamage": [
+      0,
+      0,
+      0
+    ],
+    "damage": [
+      10,
+      15,
+      20
+    ],
+    "toss": [
+      5,
+      7,
+      9
+    ],
+    "reach": 5,
+    "animation": "whip",
+    "localized": {
+      "es": {
+        "label": "Látigo",
+        "alias": "whip",
+        "slug": "latigo"
+      },
+      "en": {
+        "label": "Whip",
+        "alias": "whip",
+        "slug": "whip"
+      }
+    },
+    "source": {
+      "file": "core/src/brute/weapons.ts",
+      "symbol": "weapons",
+      "line": 143,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/weapons.ts"
+    }
+  }
+]

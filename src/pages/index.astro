@@ -1,0 +1,5 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+const base = import.meta.env.BASE_URL;
+---
+<SiteLayout locale="es" title="El Bruto / La Brute" routePath="" neutral={true}><section class="hero"><div><p class="eyebrow">EternalTwin</p><h1>Bruto Wiki</h1><p class="hero-intro">Una guía de juego para El Bruto. / A gameplay guide to La Brute.</p><div class="inline-links"><a class="button-primary" href={`${base}es/`} hreflang="es" data-remember-language>Español</a><a class="button-secondary" href={`${base}en/`} hreflang="en" data-remember-language>English</a></div></div></section></SiteLayout>

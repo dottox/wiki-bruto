@@ -1,0 +1,148 @@
+---
+import '../styles/global.css';
+import type { Locale } from '../lib/site-data';
+import { ui } from '../lib/site-data';
+const { locale, title, description, routePath, alternatePath, neutral = false } = Astro.props as { locale: Locale; title: string; description?: string; routePath?: string; alternatePath?: string; neutral?: boolean };
+const text = ui[locale ?? 'es'];
+const base = import.meta.env.BASE_URL;
+const urlFor = (path: string) => `${base}${path.replace(/^\/+/, '')}${path && !path.endsWith('/') ? '/' : ''}`;
+const current = routePath ?? `${locale}`;
+const canonical = new URL(urlFor(current), Astro.site).toString();
+const altLocale = locale === 'es' ? 'en' : 'es';
+const alternate = alternatePath ? urlFor(alternatePath) : urlFor(`${altLocale}`);
+const nav = locale === 'es'
+  ? [{ label: text.home, path: 'es' }, { label: text.start, path: 'es/empezar' }, { label: text.progression, path: 'es/progresion' }, { label: text.stats, path: 'es/atributos' }, { label: text.combat, path: 'es/combate' }, { label: text.weapons, path: 'es/armas' }, { label: text.skills, path: 'es/habilidades' }, { label: text.pets, path: 'es/mascotas' }, { label: text.modes, path: 'es/torneos' }]
+  : [{ label: text.home, path: 'en' }, { label: text.start, path: 'en/getting-started' }, { label: text.progression, path: 'en/progression' }, { label: text.stats, path: 'en/stats' }, { label: text.combat, path: 'en/combat' }, { label: text.weapons, path: 'en/weapons' }, { label: text.skills, path: 'en/skills' }, { label: text.pets, path: 'en/pets' }, { label: text.modes, path: 'en/tournaments' }];
+---
+<!doctype html>
+<html lang={locale ?? 'es'}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content={description ?? text.description} />
+    <meta name="wiki-base" content={base} />
+    <meta name="theme-color" content="#f6f3ec" />
+    <link rel="canonical" href={canonical} />
+    {!neutral && <link rel="alternate" hreflang={locale} href={canonical} />}
+    {!neutral && <link rel="alternate" hreflang={altLocale} href={new URL(alternate, Astro.site).toString()} />}
+    <link rel="alternate" hreflang="x-default" href={new URL(urlFor(''), Astro.site).toString()} />
+    <link rel="icon" type="image/svg+xml" href={`${base}favicon.svg`} />
+    <title>{title} · {text.siteName}</title>
+    <script is:inline>
+      (() => {
+        let choice = 'system';
+        try { choice = localStorage.getItem('bruto-wiki-theme') || 'system'; } catch {}
+        const root = document.documentElement;
+        root.dataset.themeSetting = choice;
+        const dark = choice === 'dark' || (choice === 'system' && matchMedia('(prefers-color-scheme: dark)').matches);
+        if (dark) root.dataset.theme = 'dark';
+        else if (choice === 'light') root.dataset.theme = 'light';
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">{text.skip}</a>
+    <header class="site-header" data-pagefind-ignore>
+      <div class="header-inner">
+        <a class="brand" href={urlFor(locale ? `${locale}` : '')} aria-label={text.siteName}>
+          <span class="brand-mark" aria-hidden="true">B</span><span>{text.siteName}</span>
+        </a>
+        {!neutral && <nav class="primary-nav" aria-label={locale === 'es' ? 'Navegación principal' : 'Main navigation'}>
+          {nav.map((item) => <a href={urlFor(item.path)}>{item.label}</a>)}
+          <a href={urlFor(locale === 'es' ? 'es/buscar' : 'en/search')}>{text.search}</a>
+        </nav>}
+        <div class="header-controls">
+          {neutral ? (
+            <span class="muted locale-note">Español / English</span>
+          ) : (
+            <>
+              <label class="control-label" for="language-switch">{text.language}</label>
+              <a id="language-switch" class="language-link" href={alternate} lang={altLocale} hreflang={altLocale} data-remember-language title={altLocale === 'es' ? 'Español' : 'English'}>{altLocale === 'es' ? 'ES' : 'EN'}</a>
+            </>
+          )}
+          <label class="control-label" for="theme-select">{text.theme}</label>
+          <select id="theme-select" class="theme-select" data-theme-control aria-label={text.theme}>
+            <option value="system">{text.system}</option>
+            <option value="light">{text.light}</option>
+            <option value="dark">{text.dark}</option>
+          </select>
+        </div>
+      </div>
+    </header>
+    <main id="main-content" class="page-shell"><slot /></main>
+    <footer class="site-footer" data-pagefind-ignore>
+      <div class="footer-inner">
+        <div>
+          <p><strong>{text.siteName}</strong> · {text.footer}</p>
+          <p><a href="https://mybrute.eternaltwin.org/" rel="external">{text.official}</a> · <a href={urlFor(locale === 'es' ? 'es/fuentes' : 'en/sources')}>{text.sources}</a></p>
+          <p class="footer-small">{text.save}</p>
+        </div>
+        <div class="footer-links"><a href={urlFor('es')}>Español</a><a href={urlFor('en')}>English</a></div>
+      </div>
+    </footer>
+    <script is:inline type="module">
+      const themeControl = document.querySelector('[data-theme-control]');
+      const root = document.documentElement;
+      let stored = 'system';
+      try { stored = localStorage.getItem('bruto-wiki-theme') || 'system'; } catch {}
+      if (themeControl) themeControl.value = stored;
+      const applyTheme = (choice) => {
+        root.dataset.themeSetting = choice;
+        if (choice === 'dark' || (choice === 'system' && matchMedia('(prefers-color-scheme: dark)').matches)) root.dataset.theme = 'dark';
+        else if (choice === 'light') root.dataset.theme = 'light';
+        else root.removeAttribute('data-theme');
+      };
+      themeControl?.addEventListener('change', () => {
+        try { localStorage.setItem('bruto-wiki-theme', themeControl.value); } catch {}
+        applyTheme(themeControl.value);
+      });
+      matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change', () => {
+        if ((themeControl?.value || 'system') === 'system') applyTheme('system');
+      });
+      if (document.querySelector('.primary-nav')) { try { localStorage.setItem('bruto-wiki-locale', document.documentElement.lang); } catch {} }
+      const forms = document.querySelectorAll('[data-wiki-search]');
+      let pagefindPromise;
+      const loadPagefind = () => {
+        if (!pagefindPromise) {
+          const base = document.querySelector('[data-pagefind-base]')?.getAttribute('data-pagefind-base') || '/';
+          pagefindPromise = import(`${base}pagefind/pagefind.js`);
+        }
+        return pagefindPromise;
+      };
+      for (const form of forms) {
+        const input = form.querySelector('input[type="search"]');
+        const list = form.querySelector('[data-search-results]');
+        const live = form.querySelector('[data-search-status]');
+        let timer;
+        let current = '';
+        const run = async () => {
+          const query = input?.value.trim() || '';
+          if (query.length < 2 || !list) { list.replaceChildren(); if (live) live.textContent = ''; return; }
+          current = query;
+          try {
+            const pagefind = await loadPagefind();
+            const found = await pagefind.search(query);
+            const items = await Promise.all(found.results.slice(0, 6).map((result) => result.data()));
+            if (query !== current) return;
+            list.replaceChildren();
+            for (const item of items) {
+              const link = document.createElement('a');
+              link.className = 'search-result';
+              link.href = item.url;
+              const title = document.createElement('span'); title.className = 'search-result-title'; title.textContent = item.meta?.title || item.url;
+              const excerpt = document.createElement('span'); excerpt.className = 'search-result-excerpt'; excerpt.textContent = item.excerpt || '';
+              link.append(title, excerpt); list.append(link);
+            }
+            if (live) live.textContent = items.length ? `${items.length} ${document.documentElement.lang === 'es' ? 'resultados' : 'results'}` : (document.documentElement.lang === 'es' ? 'No se encontraron resultados.' : 'No results found.');
+          } catch { if (live) live.textContent = document.documentElement.lang === 'es' ? 'El índice no está disponible. Usá los catálogos.' : 'Search is unavailable. Browse the catalogues.'; }
+        };
+        input?.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(run, 160); });
+        if (input && new URLSearchParams(location.search).has('q')) { input.value = new URLSearchParams(location.search).get('q') || ''; run(); }
+      }
+      for (const link of document.querySelectorAll('[data-remember-language]')) link.addEventListener('click', () => {
+        try { localStorage.setItem('bruto-wiki-locale', link.getAttribute('hreflang') || 'es'); } catch {}
+      });
+    </script>
+  </body>
+</html>

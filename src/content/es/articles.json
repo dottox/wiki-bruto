@@ -1,0 +1,189 @@
+[
+  {
+    "id": "getting-started",
+    "slug": "empezar",
+    "title": "Tu primera jornada en la arena",
+    "summary": "Creá un bruto, jugá combates y entendé qué cambia al subir de nivel.",
+    "sections": [
+      {
+        "id": "tu-bruto",
+        "title": "Conocé a tu bruto",
+        "paragraphs": [
+          "La celda reúne lo necesario para seguir el progreso del bruto: nivel, puntos de vida, atributos, armas, habilidades, mascotas y combates que le quedan.",
+          "La Fuerza, la Agilidad, la Velocidad y los puntos de vida forman la base del bruto. Las habilidades, el arma activa y la mascota agregan efectos propios."
+        ],
+        "links": [
+          { "label": "Leer los atributos", "href": "/es/atributos/" },
+          { "label": "Consultar el catálogo de armas", "href": "/es/armas/" }
+        ]
+      },
+      {
+        "id": "elegi-rival",
+        "title": "Elegí un rival y mirá el combate",
+        "paragraphs": [
+          "En la arena seleccionás un rival antes del combate. El resultado se reproduce automáticamente y podés seguir acciones como golpes, esquivas, bloqueos, ataques especiales y cambios de arma.",
+          "El cupo diario normal es de seis combates. Vendaje añade dos combates si tu bruto tiene la habilidad. El cupo se renueva por día UTC.",
+          "Si tu bruto tiene una subida de nivel pendiente, el juego te pide resolverla antes de volver a la arena."
+        ],
+        "links": [
+          { "label": "Cómo se resuelve un combate", "href": "/es/combate/" },
+          { "label": "Qué hace Vendaje", "href": "/es/habilidades/vendaje/" }
+        ]
+      },
+      {
+        "id": "subir-nivel",
+        "title": "Al subir de nivel, elegís una mejora",
+        "paragraphs": [
+          "La experiencia habilita una elección. Según las opciones que aparecen, podés sumar un atributo o recibir un arma, una habilidad o una mascota. Las nuevas mejoras pueden aparecer en grados superiores.",
+          "La elección no borra tu estilo de juego. Mirá qué problema querés resolver en combate y compará cada efecto con el arma y las habilidades de tu bruto."
+        ],
+        "callout": {
+          "title": "Una decisión con contexto",
+          "text": "Más Fuerza cambia el término de daño de los golpes cuerpo a cuerpo. Agilidad ayuda con la evasión y el primer intento de combo. Velocidad adelanta la iniciativa y reduce la demora entre acciones."
+        },
+        "links": [
+          { "label": "Comparar atributos", "href": "/es/atributos/" },
+          { "label": "Elegir entre dos mejoras", "href": "/es/guias/elegir-mejoras/" }
+        ]
+      },
+      {
+        "id": "volver-manana",
+        "title": "Seguí el progreso día a día",
+        "paragraphs": [
+          "Cuando termines los combates disponibles, podés consultar las peleas, estudiar una repetición o explorar las fichas del juego. El rango, la ascensión, los torneos y los clanes se explican en guías separadas.",
+          "La primera regla para aprender el juego es observar la acción concreta. Una cifra del arma puede modificar varios tipos de tirada y su efecto depende de quién ataca, quién defiende y cómo se realiza el ataque."
+        ],
+        "links": [
+          { "label": "Empezar por el combate", "href": "/es/combate/" },
+          { "label": "Abrir el juego", "href": "https://mybrute.eternaltwin.org/" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "combat",
+    "slug": "combate",
+    "title": "Cómo funciona un combate",
+    "summary": "Seguí el orden de las acciones y aprendé qué atributos intervienen en cada defensa.",
+    "sections": [
+      {
+        "id": "orden",
+        "title": "Quién actúa y cuándo",
+        "paragraphs": [
+          "La iniciativa determina quién empieza. Después de cada acción, el motor calcula la demora hasta la próxima mediante Velocidad, tempo del arma y modificadores de velocidad de golpe.",
+          "Una demora menor adelanta la siguiente acción. Por eso, la Velocidad del bruto y el tempo del arma afectan partes distintas del ritmo del combate."
+        ],
+        "links": [
+          { "label": "Entender la Velocidad", "href": "/es/atributos/velocidad/" },
+          { "label": "Comparar el tempo de armas", "href": "/es/armas/" }
+        ]
+      },
+      {
+        "id": "defensas",
+        "title": "Una defensa responde a una tirada",
+        "paragraphs": [
+          "En cuerpo a cuerpo, el rival puede contraatacar antes de recibir el golpe. Si el ataque sigue, puede bloquearse o esquivarse. Una reversión puede devolver la ofensiva al defensor.",
+          "La Agilidad del defensor se compara con la del atacante para modificar la posibilidad de esquiva. Evasión también contribuye a esa defensa. La Precisión y la Destreza del atacante reducen la evasión del rival.",
+          "El bloqueo usa el Bloqueo del defensor y resta la Precisión del atacante. Los bloqueos de proyectiles tienen una tirada más difícil."
+        ],
+        "callout": {
+          "title": "La Destreza pertenece al atacante",
+          "text": "La Destreza del arma activa ayuda a superar la evasión del rival. Su valor depende del arma. Agilidad, en cambio, compara directamente los atributos de quien esquiva y quien ataca."
+        },
+        "links": [
+          { "label": "Qué hace la Agilidad", "href": "/es/atributos/agilidad/" },
+          { "label": "Qué significa Destreza", "href": "/es/atributos/destreza/" }
+        ]
+      },
+      {
+        "id": "danio",
+        "title": "Daño de los golpes cuerpo a cuerpo",
+        "paragraphs": [
+          "En un golpe normal, el daño parte del daño base del arma y suma Fuerza. Cuanto mayor sea el daño base, mayor es el aporte de cada punto de Fuerza. Después pueden actuar las habilidades, la variación aleatoria, los críticos y la armadura del objetivo.",
+          "Manos descubiertas usan su propio daño base. Rompecuellos sigue una fórmula separada que depende de la Fuerza del objetivo."
+        ],
+        "links": [
+          { "label": "Entender la Fuerza", "href": "/es/atributos/fuerza/" },
+          { "label": "Ver todas las armas", "href": "/es/armas/" },
+          { "label": "Habilidades que modifican el daño", "href": "/es/habilidades/" }
+        ]
+      },
+      {
+        "id": "lanzamientos",
+        "title": "Los lanzamientos tienen su propia regla",
+        "paragraphs": [
+          "Al lanzar un arma, Fuerza y Agilidad se suman al daño con coeficientes distintos. El cálculo no pasa por la reducción de armadura que se aplica al golpe cuerpo a cuerpo.",
+          "El daño lanzado todavía puede anularse mediante bloqueo, evasión o desvío. Una habilidad, una condición del arma o un modificador diario también puede cambiar el resultado."
+        ],
+        "links": [
+          { "label": "Revisar la fórmula de lanzamiento", "href": "/es/atributos/fuerza/" },
+          { "label": "Explorar armas arrojadizas", "href": "/es/armas/?tipo=arrojadiza" },
+          { "label": "Consultar los modificadores", "href": "/es/combate/" }
+        ]
+      },
+      {
+        "id": "combos",
+        "title": "Combos, armas y efectos",
+        "paragraphs": [
+          "La posibilidad inicial de combo combina Combo del arma o del bruto con Agilidad. Al continuar una cadena, la probabilidad va disminuyendo. Un contraataque no inicia la misma secuencia de combos.",
+          "Las habilidades especiales tienen sus propias condiciones, usos y objetivos. Algunas alteran el arma, cambian de dueño a una mascota o aplican estados que impiden acciones posteriores."
+        ],
+        "links": [
+          { "label": "Explorar armas por grado", "href": "/es/armas/" },
+          { "label": "Explorar habilidades", "href": "/es/habilidades/" },
+          { "label": "Consultar mascotas", "href": "/es/mascotas/" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "choosing-upgrades",
+    "slug": "elegir-mejoras",
+    "title": "Cómo elegir entre dos mejoras",
+    "summary": "Compará el efecto de un atributo con el del arma, la habilidad o la mascota disponible.",
+    "sections": [
+      {
+        "id": "que-buscas",
+        "title": "Primero, identificá qué querés cambiar",
+        "paragraphs": [
+          "Una mejora puede aumentar el daño por golpe, la posibilidad de encadenar ataques, la defensa o la frecuencia de acción. Buscá la acción concreta que limita a tu bruto antes de elegir."
+        ],
+        "bullets": [
+          "Si tus golpes conectan, pero les falta daño, fijate en Fuerza y en el daño base de tu arma.",
+          "Si te esquivan o querés encadenar más ataques, compará Agilidad, Evasión y Combo.",
+          "Si tu rival actúa muchas veces entre tus turnos, compará Velocidad y el tempo del arma.",
+          "Si perdés porque el combate se prolonga, revisá PV, armadura, Bloqueo y efectos de supervivencia."
+        ]
+      },
+      {
+        "id": "arma-importa",
+        "title": "La respuesta cambia según el arma",
+        "paragraphs": [
+          "En un golpe cuerpo a cuerpo normal, Fuerza suma más al término de daño cuando el arma tiene una base alta. Con Martillo de grado 1 y daño base 55, 10 puntos adicionales de Fuerza suman 29,5 al término previo a los multiplicadores y a la variación.",
+          "Al lanzar Shuriken, el término suma 0,10 por punto de Fuerza y 0,15 por punto de Agilidad. Diez puntos agregan 1 de Fuerza o 1,5 de Agilidad, antes del azar y los modificadores."
+        ],
+        "callout": {
+          "title": "Elegí para la acción que querés mejorar",
+          "text": "La comparación de Shuriken aplica a su daño lanzado. No implica que Agilidad siempre sea mejor para el resto de las acciones del bruto."
+        },
+        "links": [
+          { "label": "Martillo", "href": "/es/armas/martillo/" },
+          { "label": "Shuriken", "href": "/es/armas/shuriken/" }
+        ]
+      },
+      {
+        "id": "mejora-activa",
+        "title": "Tené en cuenta las otras opciones",
+        "paragraphs": [
+          "Un arma nueva suma un perfil de combate, pero puede que tu bruto no la use en cada turno. Una habilidad puede requerir un tipo de arma o un estado concreto. Una mascota aporta sus propios atributos y comparte otras consecuencias con su dueño.",
+          "Al comparar los grados, observá el signo de cada valor, el tipo de arma y si el efecto aumenta, se reduce o permanece fijo."
+        ],
+        "links": [
+          { "label": "Comparador de armas", "href": "/es/armas/comparar/" },
+          { "label": "Ver habilidades", "href": "/es/habilidades/" },
+          { "label": "Ver mascotas", "href": "/es/mascotas/" }
+        ]
+      }
+    ]
+  }
+]

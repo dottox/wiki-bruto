@@ -1,0 +1,3485 @@
+[
+  {
+    "id": "wins",
+    "rarety": "common",
+    "illustration": "wins.svg",
+    "onePerFight": true,
+    "titleRequirements": [
+      250,
+      500,
+      1000,
+      2500,
+      5000
+    ],
+    "localized": {
+      "es": {
+        "label": "Combates ganados",
+        "alias": "wins"
+      },
+      "en": {
+        "label": "Fights won",
+        "alias": "wins"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "defeats",
+    "rarety": "common",
+    "illustration": "defeats.svg",
+    "onePerFight": true,
+    "titleRequirements": [
+      250,
+      500,
+      1000,
+      2500,
+      5000
+    ],
+    "localized": {
+      "es": {
+        "label": "Combates perdidos",
+        "alias": "defeats"
+      },
+      "en": {
+        "label": "Fights lost",
+        "alias": "defeats"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "flawless",
+    "rarety": "rare",
+    "illustration": "flawless.svg",
+    "onePerFight": true,
+    "titleRequirements": [
+      10,
+      25,
+      50,
+      100,
+      250
+    ],
+    "localized": {
+      "es": {
+        "label": "Impecable",
+        "alias": "flawless"
+      },
+      "en": {
+        "label": "Perfection",
+        "alias": "flawless"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "winWith1HP",
+    "rarety": "epic",
+    "illustration": "winWith1HP.svg",
+    "onePerFight": true,
+    "titleRequirements": [
+      5,
+      10,
+      25,
+      50,
+      100
+    ],
+    "localized": {
+      "es": {
+        "label": "Superviviente",
+        "alias": "winWith1HP"
+      },
+      "en": {
+        "label": "Survivor",
+        "alias": "winWith1HP"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "steal2Weapons",
+    "rarety": "uncommon",
+    "illustration": "steal2Weapons.svg",
+    "onePerFight": true,
+    "titleRequirements": [
+      50,
+      100,
+      250,
+      500,
+      1000
+    ],
+    "localized": {
+      "es": {
+        "label": "2 armas robadas",
+        "alias": "steal2Weapons"
+      },
+      "en": {
+        "label": "2 weapons stolen",
+        "alias": "steal2Weapons"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "singleHitWin",
+    "rarety": "epic",
+    "illustration": "singleHitWin.svg",
+    "onePerFight": true,
+    "titleRequirements": [
+      5,
+      10,
+      25,
+      50,
+      100
+    ],
+    "localized": {
+      "es": {
+        "label": "Golpe mortal",
+        "alias": "singleHitWin"
+      },
+      "en": {
+        "label": "Fatal blow",
+        "alias": "singleHitWin"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "combo3",
+    "rarety": "common",
+    "illustration": "combo3.svg",
+    "onePerFight": true,
+    "titleRequirements": [
+      250,
+      500,
+      1000,
+      2500,
+      5000
+    ],
+    "localized": {
+      "es": {
+        "label": "Combo 3",
+        "alias": "combo3"
+      },
+      "en": {
+        "label": "Combo 3",
+        "alias": "combo3"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "combo4",
+    "rarety": "uncommon",
+    "illustration": "combo4.svg",
+    "onePerFight": true,
+    "titleRequirements": [
+      50,
+      100,
+      250,
+      500,
+      1000
+    ],
+    "localized": {
+      "es": {
+        "label": "Combo 4",
+        "alias": "combo4"
+      },
+      "en": {
+        "label": "Combo 4",
+        "alias": "combo4"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "combo5",
+    "rarety": "rare",
+    "illustration": "combo5.svg",
+    "onePerFight": true,
+    "titleRequirements": [
+      10,
+      25,
+      50,
+      100,
+      250
+    ],
+    "localized": {
+      "es": {
+        "label": "Combo 5",
+        "alias": "combo5"
+      },
+      "en": {
+        "label": "Combo 5",
+        "alias": "combo5"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "counter5",
+    "rarety": "uncommon",
+    "illustration": "counter5.svg",
+    "onePerFight": true,
+    "titleRequirements": [
+      50,
+      100,
+      250,
+      500,
+      1000
+    ],
+    "localized": {
+      "es": {
+        "label": "5 contras",
+        "alias": "counter5"
+      },
+      "en": {
+        "label": "5 counters",
+        "alias": "counter5"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "evade10",
+    "rarety": "uncommon",
+    "onePerFight": true,
+    "titleRequirements": [
+      50,
+      100,
+      250,
+      500,
+      1000
+    ],
+    "localized": {
+      "es": {
+        "label": "10 evasiones",
+        "alias": "evade10"
+      },
+      "en": {
+        "label": "10 evasions",
+        "alias": "evade10"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "block25",
+    "rarety": "uncommon",
+    "onePerFight": true,
+    "titleRequirements": [
+      50,
+      100,
+      250,
+      500,
+      1000
+    ],
+    "localized": {
+      "es": {
+        "label": "25 bloqueos",
+        "alias": "block25"
+      },
+      "en": {
+        "label": "25 blocks",
+        "alias": "block25"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "counter4b2b",
+    "rarety": "uncommon",
+    "illustration": "counter4b2b.svg",
+    "onePerFight": true,
+    "titleRequirements": [
+      50,
+      100,
+      250,
+      500,
+      1000
+    ],
+    "localized": {
+      "es": {
+        "label": "Cocococounter !",
+        "alias": "counter4b2b"
+      },
+      "en": {
+        "label": "Cocococounter !",
+        "alias": "counter4b2b"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "reversal4b2b",
+    "rarety": "uncommon",
+    "illustration": "r_paques.gif",
+    "onePerFight": true,
+    "titleRequirements": [
+      50,
+      100,
+      250,
+      500,
+      1000
+    ],
+    "localized": {
+      "es": {
+        "label": "Cococontraataque !",
+        "alias": "reversal4b2b"
+      },
+      "en": {
+        "label": "Rererereversal !",
+        "alias": "reversal4b2b"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "block4b2b",
+    "rarety": "uncommon",
+    "illustration": "block4b2b.svg",
+    "onePerFight": true,
+    "titleRequirements": [
+      50,
+      100,
+      250,
+      500,
+      1000
+    ],
+    "localized": {
+      "es": {
+        "label": "Blobloblobloqueado !",
+        "alias": "block4b2b"
+      },
+      "en": {
+        "label": "bloblobloblock !",
+        "alias": "block4b2b"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "evade4b2b",
+    "rarety": "uncommon",
+    "illustration": "evade4b2b.svg",
+    "onePerFight": true,
+    "titleRequirements": [
+      50,
+      100,
+      250,
+      500,
+      1000
+    ],
+    "localized": {
+      "es": {
+        "label": "Eeeesquiva !",
+        "alias": "evade4b2b"
+      },
+      "en": {
+        "label": "Evavavavade !",
+        "alias": "evade4b2b"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "throw10b2b",
+    "rarety": "uncommon",
+    "illustration": "throw10b2b.svg",
+    "onePerFight": true,
+    "titleRequirements": [
+      50,
+      100,
+      250,
+      500,
+      1000
+    ],
+    "localized": {
+      "es": {
+        "label": "10 lanzamientos consecutivos",
+        "alias": "throw10b2b"
+      },
+      "en": {
+        "label": "10 consecutive throws",
+        "alias": "throw10b2b"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "disarm4",
+    "rarety": "uncommon",
+    "illustration": "disarm4.svg",
+    "onePerFight": true,
+    "titleRequirements": [
+      50,
+      100,
+      250,
+      500,
+      1000
+    ],
+    "localized": {
+      "es": {
+        "label": "Desarmador",
+        "alias": "disarm4"
+      },
+      "en": {
+        "label": "Disarmer",
+        "alias": "disarm4"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "disarm8",
+    "rarety": "uncommon",
+    "illustration": "disarm8.svg",
+    "onePerFight": true,
+    "titleRequirements": [
+      50,
+      100,
+      250,
+      500,
+      1000
+    ],
+    "localized": {
+      "es": {
+        "label": "EL Desarmador",
+        "alias": "disarm8"
+      },
+      "en": {
+        "label": "THE Disarmer",
+        "alias": "disarm8"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "damage50once",
+    "rarety": "common",
+    "illustration": "r_armag.gif",
+    "onePerFight": true,
+    "titleRequirements": [
+      250,
+      500,
+      1000,
+      2500,
+      5000
+    ],
+    "localized": {
+      "es": {
+        "label": "50 de daño",
+        "alias": "damage50once"
+      },
+      "en": {
+        "label": "50 damage",
+        "alias": "damage50once"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "damage100once",
+    "rarety": "uncommon",
+    "illustration": "r_armag.gif",
+    "onePerFight": true,
+    "titleRequirements": [
+      50,
+      100,
+      250,
+      500,
+      1000
+    ],
+    "localized": {
+      "es": {
+        "label": "100 de daño",
+        "alias": "damage100once"
+      },
+      "en": {
+        "label": "100 damage",
+        "alias": "damage100once"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "hit20times",
+    "rarety": "common",
+    "illustration": "hit20times.svg",
+    "onePerFight": true,
+    "titleRequirements": [
+      250,
+      500,
+      1000,
+      2500,
+      5000
+    ],
+    "localized": {
+      "es": {
+        "label": "20 golpes",
+        "alias": "hit20times"
+      },
+      "en": {
+        "label": "20 hits",
+        "alias": "hit20times"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "kill3pets",
+    "rarety": "uncommon",
+    "onePerFight": true,
+    "titleRequirements": [
+      50,
+      100,
+      250,
+      500,
+      1000
+    ],
+    "localized": {
+      "es": {
+        "label": "3 mascotas asesinadas",
+        "alias": "kill3pets"
+      },
+      "en": {
+        "label": "3 pets killed",
+        "alias": "kill3pets"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "maxDamage",
+    "rarety": "common",
+    "max": true,
+    "titleRequirements": [
+      250,
+      500,
+      1000,
+      2500,
+      5000
+    ],
+    "localized": {
+      "es": {
+        "label": "Daño máximo",
+        "alias": "maxDamage"
+      },
+      "en": {
+        "label": "Max damage",
+        "alias": "maxDamage"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "hpHealed",
+    "rarety": "common",
+    "titleRequirements": [
+      5000,
+      10000,
+      25000,
+      50000,
+      100000
+    ],
+    "localized": {
+      "es": {
+        "label": "PV curados",
+        "alias": "hpHealed"
+      },
+      "en": {
+        "label": "HP healed",
+        "alias": "hpHealed"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "use10skills",
+    "rarety": "rare",
+    "illustration": "r_jtech.gif",
+    "onePerFight": true,
+    "titleRequirements": [
+      10,
+      25,
+      50,
+      100,
+      250
+    ],
+    "localized": {
+      "es": {
+        "label": "10 habilidades",
+        "alias": "use10skills"
+      },
+      "en": {
+        "label": "10 skills",
+        "alias": "use10skills"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "saboteur",
+    "rarety": "common",
+    "illustration": "saboteur.svg",
+    "titleRequirements": [
+      250,
+      500,
+      1000,
+      2500,
+      5000
+    ],
+    "localized": {
+      "es": {
+        "label": "Armas saboteadas",
+        "alias": "saboteur"
+      },
+      "en": {
+        "label": "Sabotaged weapons",
+        "alias": "saboteur"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "dog",
+    "rarety": "common",
+    "illustration": "dog.svg",
+    "perBrute": 3,
+    "titleRequirements": [
+      3,
+      6,
+      9,
+      12,
+      15
+    ],
+    "localized": {
+      "es": {
+        "label": "Perro",
+        "alias": "dog"
+      },
+      "en": {
+        "label": "Dog",
+        "alias": "dog"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "panther",
+    "rarety": "uncommon",
+    "illustration": "r_animal.gif",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "Lobo",
+        "alias": "panther"
+      },
+      "en": {
+        "label": "Wolf",
+        "alias": "panther"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "bear",
+    "rarety": "uncommon",
+    "illustration": "bear.svg",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "Oso",
+        "alias": "bear"
+      },
+      "en": {
+        "label": "Bear",
+        "alias": "bear"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "panther_bear",
+    "rarety": "legendary",
+    "illustration": "r_share.gif",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "Loboso",
+        "alias": "panther_bear"
+      },
+      "en": {
+        "label": "Wolfbear",
+        "alias": "panther_bear"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "felAg_fistsOfF",
+    "rarety": "uncommon",
+    "illustration": "r_heroac.gif",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "Combo ganador",
+        "alias": "felAg_fistsOfF"
+      },
+      "en": {
+        "label": "Winning combo",
+        "alias": "felAg_fistsOfF"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "felAg_fistsOfF_untouch_relentless",
+    "rarety": "rare",
+    "illustration": "r_surlst.gif",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "Maestro scrum",
+        "alias": "felAg_fistsOfF_untouch_relentless"
+      },
+      "en": {
+        "label": "Scrum master",
+        "alias": "felAg_fistsOfF_untouch_relentless"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "vita_armor_toughened",
+    "rarety": "uncommon",
+    "illustration": "r_brep.gif",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "Blindado",
+        "alias": "vita_armor_toughened"
+      },
+      "en": {
+        "label": "Panzer",
+        "alias": "vita_armor_toughened"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "herculStr_hammer_fierceBrute",
+    "rarety": "uncommon",
+    "illustration": "herculStr_hammer_fierceBrute.svg",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "Nuclear",
+        "alias": "herculStr_hammer_fierceBrute"
+      },
+      "en": {
+        "label": "Nuclear",
+        "alias": "herculStr_hammer_fierceBrute"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "shock",
+    "rarety": "common",
+    "illustration": "shock.svg",
+    "perBrute": 1,
+    "titleRequirements": [
+      250,
+      500,
+      1000,
+      2500,
+      5000
+    ],
+    "localized": {
+      "es": {
+        "label": "Choque",
+        "alias": "shock"
+      },
+      "en": {
+        "label": "Shock",
+        "alias": "shock"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "balletShoes_survival",
+    "rarety": "uncommon",
+    "illustration": "r_doutsd.gif",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "Puntuación",
+        "alias": "balletShoes_survival"
+      },
+      "en": {
+        "label": "Punctuation",
+        "alias": "balletShoes_survival"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "cryOfTheDamned_hypnosis",
+    "rarety": "uncommon",
+    "illustration": "r_forum.gif",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "Redundante",
+        "alias": "cryOfTheDamned_hypnosis"
+      },
+      "en": {
+        "label": "Redundant",
+        "alias": "cryOfTheDamned_hypnosis"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "shield_counterAttack",
+    "rarety": "uncommon",
+    "illustration": "shield_counterAttack.svg",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "Demasiado fuerte",
+        "alias": "shield_counterAttack"
+      },
+      "en": {
+        "label": "Too Strong",
+        "alias": "shield_counterAttack"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "reconnaissance_monk",
+    "rarety": "uncommon",
+    "illustration": "reconnaissance_monk.svg",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "Lento",
+        "alias": "reconnaissance_monk"
+      },
+      "en": {
+        "label": "Late",
+        "alias": "reconnaissance_monk"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "immortality",
+    "rarety": "epic",
+    "illustration": "immortality.svg",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "Fuente de la juventud",
+        "alias": "immortality"
+      },
+      "en": {
+        "label": "Fountain of Youth",
+        "alias": "immortality"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "doubleBoost",
+    "rarety": "rare",
+    "illustration": "doubleBoost.svg",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "Pareja de mejoras",
+        "alias": "doubleBoost"
+      },
+      "en": {
+        "label": "Double boost",
+        "alias": "doubleBoost"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "tripleBoost",
+    "rarety": "epic",
+    "illustration": "tripleBoost.svg",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "Hat-trick",
+        "alias": "tripleBoost"
+      },
+      "en": {
+        "label": "Hat trick",
+        "alias": "tripleBoost"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "quadrupleBoost",
+    "rarety": "legendary",
+    "illustration": "r_drug.gif",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "4x4",
+        "alias": "quadrupleBoost"
+      },
+      "en": {
+        "label": "4 wheels driving",
+        "alias": "quadrupleBoost"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "regeneration_potion",
+    "rarety": "uncommon",
+    "illustration": "bandage_potion.svg",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "Médico",
+        "alias": "regeneration_potion"
+      },
+      "en": {
+        "label": "Doctor",
+        "alias": "regeneration_potion"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "bear_tamer",
+    "rarety": "uncommon",
+    "illustration": "r_cannib.gif",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "Hambrientoso",
+        "alias": "bear_tamer"
+      },
+      "en": {
+        "label": "Big appetite",
+        "alias": "bear_tamer"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "tripleDogs",
+    "rarety": "uncommon",
+    "illustration": "tripleDogs.svg",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "Los mejores amigos",
+        "alias": "tripleDogs"
+      },
+      "en": {
+        "label": "Our best friends",
+        "alias": "tripleDogs"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "fiveWeapons",
+    "rarety": "common",
+    "illustration": "fiveWeapons.svg",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "Hasta los dientes",
+        "alias": "fiveWeapons"
+      },
+      "en": {
+        "label": "To the teeth",
+        "alias": "fiveWeapons"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "tenWeapons",
+    "rarety": "uncommon",
+    "illustration": "tenWeapons.svg",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "Siempre más",
+        "alias": "tenWeapons"
+      },
+      "en": {
+        "label": "Always more",
+        "alias": "tenWeapons"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "fifteenWeapons",
+    "rarety": "rare",
+    "illustration": "fifteenWeapons.svg",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "Puercoespín",
+        "alias": "fifteenWeapons"
+      },
+      "en": {
+        "label": "Porcupine",
+        "alias": "fifteenWeapons"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "twentyWeapons",
+    "rarety": "epic",
+    "illustration": "r_watgun.gif",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "Coleccionista",
+        "alias": "twentyWeapons"
+      },
+      "en": {
+        "label": "Collector",
+        "alias": "twentyWeapons"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "twentyThreeWeapons",
+    "rarety": "legendary",
+    "illustration": "r_watgun.gif",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "Fetichista de armas",
+        "alias": "twentyThreeWeapons"
+      },
+      "en": {
+        "label": "Weapon fetishist",
+        "alias": "twentyThreeWeapons"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "monk_sixthSense_whip",
+    "rarety": "uncommon",
+    "illustration": "r_collec2.gif",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "Realmente intocable",
+        "alias": "monk_sixthSense_whip"
+      },
+      "en": {
+        "label": "Really untouchable",
+        "alias": "monk_sixthSense_whip"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "weaponsMaster_sharp_bodybuilder_heavy",
+    "rarety": "uncommon",
+    "illustration": "weaponsMaster_sharp_bodybuilder_heavy.svg",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "Polimatía",
+        "alias": "weaponsMaster_sharp_bodybuilder_heavy"
+      },
+      "en": {
+        "label": "Polymath",
+        "alias": "weaponsMaster_sharp_bodybuilder_heavy"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "hostility_counterWeapon",
+    "rarety": "uncommon",
+    "illustration": "hostility_counterWeapon.svg",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "Ley del talión",
+        "alias": "hostility_counterWeapon"
+      },
+      "en": {
+        "label": "Talion law",
+        "alias": "hostility_counterWeapon"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "flashFlood_twelveWeapons",
+    "rarety": "rare",
+    "illustration": "r_batgun.gif",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "Uzi",
+        "alias": "flashFlood_twelveWeapons"
+      },
+      "en": {
+        "label": "Uzi",
+        "alias": "flashFlood_twelveWeapons"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "lightningBolt_firstStrike",
+    "rarety": "uncommon",
+    "illustration": "lightningBolt_firstStrike.svg",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "Apresurado",
+        "alias": "lightningBolt_firstStrike"
+      },
+      "en": {
+        "label": "Hurried",
+        "alias": "lightningBolt_firstStrike"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "herculeanStrength",
+    "rarety": "common",
+    "illustration": "herculeanStrength.svg",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "Fuerza de Hércules",
+        "alias": "herculeanStrength"
+      },
+      "en": {
+        "label": "Herculean Strength",
+        "alias": "herculeanStrength"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "felineAgility",
+    "rarety": "common",
+    "illustration": "felineAgility.svg",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "Agilidad felina",
+        "alias": "felineAgility"
+      },
+      "en": {
+        "label": "Feline Agility",
+        "alias": "felineAgility"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "lightningBolt",
+    "rarety": "common",
+    "illustration": "lightningBolt.svg",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "Golpe del rayo",
+        "alias": "lightningBolt"
+      },
+      "en": {
+        "label": "Lightning Bolt",
+        "alias": "lightningBolt"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "vitality",
+    "rarety": "common",
+    "illustration": "vitality.svg",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "Vitalidad",
+        "alias": "vitality"
+      },
+      "en": {
+        "label": "Vitality",
+        "alias": "vitality"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "potion_chef",
+    "rarety": "uncommon",
+    "illustration": "r_cobaye.gif",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "Demasiada sal",
+        "alias": "potion_chef"
+      },
+      "en": {
+        "label": "Too much salt",
+        "alias": "potion_chef"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "tamer_net",
+    "rarety": "uncommon",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "Cazador",
+        "alias": "tamer_net"
+      },
+      "en": {
+        "label": "Hunter",
+        "alias": "tamer_net"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "untouchable_balletShoes",
+    "rarety": "uncommon",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "Bailarín de verdad",
+        "alias": "untouchable_balletShoes"
+      },
+      "en": {
+        "label": "Dancer",
+        "alias": "untouchable_balletShoes"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "survival_resistant",
+    "rarety": "uncommon",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "Eterno",
+        "alias": "survival_resistant"
+      },
+      "en": {
+        "label": "Eternal",
+        "alias": "survival_resistant"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "shuriken_sai",
+    "rarety": "uncommon",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "Gente de Konoha",
+        "alias": "shuriken_sai"
+      },
+      "en": {
+        "label": "People of Konoha",
+        "alias": "shuriken_sai"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "cry_flail_shield",
+    "rarety": "rare",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "Espectros del Anillo",
+        "alias": "cry_flail_shield"
+      },
+      "en": {
+        "label": "Nazgul",
+        "alias": "cry_flail_shield"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "hideaway_spy",
+    "rarety": "uncommon",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "Discreción infinita",
+        "alias": "hideaway_spy"
+      },
+      "en": {
+        "label": "Infinite discretion",
+        "alias": "hideaway_spy"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "weaponsFast3",
+    "rarety": "uncommon",
+    "illustration": "r_tronco.gif",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "Sanic",
+        "alias": "weaponsFast3"
+      },
+      "en": {
+        "label": "Sonic",
+        "alias": "weaponsFast3"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "weaponsSharp3",
+    "rarety": "uncommon",
+    "illustration": "weaponsSharp3.svg",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "Cortante",
+        "alias": "weaponsSharp3"
+      },
+      "en": {
+        "label": "Cut-off",
+        "alias": "weaponsSharp3"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "weaponsHeavy3",
+    "rarety": "uncommon",
+    "illustration": "weaponsHeavy3.svg",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "Has ganado peso?",
+        "alias": "weaponsHeavy3"
+      },
+      "en": {
+        "label": "You gained weight, right?",
+        "alias": "weaponsHeavy3"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "weaponsLong3",
+    "rarety": "uncommon",
+    "illustration": "weaponsLong3.svg",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "El tamaño importa",
+        "alias": "weaponsLong3"
+      },
+      "en": {
+        "label": "Isn't that the size that counts?",
+        "alias": "weaponsLong3"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "weaponsThrown3",
+    "rarety": "uncommon",
+    "illustration": "r_sandb.gif",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "Ni te acerques",
+        "alias": "weaponsThrown3"
+      },
+      "en": {
+        "label": "Don't approach me",
+        "alias": "weaponsThrown3"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "weaponsBlunt3",
+    "rarety": "uncommon",
+    "illustration": "r_refine.gif",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "Troglodita",
+        "alias": "weaponsBlunt3"
+      },
+      "en": {
+        "label": "Clubber",
+        "alias": "weaponsBlunt3"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "thor",
+    "rarety": "rare",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "Thor",
+        "alias": "thor"
+      },
+      "en": {
+        "label": "Thor",
+        "alias": "thor"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "deflector",
+    "rarety": "rare",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "Reflector",
+        "alias": "deflector"
+      },
+      "en": {
+        "label": "Deflector",
+        "alias": "deflector"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "allFastWeapons",
+    "rarety": "epic",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "Sonic",
+        "alias": "allFastWeapons"
+      },
+      "en": {
+        "label": "Sonic",
+        "alias": "allFastWeapons"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "allSharpWeapons",
+    "rarety": "epic",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "Cortante",
+        "alias": "allSharpWeapons"
+      },
+      "en": {
+        "label": "Cut-off",
+        "alias": "allSharpWeapons"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "allHeavyWeapons",
+    "rarety": "epic",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "Ahora esto es pesado",
+        "alias": "allHeavyWeapons"
+      },
+      "en": {
+        "label": "Now that's heavy",
+        "alias": "allHeavyWeapons"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "allLongWeapons",
+    "rarety": "epic",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "Size counts",
+        "alias": "allLongWeapons"
+      },
+      "en": {
+        "label": "Size counts",
+        "alias": "allLongWeapons"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "allThrownWeapons",
+    "rarety": "epic",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "Ni te acerques",
+        "alias": "allThrownWeapons"
+      },
+      "en": {
+        "label": "Don't approach me",
+        "alias": "allThrownWeapons"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "allBluntWeapons",
+    "rarety": "epic",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "Troglodita",
+        "alias": "allBluntWeapons"
+      },
+      "en": {
+        "label": "Clubber",
+        "alias": "allBluntWeapons"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "agility50",
+    "rarety": "uncommon",
+    "illustration": "agility50.svg",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "50 Agilidad",
+        "alias": "agility50"
+      },
+      "en": {
+        "label": "50 Agility",
+        "alias": "agility50"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "agility100",
+    "rarety": "rare",
+    "illustration": "agility100.svg",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "100 Agilidad",
+        "alias": "agility100"
+      },
+      "en": {
+        "label": "100 Agility",
+        "alias": "agility100"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "speed50",
+    "rarety": "uncommon",
+    "illustration": "speed50.svg",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "50 Velocidad",
+        "alias": "speed50"
+      },
+      "en": {
+        "label": "50 Speed",
+        "alias": "speed50"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "speed100",
+    "rarety": "rare",
+    "illustration": "speed100.svg",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "100 Velocidad",
+        "alias": "speed100"
+      },
+      "en": {
+        "label": "100 Speed",
+        "alias": "speed100"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "strength50",
+    "rarety": "uncommon",
+    "illustration": "strength50.svg",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "50 Fuerza",
+        "alias": "strength50"
+      },
+      "en": {
+        "label": "50 Strength",
+        "alias": "strength50"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "strength100",
+    "rarety": "rare",
+    "illustration": "strength100.svg",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "100 Fuerza",
+        "alias": "strength100"
+      },
+      "en": {
+        "label": "100 Strength",
+        "alias": "strength100"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "hp300",
+    "rarety": "uncommon",
+    "illustration": "hp300.svg",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "300 PV",
+        "alias": "hp300"
+      },
+      "en": {
+        "label": "300 HP",
+        "alias": "hp300"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "hp600",
+    "rarety": "rare",
+    "illustration": "hp600.svg",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "600 PV",
+        "alias": "hp600"
+      },
+      "en": {
+        "label": "600 HP",
+        "alias": "hp600"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "maxLevel",
+    "rarety": "common",
+    "illustration": "maxLevel.svg",
+    "max": true,
+    "titleRequirements": [
+      50,
+      75,
+      100,
+      125,
+      150
+    ],
+    "localized": {
+      "es": {
+        "label": "Nivel máximo",
+        "alias": "maxLevel"
+      },
+      "en": {
+        "label": "Max level",
+        "alias": "maxLevel"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "allAchievements",
+    "rarety": "legendary",
+    "perBrute": 1,
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "Todos los logros",
+        "alias": "allAchievements"
+      },
+      "en": {
+        "label": "All achievements",
+        "alias": "allAchievements"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "winTournamentAs20",
+    "rarety": "uncommon",
+    "illustration": "r_winthi.gif",
+    "titleRequirements": [
+      50,
+      100,
+      250,
+      500,
+      1000
+    ],
+    "localized": {
+      "es": {
+        "label": "Buen estudiante",
+        "alias": "winTournamentAs20"
+      },
+      "en": {
+        "label": "Good student",
+        "alias": "winTournamentAs20"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "winTournamentAs15",
+    "rarety": "rare",
+    "illustration": "r_winthi.gif",
+    "titleRequirements": [
+      10,
+      25,
+      50,
+      100,
+      250
+    ],
+    "localized": {
+      "es": {
+        "label": "Niño prodigio",
+        "alias": "winTournamentAs15"
+      },
+      "en": {
+        "label": "Prodigy",
+        "alias": "winTournamentAs15"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "looseAgainst2",
+    "rarety": "uncommon",
+    "illustration": "looseAgainst2.svg",
+    "titleRequirements": [
+      50,
+      100,
+      250,
+      500,
+      1000
+    ],
+    "localized": {
+      "es": {
+        "label": "Mal día",
+        "alias": "looseAgainst2"
+      },
+      "en": {
+        "label": "Bad day",
+        "alias": "looseAgainst2"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "looseAgainst3",
+    "rarety": "rare",
+    "illustration": "looseAgainst3.svg",
+    "titleRequirements": [
+      10,
+      25,
+      50,
+      100,
+      250
+    ],
+    "localized": {
+      "es": {
+        "label": "Desafortunado",
+        "alias": "looseAgainst3"
+      },
+      "en": {
+        "label": "Unlucky",
+        "alias": "looseAgainst3"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "looseAgainst4",
+    "rarety": "epic",
+    "illustration": "looseAgainst4.svg",
+    "titleRequirements": [
+      5,
+      10,
+      25,
+      50,
+      100
+    ],
+    "localized": {
+      "es": {
+        "label": "Desgraciado",
+        "alias": "looseAgainst4"
+      },
+      "en": {
+        "label": "Banana skin",
+        "alias": "looseAgainst4"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "winAgainst2",
+    "rarety": "uncommon",
+    "illustration": "winAgainst2.svg",
+    "titleRequirements": [
+      50,
+      100,
+      250,
+      500,
+      1000
+    ],
+    "localized": {
+      "es": {
+        "label": "Buen día",
+        "alias": "winAgainst2"
+      },
+      "en": {
+        "label": "Good day",
+        "alias": "winAgainst2"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "winAgainst3",
+    "rarety": "rare",
+    "illustration": "winAgainst3.svg",
+    "titleRequirements": [
+      10,
+      25,
+      50,
+      100,
+      250
+    ],
+    "localized": {
+      "es": {
+        "label": "Deja paso a los jóvenes",
+        "alias": "winAgainst3"
+      },
+      "en": {
+        "label": "Make way for young people",
+        "alias": "winAgainst3"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "winAgainst4",
+    "rarety": "epic",
+    "illustration": "winAgainst4.svg",
+    "titleRequirements": [
+      5,
+      10,
+      25,
+      50,
+      100
+    ],
+    "localized": {
+      "es": {
+        "label": "Futura leyenda",
+        "alias": "winAgainst4"
+      },
+      "en": {
+        "label": "Future legend",
+        "alias": "winAgainst4"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "winAsLower",
+    "rarety": "rare",
+    "illustration": "r_winbas.gif",
+    "titleRequirements": [
+      10,
+      25,
+      50,
+      100,
+      250
+    ],
+    "localized": {
+      "es": {
+        "label": "Futura promesa",
+        "alias": "winAsLower"
+      },
+      "en": {
+        "label": "Promising start",
+        "alias": "winAsLower"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "win",
+    "rarety": "uncommon",
+    "illustration": "win.svg",
+    "titleRequirements": [
+      50,
+      100,
+      250,
+      500,
+      1000
+    ],
+    "localized": {
+      "es": {
+        "label": "Primer éxito",
+        "alias": "win"
+      },
+      "en": {
+        "label": "First success",
+        "alias": "win"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "battleRoyaleWin",
+    "rarety": "legendary",
+    "titleRequirements": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "localized": {
+      "es": {
+        "label": "Ganador de Battle Royale",
+        "alias": "battleRoyaleWin"
+      },
+      "en": {
+        "label": "Battle Royale winner",
+        "alias": "battleRoyaleWin"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "rankUp10",
+    "rarety": "uncommon",
+    "titleRequirements": [
+      50,
+      100,
+      250,
+      500,
+      1000
+    ],
+    "localized": {
+      "es": {
+        "label": "Capirotazo",
+        "alias": "rankUp10"
+      },
+      "en": {
+        "label": "Small Shot",
+        "alias": "rankUp10"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "rankUp9",
+    "rarety": "uncommon",
+    "illustration": "rankUp9.svg",
+    "titleRequirements": [
+      50,
+      100,
+      250,
+      500,
+      1000
+    ],
+    "localized": {
+      "es": {
+        "label": "Depilación forzada",
+        "alias": "rankUp9"
+      },
+      "en": {
+        "label": "Forced waxing",
+        "alias": "rankUp9"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "rankUp8",
+    "rarety": "uncommon",
+    "illustration": "rankUp8.svg",
+    "titleRequirements": [
+      50,
+      100,
+      250,
+      500,
+      1000
+    ],
+    "localized": {
+      "es": {
+        "label": "Tatuador de mejillas",
+        "alias": "rankUp8"
+      },
+      "en": {
+        "label": "Cheek tattoo artist",
+        "alias": "rankUp8"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "rankUp7",
+    "rarety": "uncommon",
+    "illustration": "rankUp7.svg",
+    "titleRequirements": [
+      50,
+      100,
+      250,
+      500,
+      1000
+    ],
+    "localized": {
+      "es": {
+        "label": "Mano dura",
+        "alias": "rankUp7"
+      },
+      "en": {
+        "label": "Iron hand",
+        "alias": "rankUp7"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "rankUp6",
+    "rarety": "uncommon",
+    "illustration": "rankUp6.svg",
+    "titleRequirements": [
+      50,
+      100,
+      250,
+      500,
+      1000
+    ],
+    "localized": {
+      "es": {
+        "label": "Brutos asados",
+        "alias": "rankUp6"
+      },
+      "en": {
+        "label": "Brutes grilling",
+        "alias": "rankUp6"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "rankUp5",
+    "rarety": "uncommon",
+    "titleRequirements": [
+      50,
+      100,
+      250,
+      500,
+      1000
+    ],
+    "localized": {
+      "es": {
+        "label": "Carnicería",
+        "alias": "rankUp5"
+      },
+      "en": {
+        "label": "Carnage",
+        "alias": "rankUp5"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "rankUp4",
+    "rarety": "uncommon",
+    "titleRequirements": [
+      50,
+      100,
+      250,
+      500,
+      1000
+    ],
+    "localized": {
+      "es": {
+        "label": "Ríos morados",
+        "alias": "rankUp4"
+      },
+      "en": {
+        "label": "Purple rivers",
+        "alias": "rankUp4"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "rankUp3",
+    "rarety": "uncommon",
+    "titleRequirements": [
+      50,
+      100,
+      250,
+      500,
+      1000
+    ],
+    "localized": {
+      "es": {
+        "label": "Banquete",
+        "alias": "rankUp3"
+      },
+      "en": {
+        "label": "Banquet",
+        "alias": "rankUp3"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "rankUp2",
+    "rarety": "rare",
+    "titleRequirements": [
+      10,
+      25,
+      50,
+      100,
+      250
+    ],
+    "localized": {
+      "es": {
+        "label": "Ritual peligroso",
+        "alias": "rankUp2"
+      },
+      "en": {
+        "label": "Dangerous ritual",
+        "alias": "rankUp2"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "rankUp1",
+    "rarety": "epic",
+    "titleRequirements": [
+      5,
+      10,
+      25,
+      50,
+      100
+    ],
+    "localized": {
+      "es": {
+        "label": "Desdentado",
+        "alias": "rankUp1"
+      },
+      "en": {
+        "label": "Toothless",
+        "alias": "rankUp1"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "rankUp0",
+    "rarety": "legendary",
+    "titleRequirements": [
+      1,
+      5,
+      10,
+      25,
+      50
+    ],
+    "localized": {
+      "es": {
+        "label": "Entrada legendaria",
+        "alias": "rankUp0"
+      },
+      "en": {
+        "label": "Entrance into legend",
+        "alias": "rankUp0"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "ascend",
+    "rarety": "legendary",
+    "titleRequirements": [
+      1,
+      5,
+      10,
+      25,
+      50
+    ],
+    "localized": {
+      "es": {
+        "label": "Ascender",
+        "alias": "ascend"
+      },
+      "en": {
+        "label": "Ascend",
+        "alias": "ascend"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "sacrifice",
+    "rarety": "common",
+    "illustration": "sacrifice.svg",
+    "titleRequirements": [
+      250,
+      500,
+      1000,
+      2500,
+      5000
+    ],
+    "localized": {
+      "es": {
+        "label": "Sacrificio",
+        "alias": "sacrifice"
+      },
+      "en": {
+        "label": "Sacrifice",
+        "alias": "sacrifice"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "beta",
+    "rarety": "legendary",
+    "illustration": "beta.svg",
+    "titleRequirements": [
+      1,
+      5,
+      10,
+      25,
+      50
+    ],
+    "localized": {
+      "es": {
+        "label": "Beta",
+        "alias": "beta"
+      },
+      "en": {
+        "label": "Beta",
+        "alias": "beta"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  },
+  {
+    "id": "bug",
+    "rarety": "legendary",
+    "illustration": "bug.svg",
+    "titleRequirements": [
+      1,
+      5,
+      10,
+      25,
+      50
+    ],
+    "localized": {
+      "es": {
+        "label": "Cazabichos",
+        "alias": "bug"
+      },
+      "en": {
+        "label": "Bug Buster",
+        "alias": "bug"
+      }
+    },
+    "source": {
+      "file": "core/src/Achievements.ts",
+      "symbol": "AchievementData",
+      "line": 35,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/Achievements.ts"
+    }
+  }
+]

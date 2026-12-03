@@ -1,0 +1,113 @@
+[
+  {
+    "name": "GoldClaw",
+    "base": "bear",
+    "scale": 2,
+    "initiative": -0.5,
+    "strength": 400,
+    "agility": 2,
+    "speed": 1,
+    "hp": 100000,
+    "counter": 0,
+    "combo": -0.2,
+    "block": -0.25,
+    "evasion": 0.1,
+    "accuracy": 0.75,
+    "disarm": 0.05,
+    "damage": 5,
+    "reach": 3,
+    "count": 1,
+    "reward": 1,
+    "odds": 10,
+    "id": "GoldClaw",
+    "localized": {
+      "es": {
+        "label": "GoldClaw"
+      },
+      "en": {
+        "label": "GoldClaw"
+      }
+    },
+    "source": {
+      "file": "core/src/brute/bosses.ts",
+      "symbol": "bosses",
+      "line": 30,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/bosses.ts"
+    }
+  },
+  {
+    "name": "EmberFang",
+    "base": "panther",
+    "scale": 3,
+    "initiative": -0.5,
+    "strength": 46,
+    "agility": 16,
+    "speed": 240,
+    "hp": 50000,
+    "counter": 0,
+    "combo": 0.7,
+    "block": 0,
+    "evasion": 0.2,
+    "accuracy": 0.75,
+    "disarm": 0,
+    "damage": 3,
+    "reach": 3,
+    "count": 1,
+    "reward": 1,
+    "odds": 10,
+    "id": "EmberFang",
+    "localized": {
+      "es": {
+        "label": "EmberFang"
+      },
+      "en": {
+        "label": "EmberFang"
+      }
+    },
+    "source": {
+      "file": "core/src/brute/bosses.ts",
+      "symbol": "bosses",
+      "line": 30,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/bosses.ts"
+    }
+  },
+  {
+    "name": "Cerberus",
+    "base": "dog1",
+    "scale": 2.15,
+    "initiative": 1.3,
+    "strength": 45,
+    "agility": 5,
+    "speed": 3.5999999999999996,
+    "hp": 10000,
+    "counter": 0,
+    "combo": 0,
+    "block": 0,
+    "evasion": -0.2,
+    "accuracy": 0.75,
+    "disarm": 0,
+    "damage": 3,
+    "reach": 1,
+    "count": 3,
+    "reward": 0.2,
+    "odds": 1,
+    "id": "Cerberus",
+    "localized": {
+      "es": {
+        "label": "Cerberus"
+      },
+      "en": {
+        "label": "Cerberus"
+      }
+    },
+    "source": {
+      "file": "core/src/brute/bosses.ts",
+      "symbol": "bosses",
+      "line": 30,
+      "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+      "url": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/bosses.ts"
+    }
+  }
+]

@@ -1,0 +1,14 @@
+---
+const { locale, base, action, ui, compact = false } = Astro.props as { locale: 'es' | 'en'; base: string; action: string; ui: any; compact?: boolean };
+---
+<form class:list={['search-panel', compact && 'search-panel-compact']} action={`${base}${action}`} method="get" role="search" data-wiki-search>
+  <label class="search-label" for={compact ? `wiki-search-${locale}-compact` : `wiki-search-${locale}`}>{ui.searches}</label>
+  <div class="search-row">
+    <input id={compact ? `wiki-search-${locale}-compact` : `wiki-search-${locale}`} class="search-input" type="search" name="q" placeholder={ui.searchPlaceholder} autocomplete="off" />
+    <button class="button-primary" type="submit">{ui.submit}</button>
+  </div>
+  <p class="search-hint">{ui.searchHint}</p>
+  <p class="visually-hidden" aria-live="polite" data-search-status></p>
+  <div class="search-results" data-search-results></div>
+  <span hidden data-pagefind-base={base}></span>
+</form>

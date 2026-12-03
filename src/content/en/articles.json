@@ -1,0 +1,189 @@
+[
+  {
+    "id": "getting-started",
+    "slug": "getting-started",
+    "title": "Your first day in the arena",
+    "summary": "Create a brute, fight, and learn what changes when you level up.",
+    "sections": [
+      {
+        "id": "your-brute",
+        "title": "Meet your brute",
+        "paragraphs": [
+          "Your cell brings together the details you need to follow your brute: level, hit points, stats, weapons, skills, pets, and remaining fights.",
+          "Strength, Agility, Speed, and hit points form the brute’s foundation. Skills, the active weapon, and a pet add their own effects."
+        ],
+        "links": [
+          { "label": "Read about stats", "href": "/en/stats/" },
+          { "label": "Browse the weapon catalogue", "href": "/en/weapons/" }
+        ]
+      },
+      {
+        "id": "choose-opponent",
+        "title": "Choose an opponent and watch the fight",
+        "paragraphs": [
+          "In the arena, you choose an opponent before a fight. The result plays automatically. You can follow actions such as hits, evasion, blocks, special attacks, and weapon changes.",
+          "The normal daily allowance is six fights. Bandage adds two fights when your brute has the skill. The allowance refreshes on a UTC day.",
+          "If your brute has a level-up choice waiting, the game asks you to resolve it before returning to the arena."
+        ],
+        "links": [
+          { "label": "How a fight works", "href": "/en/combat/" },
+          { "label": "What Bandage does", "href": "/en/skills/bandage/" }
+        ]
+      },
+      {
+        "id": "level-up",
+        "title": "Choose an upgrade when you level up",
+        "paragraphs": [
+          "Experience unlocks a choice. Depending on the options shown, you can increase a stat or gain a weapon, skill, or pet. New perks can appear at higher tiers.",
+          "An upgrade does not lock your brute into a style. Think about the problem you want to solve in a fight, then compare each effect with your brute’s weapon and skills."
+        ],
+        "callout": {
+          "title": "Choose with context",
+          "text": "Strength changes the damage term for melee hits. Agility helps with evasion and the first combo attempt. Speed advances initiative and shortens the delay between actions."
+        },
+        "links": [
+          { "label": "Compare stats", "href": "/en/stats/" },
+          { "label": "Choose between two upgrades", "href": "/en/guides/choosing-upgrades/" }
+        ]
+      },
+      {
+        "id": "come-back-tomorrow",
+        "title": "Follow your progress day by day",
+        "paragraphs": [
+          "When you run out of available fights, you can review battles, study a replay, or browse the game’s entries. Rank, ascension, tournaments, and clans each have their own guides.",
+          "The quickest way to learn a rule is to watch the action where it applies. One weapon stat can change different checks. Its effect depends on who attacks, who defends, and how the attack happens."
+        ],
+        "links": [
+          { "label": "Start with combat", "href": "/en/combat/" },
+          { "label": "Open the game", "href": "https://mybrute.eternaltwin.org/" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "combat",
+    "slug": "combat",
+    "title": "How a fight works",
+    "summary": "Follow the order of actions and learn which stats affect each defensive check.",
+    "sections": [
+      {
+        "id": "turn-order",
+        "title": "Who acts and when",
+        "paragraphs": [
+          "Initiative decides who acts first. After an action, the game calculates the delay until the next one using Speed, weapon tempo, and hit-speed modifiers.",
+          "A shorter delay advances the next action. This is why brute Speed and weapon tempo affect different parts of a fight’s rhythm."
+        ],
+        "links": [
+          { "label": "Understand Speed", "href": "/en/stats/speed/" },
+          { "label": "Compare weapon tempo", "href": "/en/weapons/" }
+        ]
+      },
+      {
+        "id": "defences",
+        "title": "Defence is resolved through checks",
+        "paragraphs": [
+          "In melee, the opponent may counter before the hit lands. If the attack continues, it may be blocked or evaded. A reversal can send the attack back to the defender.",
+          "The defender’s Agility is compared with the attacker’s Agility to modify the evasion chance. Evasion also contributes to defence. The attacker’s Accuracy and Dexterity reduce the opponent’s evasion.",
+          "A block uses the defender’s Block stat and subtracts the attacker’s Accuracy. Blocks against projectiles use a harder check."
+        ],
+        "callout": {
+          "title": "Dexterity belongs to the attacker",
+          "text": "The active weapon’s Dexterity helps overcome an opponent’s evasion. Its value depends on the weapon. Agility directly compares the stats of the evading defender and the attacker."
+        },
+        "links": [
+          { "label": "What Agility does", "href": "/en/stats/agility/" },
+          { "label": "What Dexterity means", "href": "/en/stats/dexterity/" }
+        ]
+      },
+      {
+        "id": "damage",
+        "title": "Melee hit damage",
+        "paragraphs": [
+          "A normal hit starts with the weapon’s base damage and adds Strength. The higher the base damage, the more each point of Strength contributes. Skills, random variation, critical hits, and the target’s armour can then affect the result.",
+          "Unarmed attacks use their own base damage. Piledriver follows a separate formula that uses the target’s Strength."
+        ],
+        "links": [
+          { "label": "Understand Strength", "href": "/en/stats/strength/" },
+          { "label": "Browse all weapons", "href": "/en/weapons/" },
+          { "label": "Skills that modify damage", "href": "/en/skills/" }
+        ]
+      },
+      {
+        "id": "throws",
+        "title": "Throws have their own rule",
+        "paragraphs": [
+          "When throwing a weapon, Strength and Agility add damage with different coefficients. The calculation does not use the armour reduction that applies to melee damage.",
+          "A thrown hit can still be blocked, evaded, or deflected. A skill, weapon condition, or daily modifier may also change the result."
+        ],
+        "links": [
+          { "label": "Review the throwing formula", "href": "/en/stats/strength/" },
+          { "label": "Browse thrown weapons", "href": "/en/weapons/?type=thrown" },
+          { "label": "Check fight modifiers", "href": "/en/combat/" }
+        ]
+      },
+      {
+        "id": "combos",
+        "title": "Combos, weapons, and effects",
+        "paragraphs": [
+          "The initial combo chance combines the weapon’s or brute’s Combo with Agility. The chance decreases as a chain continues. A counterattack does not begin the same combo sequence.",
+          "Special skills have their own conditions, uses, and targets. Some change weapons, make a pet switch owners, or apply a status that prevents later actions."
+        ],
+        "links": [
+          { "label": "Explore weapons by tier", "href": "/en/weapons/" },
+          { "label": "Explore skills", "href": "/en/skills/" },
+          { "label": "Explore pets", "href": "/en/pets/" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "choosing-upgrades",
+    "slug": "choosing-upgrades",
+    "title": "How to choose between two upgrades",
+    "summary": "Compare the effect of a stat with the weapon, skill, or pet on offer.",
+    "sections": [
+      {
+        "id": "what-to-improve",
+        "title": "Start with what you want to change",
+        "paragraphs": [
+          "An upgrade can increase damage per hit, the chance to chain attacks, defence, or how often your brute acts. Identify what is holding your brute back before you choose."
+        ],
+        "bullets": [
+          "If your hits connect but lack damage, check Strength and your weapon’s base damage.",
+          "If opponents evade your attacks, or you want longer chains, compare Agility, Evasion, and Combo.",
+          "If your opponent acts several times between your turns, compare Speed and weapon tempo.",
+          "If you lose when a fight drags on, review hit points, armour, Block, and survival effects."
+        ]
+      },
+      {
+        "id": "weapon-changes-the-answer",
+        "title": "The answer changes with the weapon",
+        "paragraphs": [
+          "For a normal melee hit, Strength adds more to the damage term when the weapon has higher base damage. With a tier 1 Hammer and base damage 55, 10 additional Strength add 29.5 to the term before multipliers and random variation.",
+          "When throwing Shuriken, the damage term adds 0.10 per point of Strength and 0.15 per point of Agility. Ten points add 1 from Strength or 1.5 from Agility before randomness and modifiers."
+        ],
+        "callout": {
+          "title": "Choose for the action you want to improve",
+          "text": "The Shuriken comparison describes thrown damage. It does not mean Agility is always better for every action your brute takes."
+        },
+        "links": [
+          { "label": "Hammer", "href": "/en/weapons/hammer/" },
+          { "label": "Shuriken", "href": "/en/weapons/shuriken/" }
+        ]
+      },
+      {
+        "id": "other-upgrades",
+        "title": "Consider the other options",
+        "paragraphs": [
+          "A new weapon adds another combat profile, though your brute may not use it every turn. A skill may require a certain weapon type or state. A pet has its own stats and shares other effects with its owner.",
+          "When comparing tiers, look at the sign of each value, the weapon type, and whether an effect grows, decreases, or stays the same."
+        ],
+        "links": [
+          { "label": "Compare weapons", "href": "/en/weapons/compare/" },
+          { "label": "Browse skills", "href": "/en/skills/" },
+          { "label": "Browse pets", "href": "/en/pets/" }
+        ]
+      }
+    ]
+  }
+]

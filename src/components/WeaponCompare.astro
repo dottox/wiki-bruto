@@ -1,0 +1,44 @@
+---
+import { catalogList, ui, type Locale } from '../lib/site-data';
+const { locale } = Astro.props as { locale: Locale };
+const t = ui[locale];
+const weapons = catalogList('weapons');
+---
+<div data-compare data-locale={locale}>
+  <div class="compare-tools">
+    {[0,1,2].map((i) => <div class="compare-field"><label for={`weapon-${i}`}>{t.choose} {i + 1}</label><select id={`weapon-${i}`} data-weapon><option value="">—</option>{weapons.map((weapon) => <option value={weapon.id}>{weapon.localized[locale].label}</option>)}</select><label for={`tier-${i}`}>{t.tier}</label><select id={`tier-${i}`} data-tier>{[1,2,3].map((tier) => <option value={tier}>{tier}</option>)}</select></div>)}
+    <button class="button-secondary" type="button" data-clear>{t.clear}</button>
+  </div>
+  <p class="muted">{t.tempoNote} {t.oddsNote}</p>
+  <div class="data-table-wrap"><table class="data-table compare-table"><thead data-head></thead><tbody data-body></tbody></table></div>
+  <p data-status aria-live="polite">{t.noCompare}</p>
+  <script type="application/json" data-weapons set:html={JSON.stringify(weapons).replace(/</g, '\\u003c')}></script>
+</div>
+<script>
+  for (const root of document.querySelectorAll<HTMLElement>('[data-compare]')) {
+    const data = JSON.parse(root.querySelector('[data-weapons]')?.textContent || '[]');
+    const selects = [...root.querySelectorAll<HTMLSelectElement>('[data-weapon]')];
+    const tiers = [...root.querySelectorAll<HTMLSelectElement>('[data-tier]')];
+    const head = root.querySelector<HTMLElement>('[data-head]')!;
+    const body = root.querySelector<HTMLElement>('[data-body]')!;
+    const status = root.querySelector<HTMLElement>('[data-status]')!;
+    const es = root.dataset.locale === 'es';
+    const fields = [['damage', es ? 'Daño base' : 'Base damage'], ['tempo', 'Tempo'], ['reach', es ? 'Alcance' : 'Reach'], ['toss', es ? 'Peso de extracción' : 'Draw weight'], ['accuracy', es ? 'Precisión' : 'Accuracy'], ['dexterity', es ? 'Destreza' : 'Dexterity'], ['evasion', es ? 'Evasión' : 'Evasion'], ['block', es ? 'Bloqueo' : 'Block'], ['combo', 'Combo'], ['reversal', es ? 'Reversión' : 'Reversal'], ['disarm', es ? 'Desarme' : 'Disarm'], ['deflect', es ? 'Desvío' : 'Deflection'], ['criticalChance', es ? 'Probabilidad crítica' : 'Critical chance'], ['criticalDamage', es ? 'Daño crítico' : 'Critical damage']];
+    const params = new URLSearchParams(location.search);
+    selects.forEach((select, i) => { const id = params.get(`w${i+1}`); if (id && data.some((w: any) => w.id === id)) select.value = id; const tier = params.get(`t${i+1}`); if (tier && ['1','2','3'].includes(tier)) tiers[i].value = tier; });
+    function render() {
+      const selected = selects.map((select, i) => ({ weapon: data.find((w: any) => w.id === select.value), tier: Number(tiers[i].value) })).filter((entry) => entry.weapon);
+      const url = new URL(location.href); url.search = '';
+      selects.forEach((select, i) => { if (select.value) { url.searchParams.set(`w${i+1}`, select.value); url.searchParams.set(`t${i+1}`, tiers[i].value); } });
+      history.replaceState(null, '', url);
+      head.replaceChildren(); body.replaceChildren();
+      status.textContent = selected.length < 2 ? (es ? 'Elegí al menos dos armas para comparar.' : 'Choose at least two weapons to compare.') : '';
+      const row = document.createElement('tr'); const blank = document.createElement('th'); blank.textContent = es ? 'Dato' : 'Stat'; row.append(blank);
+      for (const item of selected) { const th = document.createElement('th'); th.scope = 'col'; th.textContent = `${item.weapon.localized[es ? 'es' : 'en'].label} · ${es ? 'grado' : 'tier'} ${item.tier}`; row.append(th); } head.append(row);
+      for (const [field, label] of fields) { const tr = document.createElement('tr'); const th = document.createElement('th'); th.scope = 'row'; th.textContent = label; tr.append(th); for (const item of selected) { const td = document.createElement('td'); const raw = item.weapon[field]; const value = Array.isArray(raw) ? raw[item.tier-1] : raw; const percent = !['damage','tempo','reach','toss'].includes(field); td.textContent = value === 0 ? '—' : `${percent && value > 0 ? '+' : ''}${new Intl.NumberFormat(es ? 'es-ES' : 'en-US', { maximumFractionDigits: 2 }).format(percent ? value * 100 : value)}${percent ? '%' : ''}`; tr.append(td); } body.append(tr); }
+    }
+    for (const control of [...selects, ...tiers]) control.addEventListener('change', render);
+    root.querySelector('[data-clear]')?.addEventListener('click', () => { selects.forEach((select) => select.value = ''); tiers.forEach((tier) => tier.value = '1'); render(); });
+    render();
+  }
+</script>

@@ -1,0 +1,31 @@
+{
+  "name": "bruto-wiki",
+  "version": "0.1.0",
+  "description": "Gameplay wiki for EternalTwin: El Bruto",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test",
+    "dev": "astro dev",
+    "check": "astro check && npm run validate-content",
+    "build": "npm run check && astro build && pagefind --site dist && node scripts/validate-links.mjs",
+    "preview": "astro preview",
+    "source:extract": "node scripts/extract-source.mjs",
+    "validate-content": "node scripts/validate-content.mjs",
+    "validate-links": "node scripts/validate-links.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@playwright/test": "^1.65.2",
+    "astro": "^7.4.14",
+    "pagefind": "^1.6.0",
+    "typescript": "^6.0.3"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "repository": "https://gitlab.com/eternaltwin/labrute/labrute-react.git",
+  "branch": "main",
+  "commit": "fec565d6800c022e4e906255cb625603c9de4e94",
+  "commitDate": "2026-12-01T10:11:07+01:00",
+  "checkedAt": "2026-12-02",
+  "version": "2.101.6",
+  "latestChangelogVersion": "2.101.6",
+  "deployment": {
+    "url": "https://mybrute.eternaltwin.org/",
+    "observedVersion": "2.101.6",
+    "observedAt": "2026-12-02",
+    "verification": "El bundle público y Version.ts del commit consultado informan 2.101.6. La página pública no expone el SHA exacto del despliegue."
+  }
+}
+

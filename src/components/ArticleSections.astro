@@ -1,0 +1,19 @@
+---
+const { content, locale, base, showIndex = true } = Astro.props as { content: any; locale: 'es' | 'en'; base: string; showIndex?: boolean };
+const linkTo = (href: string) => href.startsWith('/') ? `${base}${href.slice(1)}` : href;
+const sections = content?.sections ?? [];
+const heading = locale === 'es' ? 'En esta página' : 'On this page';
+---
+{showIndex && sections.length > 2 && <nav class="article-index" aria-label={heading}>
+  <h2>{heading}</h2>
+  <ol>{sections.map((section: any) => <li><a href={`#${section.id}`}>{section.title}</a></li>)}</ol>
+</nav>}
+<div class="article-body">
+  {sections.map((section: any) => <section id={section.id} class="article-section">
+    <h2>{section.title}</h2>
+    {section.paragraphs?.map((paragraph: string) => <p>{paragraph}</p>)}
+    {section.bullets && <ul>{section.bullets.map((item: string) => <li>{item}</li>)}</ul>}
+    {section.callout && <aside class="note"><h3>{section.callout.title}</h3><p>{section.callout.text}</p></aside>}
+    {section.links?.length > 0 && <div class="inline-links">{section.links.map((link: any) => <a class="button-secondary" href={linkTo(link.href)}>{link.label}</a>)}</div>}
+  </section>)}
+</div>
