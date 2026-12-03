@@ -1,0 +1,5 @@
+[
+  {"id":"damage", "file":"server/src/utils/fight/getDamage.ts", "url":"https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/utils/fight/getDamage.ts", "commit":"fec565d6800c022e4e906255cb625603c9de4e94"},
+  {"id":"weapons", "file":"core/src/brute/weapons.ts", "url":"https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/weapons.ts", "commit":"fec565d6800c022e4e906255cb625603c9de4e94"},
+  {"id":"skills", "file":"core/src/brute/skills.ts", "url":"https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/skills.ts", "commit":"fec565d6800c022e4e906255cb625603c9de4e94"}
+]

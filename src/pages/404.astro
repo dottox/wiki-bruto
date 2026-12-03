@@ -2,4 +2,4 @@
 import SiteLayout from '../layouts/SiteLayout.astro';
 const base = import.meta.env.BASE_URL;
 ---
-<SiteLayout locale="es" title="404" neutral={true}><div class="page-heading"><h1>404</h1><p class="lead">Página no encontrada. / Page not found.</p><div class="inline-links"><a class="button-primary" href={`${base}es/`}>Español</a><a class="button-secondary" href={`${base}en/`}>English</a></div></div></SiteLayout>
+<SiteLayout locale="es" title="404" neutral={true}><div class="page-heading"><h1>404</h1><p class="lead"><span lang="es">Página no encontrada.</span> / <span lang="en">Page not found.</span></p><div class="inline-links"><a class="button-primary" href={`${base}es/`}>Español</a><a class="button-secondary" href={`${base}en/`}>English</a></div></div></SiteLayout>

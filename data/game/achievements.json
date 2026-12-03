@@ -14,11 +14,13 @@
     "localized": {
       "es": {
         "label": "Combates ganados",
-        "alias": "wins"
+        "alias": "wins",
+        "description": "Combates ganados."
       },
       "en": {
         "label": "Fights won",
-        "alias": "wins"
+        "alias": "wins",
+        "description": "Fights won."
       }
     },
     "source": {
@@ -44,11 +46,13 @@
     "localized": {
       "es": {
         "label": "Combates perdidos",
-        "alias": "defeats"
+        "alias": "defeats",
+        "description": "Combates perdidos."
       },
       "en": {
         "label": "Fights lost",
-        "alias": "defeats"
+        "alias": "defeats",
+        "description": "Fights lost."
       }
     },
     "source": {
@@ -74,11 +78,13 @@
     "localized": {
       "es": {
         "label": "Impecable",
-        "alias": "flawless"
+        "alias": "flawless",
+        "description": "Combates ganados sin recibir ningún daño."
       },
       "en": {
         "label": "Perfection",
-        "alias": "flawless"
+        "alias": "flawless",
+        "description": "Fights won without taking any damage."
       }
     },
     "source": {
@@ -104,11 +110,13 @@
     "localized": {
       "es": {
         "label": "Superviviente",
-        "alias": "winWith1HP"
+        "alias": "winWith1HP",
+        "description": "Combates ganados con 1PV restante."
       },
       "en": {
         "label": "Survivor",
-        "alias": "winWith1HP"
+        "alias": "winWith1HP",
+        "description": "Fights won with 1HP remaining."
       }
     },
     "source": {
@@ -134,11 +142,13 @@
     "localized": {
       "es": {
         "label": "2 armas robadas",
-        "alias": "steal2Weapons"
+        "alias": "steal2Weapons",
+        "description": "2 armas robadas en un solo combate."
       },
       "en": {
         "label": "2 weapons stolen",
-        "alias": "steal2Weapons"
+        "alias": "steal2Weapons",
+        "description": "2 weapons stolen in a single fight."
       }
     },
     "source": {
@@ -164,11 +174,13 @@
     "localized": {
       "es": {
         "label": "Golpe mortal",
-        "alias": "singleHitWin"
+        "alias": "singleHitWin",
+        "description": "Combates ganados de un solo golpe."
       },
       "en": {
         "label": "Fatal blow",
-        "alias": "singleHitWin"
+        "alias": "singleHitWin",
+        "description": "Fights won with a single hit."
       }
     },
     "source": {
@@ -194,11 +206,13 @@
     "localized": {
       "es": {
         "label": "Combo 3",
-        "alias": "combo3"
+        "alias": "combo3",
+        "description": "Combos de 3 golpes realizados por alguno de tus brutos."
       },
       "en": {
         "label": "Combo 3",
-        "alias": "combo3"
+        "alias": "combo3",
+        "description": "Combos of 3 hits performed by one of your brutes."
       }
     },
     "source": {
@@ -224,11 +238,13 @@
     "localized": {
       "es": {
         "label": "Combo 4",
-        "alias": "combo4"
+        "alias": "combo4",
+        "description": "Combos de 4 golpes realizados por alguno de tus brutos."
       },
       "en": {
         "label": "Combo 4",
-        "alias": "combo4"
+        "alias": "combo4",
+        "description": "Combos of 4 hits performed by one of your brutes."
       }
     },
     "source": {
@@ -254,11 +270,13 @@
     "localized": {
       "es": {
         "label": "Combo 5",
-        "alias": "combo5"
+        "alias": "combo5",
+        "description": "Combos de 5 golpes realizados por alguno de tus brutos."
       },
       "en": {
         "label": "Combo 5",
-        "alias": "combo5"
+        "alias": "combo5",
+        "description": "Combos of 5 hits performed by one of your brutes."
       }
     },
     "source": {
@@ -284,11 +302,13 @@
     "localized": {
       "es": {
         "label": "5 contras",
-        "alias": "counter5"
+        "alias": "counter5",
+        "description": "Has contraatacado 5 veces en un solo combate."
       },
       "en": {
         "label": "5 counters",
-        "alias": "counter5"
+        "alias": "counter5",
+        "description": "Counter 5 times in a single fight."
       }
     },
     "source": {
@@ -313,11 +333,13 @@
     "localized": {
       "es": {
         "label": "10 evasiones",
-        "alias": "evade10"
+        "alias": "evade10",
+        "description": "Has esquivado 10 ataques en un solo combate."
       },
       "en": {
         "label": "10 evasions",
-        "alias": "evade10"
+        "alias": "evade10",
+        "description": "Evade 10 times in a single fight."
       }
     },
     "source": {
@@ -342,11 +364,13 @@
     "localized": {
       "es": {
         "label": "25 bloqueos",
-        "alias": "block25"
+        "alias": "block25",
+        "description": "Has bloqueado 25 ataques en un solo combate."
       },
       "en": {
         "label": "25 blocks",
-        "alias": "block25"
+        "alias": "block25",
+        "description": "Block 25 times in a single fight."
       }
     },
     "source": {
@@ -372,11 +396,13 @@
     "localized": {
       "es": {
         "label": "Cocococounter !",
-        "alias": "counter4b2b"
+        "alias": "counter4b2b",
+        "description": "Tu bruto ha hecho counter 4 veces seguidas."
       },
       "en": {
         "label": "Cocococounter !",
-        "alias": "counter4b2b"
+        "alias": "counter4b2b",
+        "description": "Your brute countered 4 times in a row."
       }
     },
     "source": {
@@ -402,11 +428,13 @@
     "localized": {
       "es": {
         "label": "Cococontraataque !",
-        "alias": "reversal4b2b"
+        "alias": "reversal4b2b",
+        "description": "Tu bruto ha contraatacado 4 veces seguidas."
       },
       "en": {
         "label": "Rererereversal !",
-        "alias": "reversal4b2b"
+        "alias": "reversal4b2b",
+        "description": "Your brute reversed 4 times in a row."
       }
     },
     "source": {
@@ -432,11 +460,13 @@
     "localized": {
       "es": {
         "label": "Blobloblobloqueado !",
-        "alias": "block4b2b"
+        "alias": "block4b2b",
+        "description": "Tu bruto ha bloqueado 4 veces seguidas."
       },
       "en": {
         "label": "bloblobloblock !",
-        "alias": "block4b2b"
+        "alias": "block4b2b",
+        "description": "Your brute blocked 4 times in a row."
       }
     },
     "source": {
@@ -462,11 +492,13 @@
     "localized": {
       "es": {
         "label": "Eeeesquiva !",
-        "alias": "evade4b2b"
+        "alias": "evade4b2b",
+        "description": "Tu bruto ha evitado 4 ataques seguidos."
       },
       "en": {
         "label": "Evavavavade !",
-        "alias": "evade4b2b"
+        "alias": "evade4b2b",
+        "description": "Your brute evaded 4 times in a row."
       }
     },
     "source": {
@@ -492,11 +524,13 @@
     "localized": {
       "es": {
         "label": "10 lanzamientos consecutivos",
-        "alias": "throw10b2b"
+        "alias": "throw10b2b",
+        "description": "Tu bruto ha lanzado un arma 10 veces seguidas."
       },
       "en": {
         "label": "10 consecutive throws",
-        "alias": "throw10b2b"
+        "alias": "throw10b2b",
+        "description": "Your brute threw a weapon 10 times in a row."
       }
     },
     "source": {
@@ -522,11 +556,13 @@
     "localized": {
       "es": {
         "label": "Desarmador",
-        "alias": "disarm4"
+        "alias": "disarm4",
+        "description": "Tu bruto ha desarmado al rival 4 veces en el mismo combate."
       },
       "en": {
         "label": "Disarmer",
-        "alias": "disarm4"
+        "alias": "disarm4",
+        "description": "Your brute disarmed 4 weapons in a single fight."
       }
     },
     "source": {
@@ -552,11 +588,13 @@
     "localized": {
       "es": {
         "label": "EL Desarmador",
-        "alias": "disarm8"
+        "alias": "disarm8",
+        "description": "Tu bruto ha desarmado al rival 8 veces en el mismo combate."
       },
       "en": {
         "label": "THE Disarmer",
-        "alias": "disarm8"
+        "alias": "disarm8",
+        "description": "Your brute disarmed 8 weapons in a single fight."
       }
     },
     "source": {
@@ -582,11 +620,13 @@
     "localized": {
       "es": {
         "label": "50 de daño",
-        "alias": "damage50once"
+        "alias": "damage50once",
+        "description": "Has infligido 50 de daño en un solo golpe."
       },
       "en": {
         "label": "50 damage",
-        "alias": "damage50once"
+        "alias": "damage50once",
+        "description": "50 damage dealt in a single hit."
       }
     },
     "source": {
@@ -612,11 +652,13 @@
     "localized": {
       "es": {
         "label": "100 de daño",
-        "alias": "damage100once"
+        "alias": "damage100once",
+        "description": "100 puntos de daño en un solo golpe."
       },
       "en": {
         "label": "100 damage",
-        "alias": "damage100once"
+        "alias": "damage100once",
+        "description": "100 damage dealt in a single hit."
       }
     },
     "source": {
@@ -642,11 +684,13 @@
     "localized": {
       "es": {
         "label": "20 golpes",
-        "alias": "hit20times"
+        "alias": "hit20times",
+        "description": "20 golpes conectados en un solo combate."
       },
       "en": {
         "label": "20 hits",
-        "alias": "hit20times"
+        "alias": "hit20times",
+        "description": "20 hits landed in a single fight."
       }
     },
     "source": {
@@ -671,11 +715,13 @@
     "localized": {
       "es": {
         "label": "3 mascotas asesinadas",
-        "alias": "kill3pets"
+        "alias": "kill3pets",
+        "description": "Has asesinado 3 mascotas en un solo combate."
       },
       "en": {
         "label": "3 pets killed",
-        "alias": "kill3pets"
+        "alias": "kill3pets",
+        "description": "3 pets killed in a single fight."
       }
     },
     "source": {
@@ -700,11 +746,13 @@
     "localized": {
       "es": {
         "label": "Daño máximo",
-        "alias": "maxDamage"
+        "alias": "maxDamage",
+        "description": "Daño máximo infligido en un solo golpe."
       },
       "en": {
         "label": "Max damage",
-        "alias": "maxDamage"
+        "alias": "maxDamage",
+        "description": "Max damage dealt in a single blow."
       }
     },
     "source": {
@@ -728,11 +776,13 @@
     "localized": {
       "es": {
         "label": "PV curados",
-        "alias": "hpHealed"
+        "alias": "hpHealed",
+        "description": "PV curados en total."
       },
       "en": {
         "label": "HP healed",
-        "alias": "hpHealed"
+        "alias": "hpHealed",
+        "description": "Total HP healed."
       }
     },
     "source": {
@@ -758,11 +808,13 @@
     "localized": {
       "es": {
         "label": "10 habilidades",
-        "alias": "use10skills"
+        "alias": "use10skills",
+        "description": "10 habilidades utilizadas en un solo combate."
       },
       "en": {
         "label": "10 skills",
-        "alias": "use10skills"
+        "alias": "use10skills",
+        "description": "10 skills used in a single fight."
       }
     },
     "source": {
@@ -787,11 +839,13 @@
     "localized": {
       "es": {
         "label": "Armas saboteadas",
-        "alias": "saboteur"
+        "alias": "saboteur",
+        "description": "Armas saboteadas."
       },
       "en": {
         "label": "Sabotaged weapons",
-        "alias": "saboteur"
+        "alias": "saboteur",
+        "description": "Weapons sabotaged."
       }
     },
     "source": {
@@ -817,11 +871,13 @@
     "localized": {
       "es": {
         "label": "Perro",
-        "alias": "dog"
+        "alias": "dog",
+        "description": "Perros domesticados."
       },
       "en": {
         "label": "Dog",
-        "alias": "dog"
+        "alias": "dog",
+        "description": "Dogs unlocked."
       }
     },
     "source": {
@@ -847,11 +903,13 @@
     "localized": {
       "es": {
         "label": "Lobo",
-        "alias": "panther"
+        "alias": "panther",
+        "description": "Lobos desbloqueados."
       },
       "en": {
         "label": "Wolf",
-        "alias": "panther"
+        "alias": "panther",
+        "description": "Wolves unlocked."
       }
     },
     "source": {
@@ -877,11 +935,13 @@
     "localized": {
       "es": {
         "label": "Oso",
-        "alias": "bear"
+        "alias": "bear",
+        "description": "Osos domesticados."
       },
       "en": {
         "label": "Bear",
-        "alias": "bear"
+        "alias": "bear",
+        "description": "Bears unlocked."
       }
     },
     "source": {
@@ -907,11 +967,13 @@
     "localized": {
       "es": {
         "label": "Loboso",
-        "alias": "panther_bear"
+        "alias": "panther_bear",
+        "description": "Lobos y osos desbloqueados."
       },
       "en": {
         "label": "Wolfbear",
-        "alias": "panther_bear"
+        "alias": "panther_bear",
+        "description": "Wolves and bears unlocked."
       }
     },
     "source": {
@@ -937,11 +999,13 @@
     "localized": {
       "es": {
         "label": "Combo ganador",
-        "alias": "felAg_fistsOfF"
+        "alias": "felAg_fistsOfF",
+        "description": "Brutos con las habilidades Agilidad Felina y Tornado de golpes."
       },
       "en": {
         "label": "Winning combo",
-        "alias": "felAg_fistsOfF"
+        "alias": "felAg_fistsOfF",
+        "description": "Brutes with the skills Feline Agility and Fists of Fury."
       }
     },
     "source": {
@@ -967,11 +1031,13 @@
     "localized": {
       "es": {
         "label": "Maestro scrum",
-        "alias": "felAg_fistsOfF_untouch_relentless"
+        "alias": "felAg_fistsOfF_untouch_relentless",
+        "description": "Brutos con las habilidades Agilidad Felina, Tornado de golpes, Intocable e Implacable."
       },
       "en": {
         "label": "Scrum master",
-        "alias": "felAg_fistsOfF_untouch_relentless"
+        "alias": "felAg_fistsOfF_untouch_relentless",
+        "description": "Brutes with the skills Feline Agility, Fists of Fury, Untouchable and Relentless."
       }
     },
     "source": {
@@ -997,11 +1063,13 @@
     "localized": {
       "es": {
         "label": "Blindado",
-        "alias": "vita_armor_toughened"
+        "alias": "vita_armor_toughened",
+        "description": "Brutos con las habilidades Vitalidad, Armadura y Piel reforzada."
       },
       "en": {
         "label": "Panzer",
-        "alias": "vita_armor_toughened"
+        "alias": "vita_armor_toughened",
+        "description": "Brutes with the skills Vitality, Armor and Toughened Skin."
       }
     },
     "source": {
@@ -1027,11 +1095,13 @@
     "localized": {
       "es": {
         "label": "Nuclear",
-        "alias": "herculStr_hammer_fierceBrute"
+        "alias": "herculStr_hammer_fierceBrute",
+        "description": "Brutos con las habilidades Fuerza de Hércules, Rompecuellos y Fuerza bruta."
       },
       "en": {
         "label": "Nuclear",
-        "alias": "herculStr_hammer_fierceBrute"
+        "alias": "herculStr_hammer_fierceBrute",
+        "description": "Brutes with the skills Herculean Strength, Piledriver and Fierce Brute."
       }
     },
     "source": {
@@ -1057,11 +1127,13 @@
     "localized": {
       "es": {
         "label": "Choque",
-        "alias": "shock"
+        "alias": "shock",
+        "description": "Brutos con la habilidad Choque."
       },
       "en": {
         "label": "Shock",
-        "alias": "shock"
+        "alias": "shock",
+        "description": "Brutes with the skill Shock."
       }
     },
     "source": {
@@ -1087,11 +1159,13 @@
     "localized": {
       "es": {
         "label": "Puntuación",
-        "alias": "balletShoes_survival"
+        "alias": "balletShoes_survival",
+        "description": "Brutos con las habilidades Bailarín y Supervivencia."
       },
       "en": {
         "label": "Punctuation",
-        "alias": "balletShoes_survival"
+        "alias": "balletShoes_survival",
+        "description": "Brutes with the skills Ballet Shoes and Survival."
       }
     },
     "source": {
@@ -1117,11 +1191,13 @@
     "localized": {
       "es": {
         "label": "Redundante",
-        "alias": "cryOfTheDamned_hypnosis"
+        "alias": "cryOfTheDamned_hypnosis",
+        "description": "Brutos con las habilidades Grito-maldito e Hipnosis."
       },
       "en": {
         "label": "Redundant",
-        "alias": "cryOfTheDamned_hypnosis"
+        "alias": "cryOfTheDamned_hypnosis",
+        "description": "Brutes with the skills Cry of the Damned and Hypnosis."
       }
     },
     "source": {
@@ -1147,11 +1223,13 @@
     "localized": {
       "es": {
         "label": "Demasiado fuerte",
-        "alias": "shield_counterAttack"
+        "alias": "shield_counterAttack",
+        "description": "Brutos con las habilidades Escudo y Contraataque."
       },
       "en": {
         "label": "Too Strong",
-        "alias": "shield_counterAttack"
+        "alias": "shield_counterAttack",
+        "description": "Brutes with the skills Shield and Counter Attack."
       }
     },
     "source": {
@@ -1177,11 +1255,13 @@
     "localized": {
       "es": {
         "label": "Lento",
-        "alias": "reconnaissance_monk"
+        "alias": "reconnaissance_monk",
+        "description": "Brutos con las habilidades Reconocimiento y Monje."
       },
       "en": {
         "label": "Late",
-        "alias": "reconnaissance_monk"
+        "alias": "reconnaissance_monk",
+        "description": "Brutes with the skills Reconnaissance and Monk."
       }
     },
     "source": {
@@ -1207,11 +1287,13 @@
     "localized": {
       "es": {
         "label": "Fuente de la juventud",
-        "alias": "immortality"
+        "alias": "immortality",
+        "description": "Brutos con la habilidad Inmortalidad."
       },
       "en": {
         "label": "Fountain of Youth",
-        "alias": "immortality"
+        "alias": "immortality",
+        "description": "Brutes with the skill Immortality."
       }
     },
     "source": {
@@ -1237,11 +1319,13 @@
     "localized": {
       "es": {
         "label": "Pareja de mejoras",
-        "alias": "doubleBoost"
+        "alias": "doubleBoost",
+        "description": "Brutos con 2 habilidades que mejoran stats."
       },
       "en": {
         "label": "Double boost",
-        "alias": "doubleBoost"
+        "alias": "doubleBoost",
+        "description": "Brutes with two skills that increase stats."
       }
     },
     "source": {
@@ -1267,11 +1351,13 @@
     "localized": {
       "es": {
         "label": "Hat-trick",
-        "alias": "tripleBoost"
+        "alias": "tripleBoost",
+        "description": "Brutos con 3 habilidades que mejoran stats."
       },
       "en": {
         "label": "Hat trick",
-        "alias": "tripleBoost"
+        "alias": "tripleBoost",
+        "description": "Brutes with three skills that increase stats."
       }
     },
     "source": {
@@ -1297,11 +1383,13 @@
     "localized": {
       "es": {
         "label": "4x4",
-        "alias": "quadrupleBoost"
+        "alias": "quadrupleBoost",
+        "description": "Brutos con 4 habilidades que mejoran stats."
       },
       "en": {
         "label": "4 wheels driving",
-        "alias": "quadrupleBoost"
+        "alias": "quadrupleBoost",
+        "description": "Brutes with four skills that increase stats."
       }
     },
     "source": {
@@ -1327,11 +1415,13 @@
     "localized": {
       "es": {
         "label": "Médico",
-        "alias": "regeneration_potion"
+        "alias": "regeneration_potion",
+        "description": "Brutos con las habilidades Regeneración y Poción trágica."
       },
       "en": {
         "label": "Doctor",
-        "alias": "regeneration_potion"
+        "alias": "regeneration_potion",
+        "description": "Brutes with the skills Regeneration and Tragic Potion."
       }
     },
     "source": {
@@ -1357,11 +1447,13 @@
     "localized": {
       "es": {
         "label": "Hambrientoso",
-        "alias": "bear_tamer"
+        "alias": "bear_tamer",
+        "description": "Brutos con un oso y la habilidad Carroñero."
       },
       "en": {
         "label": "Big appetite",
-        "alias": "bear_tamer"
+        "alias": "bear_tamer",
+        "description": "Brutes with a bear and the skill Tamer."
       }
     },
     "source": {
@@ -1387,11 +1479,13 @@
     "localized": {
       "es": {
         "label": "Los mejores amigos",
-        "alias": "tripleDogs"
+        "alias": "tripleDogs",
+        "description": "Brutos con 3 perros."
       },
       "en": {
         "label": "Our best friends",
-        "alias": "tripleDogs"
+        "alias": "tripleDogs",
+        "description": "Brutes with three dogs."
       }
     },
     "source": {
@@ -1417,11 +1511,13 @@
     "localized": {
       "es": {
         "label": "Hasta los dientes",
-        "alias": "fiveWeapons"
+        "alias": "fiveWeapons",
+        "description": "Brutos con cinco armas."
       },
       "en": {
         "label": "To the teeth",
-        "alias": "fiveWeapons"
+        "alias": "fiveWeapons",
+        "description": "Brutes with five weapons."
       }
     },
     "source": {
@@ -1447,11 +1543,13 @@
     "localized": {
       "es": {
         "label": "Siempre más",
-        "alias": "tenWeapons"
+        "alias": "tenWeapons",
+        "description": "Brutos con diez armas."
       },
       "en": {
         "label": "Always more",
-        "alias": "tenWeapons"
+        "alias": "tenWeapons",
+        "description": "Brutes with ten weapons."
       }
     },
     "source": {
@@ -1477,11 +1575,13 @@
     "localized": {
       "es": {
         "label": "Puercoespín",
-        "alias": "fifteenWeapons"
+        "alias": "fifteenWeapons",
+        "description": "Brutos con quince armas."
       },
       "en": {
         "label": "Porcupine",
-        "alias": "fifteenWeapons"
+        "alias": "fifteenWeapons",
+        "description": "Brutes with fifteen weapons."
       }
     },
     "source": {
@@ -1507,11 +1607,13 @@
     "localized": {
       "es": {
         "label": "Coleccionista",
-        "alias": "twentyWeapons"
+        "alias": "twentyWeapons",
+        "description": "Brutos con veinte armas."
       },
       "en": {
         "label": "Collector",
-        "alias": "twentyWeapons"
+        "alias": "twentyWeapons",
+        "description": "Brutes with twenty weapons."
       }
     },
     "source": {
@@ -1537,11 +1639,13 @@
     "localized": {
       "es": {
         "label": "Fetichista de armas",
-        "alias": "twentyThreeWeapons"
+        "alias": "twentyThreeWeapons",
+        "description": "Brutos con veintitrés armas."
       },
       "en": {
         "label": "Weapon fetishist",
-        "alias": "twentyThreeWeapons"
+        "alias": "twentyThreeWeapons",
+        "description": "Brutes with twenty-three weapons."
       }
     },
     "source": {
@@ -1567,11 +1671,13 @@
     "localized": {
       "es": {
         "label": "Realmente intocable",
-        "alias": "monk_sixthSense_whip"
+        "alias": "monk_sixthSense_whip",
+        "description": "Brutos con las habilidades Monje, Sexto Sentido y un látigo."
       },
       "en": {
         "label": "Really untouchable",
-        "alias": "monk_sixthSense_whip"
+        "alias": "monk_sixthSense_whip",
+        "description": "Brutes with the skills Monk, Sixth Sense and a Whip."
       }
     },
     "source": {
@@ -1597,11 +1703,13 @@
     "localized": {
       "es": {
         "label": "Polimatía",
-        "alias": "weaponsMaster_sharp_bodybuilder_heavy"
+        "alias": "weaponsMaster_sharp_bodybuilder_heavy",
+        "description": "Brutos con las habilidades Maestro de Armas, Culturista y al menos un arma pesada y otra afilada."
       },
       "en": {
         "label": "Polymath",
-        "alias": "weaponsMaster_sharp_bodybuilder_heavy"
+        "alias": "weaponsMaster_sharp_bodybuilder_heavy",
+        "description": "Brutes with the skills Weapons Master, Bodybuilder and at least one Heavy weapon and one Sharp weapon."
       }
     },
     "source": {
@@ -1627,11 +1735,13 @@
     "localized": {
       "es": {
         "label": "Ley del talión",
-        "alias": "hostility_counterWeapon"
+        "alias": "hostility_counterWeapon",
+        "description": "Brutos con la habilidad Pugnaz y un arma que pueda hacer contra."
       },
       "en": {
         "label": "Talion law",
-        "alias": "hostility_counterWeapon"
+        "alias": "hostility_counterWeapon",
+        "description": "Brutes with the skill Hostility and a weapon that can retaliate."
       }
     },
     "source": {
@@ -1657,11 +1767,13 @@
     "localized": {
       "es": {
         "label": "Uzi",
-        "alias": "flashFlood_twelveWeapons"
+        "alias": "flashFlood_twelveWeapons",
+        "description": "Brutos con la habilidad Diluvio y al menos doce armas."
       },
       "en": {
         "label": "Uzi",
-        "alias": "flashFlood_twelveWeapons"
+        "alias": "flashFlood_twelveWeapons",
+        "description": "Brutes with the skill Flash Flood and at least twelve weapons."
       }
     },
     "source": {
@@ -1687,11 +1799,13 @@
     "localized": {
       "es": {
         "label": "Apresurado",
-        "alias": "lightningBolt_firstStrike"
+        "alias": "lightningBolt_firstStrike",
+        "description": "Brutos con la habilidad Golpe del rayo y Sangre caliente."
       },
       "en": {
         "label": "Hurried",
-        "alias": "lightningBolt_firstStrike"
+        "alias": "lightningBolt_firstStrike",
+        "description": "Brutes with the skills Lightning Bolt and First Strike."
       }
     },
     "source": {
@@ -1717,11 +1831,13 @@
     "localized": {
       "es": {
         "label": "Fuerza de Hércules",
-        "alias": "herculeanStrength"
+        "alias": "herculeanStrength",
+        "description": "Brutos con la habilidad Fuerza de Hércules."
       },
       "en": {
         "label": "Herculean Strength",
-        "alias": "herculeanStrength"
+        "alias": "herculeanStrength",
+        "description": "Brutes with the skill Herculean Strength."
       }
     },
     "source": {
@@ -1747,11 +1863,13 @@
     "localized": {
       "es": {
         "label": "Agilidad felina",
-        "alias": "felineAgility"
+        "alias": "felineAgility",
+        "description": "Brutos con la habilidad Agilidad Felina."
       },
       "en": {
         "label": "Feline Agility",
-        "alias": "felineAgility"
+        "alias": "felineAgility",
+        "description": "Brutes with the skill Feline Agility."
       }
     },
     "source": {
@@ -1777,11 +1895,13 @@
     "localized": {
       "es": {
         "label": "Golpe del rayo",
-        "alias": "lightningBolt"
+        "alias": "lightningBolt",
+        "description": "Brutos con la habilidad Golpe del rayo."
       },
       "en": {
         "label": "Lightning Bolt",
-        "alias": "lightningBolt"
+        "alias": "lightningBolt",
+        "description": "Brutes with the skill Lightning Bolt."
       }
     },
     "source": {
@@ -1807,11 +1927,13 @@
     "localized": {
       "es": {
         "label": "Vitalidad",
-        "alias": "vitality"
+        "alias": "vitality",
+        "description": "Brutos con la habilidad Vitalidad."
       },
       "en": {
         "label": "Vitality",
-        "alias": "vitality"
+        "alias": "vitality",
+        "description": "Brutes with the skill Vitality."
       }
     },
     "source": {
@@ -1837,11 +1959,13 @@
     "localized": {
       "es": {
         "label": "Demasiada sal",
-        "alias": "potion_chef"
+        "alias": "potion_chef",
+        "description": "Brutos con las habilidades Poción trágica y Chef."
       },
       "en": {
         "label": "Too much salt",
-        "alias": "potion_chef"
+        "alias": "potion_chef",
+        "description": "Brutes with the skills Tragic Potion and Chef."
       }
     },
     "source": {
@@ -1866,11 +1990,13 @@
     "localized": {
       "es": {
         "label": "Cazador",
-        "alias": "tamer_net"
+        "alias": "tamer_net",
+        "description": "Brutos con las habilidades Domador y Red."
       },
       "en": {
         "label": "Hunter",
-        "alias": "tamer_net"
+        "alias": "tamer_net",
+        "description": "Brutes with the skills Tamer and Net."
       }
     },
     "source": {
@@ -1895,11 +2021,13 @@
     "localized": {
       "es": {
         "label": "Bailarín de verdad",
-        "alias": "untouchable_balletShoes"
+        "alias": "untouchable_balletShoes",
+        "description": "Brutos con las habilidades Intocable y Bailarín."
       },
       "en": {
         "label": "Dancer",
-        "alias": "untouchable_balletShoes"
+        "alias": "untouchable_balletShoes",
+        "description": "Brutes with the skills Untouchable and Ballet Shoes."
       }
     },
     "source": {
@@ -1924,11 +2052,13 @@
     "localized": {
       "es": {
         "label": "Eterno",
-        "alias": "survival_resistant"
+        "alias": "survival_resistant",
+        "description": "Brutos con las habilidades Supervivencia y Resistente."
       },
       "en": {
         "label": "Eternal",
-        "alias": "survival_resistant"
+        "alias": "survival_resistant",
+        "description": "Brutes with the skills Survival and Resistant."
       }
     },
     "source": {
@@ -1953,11 +2083,13 @@
     "localized": {
       "es": {
         "label": "Gente de Konoha",
-        "alias": "shuriken_sai"
+        "alias": "shuriken_sai",
+        "description": "Brutos con las armas Shuriken y Sai."
       },
       "en": {
         "label": "People of Konoha",
-        "alias": "shuriken_sai"
+        "alias": "shuriken_sai",
+        "description": "Brutes with the weapons Shuriken and Sai."
       }
     },
     "source": {
@@ -1982,11 +2114,13 @@
     "localized": {
       "es": {
         "label": "Espectros del Anillo",
-        "alias": "cry_flail_shield"
+        "alias": "cry_flail_shield",
+        "description": "Brutos con el arma Mangual y las habilidades Grito Maldito y Escudo."
       },
       "en": {
         "label": "Nazgul",
-        "alias": "cry_flail_shield"
+        "alias": "cry_flail_shield",
+        "description": "Brutes with the weapon Flail and the skills Cry of the Damned and Shield."
       }
     },
     "source": {
@@ -2011,11 +2145,13 @@
     "localized": {
       "es": {
         "label": "Discreción infinita",
-        "alias": "hideaway_spy"
+        "alias": "hideaway_spy",
+        "description": "Brutos con las habilidades Escondite y Espía."
       },
       "en": {
         "label": "Infinite discretion",
-        "alias": "hideaway_spy"
+        "alias": "hideaway_spy",
+        "description": "Brutes with the skills Hideaway and Spy."
       }
     },
     "source": {
@@ -2041,11 +2177,13 @@
     "localized": {
       "es": {
         "label": "Sanic",
-        "alias": "weaponsFast3"
+        "alias": "weaponsFast3",
+        "description": "Brutos con tres armas rápidas."
       },
       "en": {
         "label": "Sonic",
-        "alias": "weaponsFast3"
+        "alias": "weaponsFast3",
+        "description": "Brutes with three fast weapons."
       }
     },
     "source": {
@@ -2071,11 +2209,13 @@
     "localized": {
       "es": {
         "label": "Cortante",
-        "alias": "weaponsSharp3"
+        "alias": "weaponsSharp3",
+        "description": "Brutos con tres armas afiladas."
       },
       "en": {
         "label": "Cut-off",
-        "alias": "weaponsSharp3"
+        "alias": "weaponsSharp3",
+        "description": "Brutes with three sharp weapons."
       }
     },
     "source": {
@@ -2101,11 +2241,13 @@
     "localized": {
       "es": {
         "label": "Has ganado peso?",
-        "alias": "weaponsHeavy3"
+        "alias": "weaponsHeavy3",
+        "description": "Brutos con tres armas pesadas."
       },
       "en": {
         "label": "You gained weight, right?",
-        "alias": "weaponsHeavy3"
+        "alias": "weaponsHeavy3",
+        "description": "Brutes with three heavy weapons."
       }
     },
     "source": {
@@ -2131,11 +2273,13 @@
     "localized": {
       "es": {
         "label": "El tamaño importa",
-        "alias": "weaponsLong3"
+        "alias": "weaponsLong3",
+        "description": "Brutos con tres armas largas."
       },
       "en": {
         "label": "Isn't that the size that counts?",
-        "alias": "weaponsLong3"
+        "alias": "weaponsLong3",
+        "description": "Brutes with three long weapons."
       }
     },
     "source": {
@@ -2161,11 +2305,13 @@
     "localized": {
       "es": {
         "label": "Ni te acerques",
-        "alias": "weaponsThrown3"
+        "alias": "weaponsThrown3",
+        "description": "Brutos con tres armas a distancia."
       },
       "en": {
         "label": "Don't approach me",
-        "alias": "weaponsThrown3"
+        "alias": "weaponsThrown3",
+        "description": "Brutes with three thrown weapons."
       }
     },
     "source": {
@@ -2191,11 +2337,13 @@
     "localized": {
       "es": {
         "label": "Troglodita",
-        "alias": "weaponsBlunt3"
+        "alias": "weaponsBlunt3",
+        "description": "Brutos con tres armas contundentes."
       },
       "en": {
         "label": "Clubber",
-        "alias": "weaponsBlunt3"
+        "alias": "weaponsBlunt3",
+        "description": "Brutes with three blunt weapons."
       }
     },
     "source": {
@@ -2220,11 +2368,13 @@
     "localized": {
       "es": {
         "label": "Thor",
-        "alias": "thor"
+        "alias": "thor",
+        "description": "Brutos con un martillo y la habilidad Escondite."
       },
       "en": {
         "label": "Thor",
-        "alias": "thor"
+        "alias": "thor",
+        "description": "Brutes with a hammer and the skill Hideaway."
       }
     },
     "source": {
@@ -2249,11 +2399,13 @@
     "localized": {
       "es": {
         "label": "Reflector",
-        "alias": "deflector"
+        "alias": "deflector",
+        "description": "Brutos con la habilidad Rechazo y dos armas que puedan reflejar."
       },
       "en": {
         "label": "Deflector",
-        "alias": "deflector"
+        "alias": "deflector",
+        "description": "Brutes with the skill Repulse and two weapons that can deflect."
       }
     },
     "source": {
@@ -2278,11 +2430,13 @@
     "localized": {
       "es": {
         "label": "Sonic",
-        "alias": "allFastWeapons"
+        "alias": "allFastWeapons",
+        "description": "Brutos con todas las armas rápidas."
       },
       "en": {
         "label": "Sonic",
-        "alias": "allFastWeapons"
+        "alias": "allFastWeapons",
+        "description": "Brutes with every fast weapon."
       }
     },
     "source": {
@@ -2307,11 +2461,13 @@
     "localized": {
       "es": {
         "label": "Cortante",
-        "alias": "allSharpWeapons"
+        "alias": "allSharpWeapons",
+        "description": "Brutos con todas las armas afiladas."
       },
       "en": {
         "label": "Cut-off",
-        "alias": "allSharpWeapons"
+        "alias": "allSharpWeapons",
+        "description": "Brutes with every sharp weapon."
       }
     },
     "source": {
@@ -2336,11 +2492,13 @@
     "localized": {
       "es": {
         "label": "Ahora esto es pesado",
-        "alias": "allHeavyWeapons"
+        "alias": "allHeavyWeapons",
+        "description": "Brutos con todas las armas pesadas."
       },
       "en": {
         "label": "Now that's heavy",
-        "alias": "allHeavyWeapons"
+        "alias": "allHeavyWeapons",
+        "description": "Brutes with every heavy weapon."
       }
     },
     "source": {
@@ -2365,11 +2523,13 @@
     "localized": {
       "es": {
         "label": "Size counts",
-        "alias": "allLongWeapons"
+        "alias": "allLongWeapons",
+        "description": "Brutos con todas las armas largas."
       },
       "en": {
         "label": "Size counts",
-        "alias": "allLongWeapons"
+        "alias": "allLongWeapons",
+        "description": "Brutes with every long weapon."
       }
     },
     "source": {
@@ -2394,11 +2554,13 @@
     "localized": {
       "es": {
         "label": "Ni te acerques",
-        "alias": "allThrownWeapons"
+        "alias": "allThrownWeapons",
+        "description": "Brutos con todas las armas a distancia."
       },
       "en": {
         "label": "Don't approach me",
-        "alias": "allThrownWeapons"
+        "alias": "allThrownWeapons",
+        "description": "Brutes with every thrown weapon."
       }
     },
     "source": {
@@ -2423,11 +2585,13 @@
     "localized": {
       "es": {
         "label": "Troglodita",
-        "alias": "allBluntWeapons"
+        "alias": "allBluntWeapons",
+        "description": "Brutos con todas las armas contundentes."
       },
       "en": {
         "label": "Clubber",
-        "alias": "allBluntWeapons"
+        "alias": "allBluntWeapons",
+        "description": "Brutes with every blunt weapon."
       }
     },
     "source": {
@@ -2453,11 +2617,13 @@
     "localized": {
       "es": {
         "label": "50 Agilidad",
-        "alias": "agility50"
+        "alias": "agility50",
+        "description": "Brutos con 50 de agilidad."
       },
       "en": {
         "label": "50 Agility",
-        "alias": "agility50"
+        "alias": "agility50",
+        "description": "Brutes with 50 agility."
       }
     },
     "source": {
@@ -2483,11 +2649,13 @@
     "localized": {
       "es": {
         "label": "100 Agilidad",
-        "alias": "agility100"
+        "alias": "agility100",
+        "description": "Brutos con 100 de agilidad."
       },
       "en": {
         "label": "100 Agility",
-        "alias": "agility100"
+        "alias": "agility100",
+        "description": "Brutes with 100 agility."
       }
     },
     "source": {
@@ -2513,11 +2681,13 @@
     "localized": {
       "es": {
         "label": "50 Velocidad",
-        "alias": "speed50"
+        "alias": "speed50",
+        "description": "Brutos con 50 de velocidad."
       },
       "en": {
         "label": "50 Speed",
-        "alias": "speed50"
+        "alias": "speed50",
+        "description": "Brutes with 50 speed."
       }
     },
     "source": {
@@ -2543,11 +2713,13 @@
     "localized": {
       "es": {
         "label": "100 Velocidad",
-        "alias": "speed100"
+        "alias": "speed100",
+        "description": "Brutos con 100 de velocidad."
       },
       "en": {
         "label": "100 Speed",
-        "alias": "speed100"
+        "alias": "speed100",
+        "description": "Brutes with 100 speed."
       }
     },
     "source": {
@@ -2573,11 +2745,13 @@
     "localized": {
       "es": {
         "label": "50 Fuerza",
-        "alias": "strength50"
+        "alias": "strength50",
+        "description": "Brutos con 50 de fuerza."
       },
       "en": {
         "label": "50 Strength",
-        "alias": "strength50"
+        "alias": "strength50",
+        "description": "Brutes with 50 strength."
       }
     },
     "source": {
@@ -2603,11 +2777,13 @@
     "localized": {
       "es": {
         "label": "100 Fuerza",
-        "alias": "strength100"
+        "alias": "strength100",
+        "description": "Brutos con 100 de fuerza."
       },
       "en": {
         "label": "100 Strength",
-        "alias": "strength100"
+        "alias": "strength100",
+        "description": "Brutes with 100 strength."
       }
     },
     "source": {
@@ -2633,11 +2809,13 @@
     "localized": {
       "es": {
         "label": "300 PV",
-        "alias": "hp300"
+        "alias": "hp300",
+        "description": "Brutos con 300 PV."
       },
       "en": {
         "label": "300 HP",
-        "alias": "hp300"
+        "alias": "hp300",
+        "description": "Brutes with 300 HP."
       }
     },
     "source": {
@@ -2663,11 +2841,13 @@
     "localized": {
       "es": {
         "label": "600 PV",
-        "alias": "hp600"
+        "alias": "hp600",
+        "description": "Brutos con 600 PV."
       },
       "en": {
         "label": "600 HP",
-        "alias": "hp600"
+        "alias": "hp600",
+        "description": "Brutes with 600 HP."
       }
     },
     "source": {
@@ -2693,11 +2873,13 @@
     "localized": {
       "es": {
         "label": "Nivel máximo",
-        "alias": "maxLevel"
+        "alias": "maxLevel",
+        "description": "Nivel máximo de un bruto."
       },
       "en": {
         "label": "Max level",
-        "alias": "maxLevel"
+        "alias": "maxLevel",
+        "description": "Max level of a brute."
       }
     },
     "source": {
@@ -2722,11 +2904,13 @@
     "localized": {
       "es": {
         "label": "Todos los logros",
-        "alias": "allAchievements"
+        "alias": "allAchievements",
+        "description": "Todos los logros desbloqueados."
       },
       "en": {
         "label": "All achievements",
-        "alias": "allAchievements"
+        "alias": "allAchievements",
+        "description": "All achievements unlocked."
       }
     },
     "source": {
@@ -2751,11 +2935,13 @@
     "localized": {
       "es": {
         "label": "Buen estudiante",
-        "alias": "winTournamentAs20"
+        "alias": "winTournamentAs20",
+        "description": "Gana un torneo con un bruto de nivel 20 o menos."
       },
       "en": {
         "label": "Good student",
-        "alias": "winTournamentAs20"
+        "alias": "winTournamentAs20",
+        "description": "Win a tournament with a level 20 or less brute."
       }
     },
     "source": {
@@ -2780,11 +2966,13 @@
     "localized": {
       "es": {
         "label": "Niño prodigio",
-        "alias": "winTournamentAs15"
+        "alias": "winTournamentAs15",
+        "description": "Gana un torneo con un bruto de nivel 15 o menos."
       },
       "en": {
         "label": "Prodigy",
-        "alias": "winTournamentAs15"
+        "alias": "winTournamentAs15",
+        "description": "Win a tournament with a level 15 or less brute."
       }
     },
     "source": {
@@ -2809,11 +2997,13 @@
     "localized": {
       "es": {
         "label": "Mal día",
-        "alias": "looseAgainst2"
+        "alias": "looseAgainst2",
+        "description": "Pierde un combate contra un bruto cuyo nivel es la mitad que el tuyo."
       },
       "en": {
         "label": "Bad day",
-        "alias": "looseAgainst2"
+        "alias": "looseAgainst2",
+        "description": "Lose a fight against a brute whose level is twice lower than yours."
       }
     },
     "source": {
@@ -2838,11 +3028,13 @@
     "localized": {
       "es": {
         "label": "Desafortunado",
-        "alias": "looseAgainst3"
+        "alias": "looseAgainst3",
+        "description": "Pierde un combate contra un bruto cuyo nivel es un tercio del tuyo."
       },
       "en": {
         "label": "Unlucky",
-        "alias": "looseAgainst3"
+        "alias": "looseAgainst3",
+        "description": "Lose a fight against a brute whose level is three times lower than yours."
       }
     },
     "source": {
@@ -2867,11 +3059,13 @@
     "localized": {
       "es": {
         "label": "Desgraciado",
-        "alias": "looseAgainst4"
+        "alias": "looseAgainst4",
+        "description": "Pierde un combate contra un bruto cuyo nivel es un cuarto del tuyo."
       },
       "en": {
         "label": "Banana skin",
-        "alias": "looseAgainst4"
+        "alias": "looseAgainst4",
+        "description": "Lose a fight against a brute whose level is four times lower than yours."
       }
     },
     "source": {
@@ -2896,11 +3090,13 @@
     "localized": {
       "es": {
         "label": "Buen día",
-        "alias": "winAgainst2"
+        "alias": "winAgainst2",
+        "description": "Gana un combate contra un bruto cuyo nivel es el doble que el tuyo."
       },
       "en": {
         "label": "Good day",
-        "alias": "winAgainst2"
+        "alias": "winAgainst2",
+        "description": "Win a fight against a brute whose level is twice higher than yours."
       }
     },
     "source": {
@@ -2925,11 +3121,13 @@
     "localized": {
       "es": {
         "label": "Deja paso a los jóvenes",
-        "alias": "winAgainst3"
+        "alias": "winAgainst3",
+        "description": "Win a fight against a brute whose level is three times higher in yours."
       },
       "en": {
         "label": "Make way for young people",
-        "alias": "winAgainst3"
+        "alias": "winAgainst3",
+        "description": "Win a fight against a brute whose level is three times higher than yours."
       }
     },
     "source": {
@@ -2954,11 +3152,13 @@
     "localized": {
       "es": {
         "label": "Futura leyenda",
-        "alias": "winAgainst4"
+        "alias": "winAgainst4",
+        "description": "Gana un combate contra un bruto cuyo nivel es cuatro veces el tuyo."
       },
       "en": {
         "label": "Future legend",
-        "alias": "winAgainst4"
+        "alias": "winAgainst4",
+        "description": "Win a fight against a brute whose level is four times higher than yours."
       }
     },
     "source": {
@@ -2983,11 +3183,13 @@
     "localized": {
       "es": {
         "label": "Futura promesa",
-        "alias": "winAsLower"
+        "alias": "winAsLower",
+        "description": "Win a tournament against a brute whose level is higher in yours."
       },
       "en": {
         "label": "Promising start",
-        "alias": "winAsLower"
+        "alias": "winAsLower",
+        "description": "Win a tournament against a brute whose level is higher than yours."
       }
     },
     "source": {
@@ -3012,11 +3214,13 @@
     "localized": {
       "es": {
         "label": "Primer éxito",
-        "alias": "win"
+        "alias": "win",
+        "description": "Gana un torneo."
       },
       "en": {
         "label": "First success",
-        "alias": "win"
+        "alias": "win",
+        "description": "Win a tournament."
       }
     },
     "source": {
@@ -3040,11 +3244,13 @@
     "localized": {
       "es": {
         "label": "Ganador de Battle Royale",
-        "alias": "battleRoyaleWin"
+        "alias": "battleRoyaleWin",
+        "description": "Gana un evento de Battle Royale."
       },
       "en": {
         "label": "Battle Royale winner",
-        "alias": "battleRoyaleWin"
+        "alias": "battleRoyaleWin",
+        "description": "Win a Battle Royale event."
       }
     },
     "source": {
@@ -3068,11 +3274,13 @@
     "localized": {
       "es": {
         "label": "Capirotazo",
-        "alias": "rankUp10"
+        "alias": "rankUp10",
+        "description": "Sube un bruto a Golpeador del Desierto"
       },
       "en": {
         "label": "Small Shot",
-        "alias": "rankUp10"
+        "alias": "rankUp10",
+        "description": "Rank up a brute to Desert Batterer"
       }
     },
     "source": {
@@ -3097,11 +3305,13 @@
     "localized": {
       "es": {
         "label": "Depilación forzada",
-        "alias": "rankUp9"
+        "alias": "rankUp9",
+        "description": "Sube un bruto a Arrancador de Tiritas"
       },
       "en": {
         "label": "Forced waxing",
-        "alias": "rankUp9"
+        "alias": "rankUp9",
+        "description": "Rank up a brute to Sticking Plaster Ripper"
       }
     },
     "source": {
@@ -3126,11 +3336,13 @@
     "localized": {
       "es": {
         "label": "Tatuador de mejillas",
-        "alias": "rankUp8"
+        "alias": "rankUp8",
+        "description": "Sube un bruto a Bofetada de Norris"
       },
       "en": {
         "label": "Cheek tattoo artist",
-        "alias": "rankUp8"
+        "alias": "rankUp8",
+        "description": "Rank up a brute to Richter Thumper"
       }
     },
     "source": {
@@ -3155,11 +3367,13 @@
     "localized": {
       "es": {
         "label": "Mano dura",
-        "alias": "rankUp7"
+        "alias": "rankUp7",
+        "description": "Sube un bruto a Puño de Acero"
       },
       "en": {
         "label": "Iron hand",
-        "alias": "rankUp7"
+        "alias": "rankUp7",
+        "description": "Iron Fist"
       }
     },
     "source": {
@@ -3184,11 +3398,13 @@
     "localized": {
       "es": {
         "label": "Brutos asados",
-        "alias": "rankUp6"
+        "alias": "rankUp6",
+        "description": "Sube un bruto a Llama Vengadora"
       },
       "en": {
         "label": "Brutes grilling",
-        "alias": "rankUp6"
+        "alias": "rankUp6",
+        "description": "Rank up a brute to Vengeful Flame"
       }
     },
     "source": {
@@ -3212,11 +3428,13 @@
     "localized": {
       "es": {
         "label": "Carnicería",
-        "alias": "rankUp5"
+        "alias": "rankUp5",
+        "description": "Sube un bruto a Alma de Berserk"
       },
       "en": {
         "label": "Carnage",
-        "alias": "rankUp5"
+        "alias": "rankUp5",
+        "description": "Rank up a brute to Berserker Soul"
       }
     },
     "source": {
@@ -3240,11 +3458,13 @@
     "localized": {
       "es": {
         "label": "Ríos morados",
-        "alias": "rankUp4"
+        "alias": "rankUp4",
+        "description": "Sube un bruto a Hemogoblin"
       },
       "en": {
         "label": "Purple rivers",
-        "alias": "rankUp4"
+        "alias": "rankUp4",
+        "description": "Rank up a brute to Hemogoblin"
       }
     },
     "source": {
@@ -3268,11 +3488,13 @@
     "localized": {
       "es": {
         "label": "Banquete",
-        "alias": "rankUp3"
+        "alias": "rankUp3",
+        "description": "Sube un bruto a Tragón de Sables"
       },
       "en": {
         "label": "Banquet",
-        "alias": "rankUp3"
+        "alias": "rankUp3",
+        "description": "Rank up a brute to Sword Swallower"
       }
     },
     "source": {
@@ -3296,11 +3518,13 @@
     "localized": {
       "es": {
         "label": "Ritual peligroso",
-        "alias": "rankUp2"
+        "alias": "rankUp2",
+        "description": "Sube un bruto a Bíceps de Satán"
       },
       "en": {
         "label": "Dangerous ritual",
-        "alias": "rankUp2"
+        "alias": "rankUp2",
+        "description": "Rank up a brute to Satan's Biceps"
       }
     },
     "source": {
@@ -3324,11 +3548,13 @@
     "localized": {
       "es": {
         "label": "Desdentado",
-        "alias": "rankUp1"
+        "alias": "rankUp1",
+        "description": "Sube un bruto a Dentista del Caos"
       },
       "en": {
         "label": "Toothless",
-        "alias": "rankUp1"
+        "alias": "rankUp1",
+        "description": "Rank up a brute to The Dentist of Chaos"
       }
     },
     "source": {
@@ -3352,11 +3578,13 @@
     "localized": {
       "es": {
         "label": "Entrada legendaria",
-        "alias": "rankUp0"
+        "alias": "rankUp0",
+        "description": "Sube un bruto a Leyenda Brutal"
       },
       "en": {
         "label": "Entrance into legend",
-        "alias": "rankUp0"
+        "alias": "rankUp0",
+        "description": "Rank up a brute to Brutal Legend"
       }
     },
     "source": {
@@ -3380,11 +3608,13 @@
     "localized": {
       "es": {
         "label": "Ascender",
-        "alias": "ascend"
+        "alias": "ascend",
+        "description": "Ascend a brute."
       },
       "en": {
         "label": "Ascend",
-        "alias": "ascend"
+        "alias": "ascend",
+        "description": "Ascend a brute."
       }
     },
     "source": {
@@ -3409,11 +3639,13 @@
     "localized": {
       "es": {
         "label": "Sacrificio",
-        "alias": "sacrifice"
+        "alias": "sacrifice",
+        "description": "Sacrifica un bruto."
       },
       "en": {
         "label": "Sacrifice",
-        "alias": "sacrifice"
+        "alias": "sacrifice",
+        "description": "Sacrifice a brute."
       }
     },
     "source": {
@@ -3438,11 +3670,13 @@
     "localized": {
       "es": {
         "label": "Beta",
-        "alias": "beta"
+        "alias": "beta",
+        "description": "¡Gracias por participar en la beta de ElBruto!"
       },
       "en": {
         "label": "Beta",
-        "alias": "beta"
+        "alias": "beta",
+        "description": "Thank you for participating in MyBrute's beta!"
       }
     },
     "source": {
@@ -3467,11 +3701,13 @@
     "localized": {
       "es": {
         "label": "Cazabichos",
-        "alias": "bug"
+        "alias": "bug",
+        "description": "Reporta y ayuda a solucionar un bug."
       },
       "en": {
         "label": "Bug Buster",
-        "alias": "bug"
+        "alias": "bug",
+        "description": "Report and help fix a bug."
       }
     },
     "source": {

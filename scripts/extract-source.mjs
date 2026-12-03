@@ -1,10 +1,13 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import process from 'node:process';
+import os from 'node:os';
+import { execFileSync } from 'node:child_process';
 import ts from 'typescript';
 
 const sourceDirectory = process.env.SOURCE_DIR;
-const outputDirectory = path.resolve('data/game');
+const outputDirectory = process.env.OUTPUT_DIR ? path.resolve(process.env.OUTPUT_DIR) : await fs.mkdtemp(path.join(os.tmpdir(), 'bruto-wiki-extract-'));
+if (outputDirectory === path.resolve('data/game')) throw new Error('Extract to a separate directory and review the diff before copying files.');
 const sourceRevision = JSON.parse(
   await fs.readFile('data/source-revision.json', 'utf8'),
 );
@@ -16,28 +19,10 @@ if (!sourceDirectory) {
 }
 
 const expectedSourceDirectory = path.resolve(sourceDirectory);
-const sourceHead = (
-  await fs.readFile(path.join(expectedSourceDirectory, '.git/HEAD'), 'utf8')
-).trim();
-
-if (!sourceHead.startsWith('ref:')) {
-  const head = sourceHead;
-  if (head !== sourceRevision.commit) {
-    throw new Error('Expected ' + sourceRevision.commit + ', found ' + head + '.');
-  }
-} else {
-  const reference = sourceHead.slice('ref: '.length);
-  const referencePath = path.join(
-    expectedSourceDirectory,
-    '.git',
-    reference,
-  );
-  const head = (await fs.readFile(referencePath, 'utf8')).trim();
-
-  if (head !== sourceRevision.commit) {
-    throw new Error('Expected ' + sourceRevision.commit + ', found ' + head + '.');
-  }
-}
+const sourceHead = execFileSync('git', ['-C', expectedSourceDirectory, 'rev-parse', 'HEAD'], { encoding: 'utf8' }).trim();
+if (sourceHead !== sourceRevision.commit) throw new Error(`Expected ${sourceRevision.commit}, found ${sourceHead}.`);
+const sourceChanges = execFileSync('git', ['-C', expectedSourceDirectory, 'status', '--porcelain', '--untracked-files=no'], { encoding: 'utf8' }).trim();
+if (sourceChanges) throw new Error('Source checkout has tracked changes; use a clean checkout of the pinned revision.');
 
 const globalBindings = new Map([
   ['true', true],
@@ -63,10 +48,17 @@ const readPrismaEnum = async (name) => {
     throw new Error('Could not find Prisma enum ' + name + '.');
   }
 
-  return match[1]
-    .split('\n')
-    .map((line) => line.trim())
-    .filter((line) => /^[A-Za-z_][\w]*$/.test(line));
+  const values = [];
+  for (const raw of match[1].split('\n')) {
+    const line = raw.replace(/\/\/.*$/, '').trim();
+    if (!line || line.startsWith('@@')) continue;
+    const value = line.match(/^([A-Za-z_]\w*)(?:\s+@\w+(?:\([^)]*\))?)*$/);
+    if (!value) throw new Error(`Unsupported enum entry in ${name}: ${line}`);
+    if (values.includes(value[1])) throw new Error(`Duplicate enum entry in ${name}: ${value[1]}`);
+    values.push(value[1]);
+  }
+  if (!values.length) throw new Error(`Empty enum ${name}`);
+  return values;
 };
 
 const enumNames = [
@@ -163,6 +155,7 @@ function evaluate(node, bindings) {
       throw new Error('Unresolved property ' + node.getText() + '.');
     }
 
+    if (!Object.hasOwn(object, property)) throw new Error('Missing property ' + node.getText() + '.');
     return object[property];
   }
 
@@ -174,6 +167,7 @@ function evaluate(node, bindings) {
       throw new Error('Unresolved indexed value ' + node.getText() + '.');
     }
 
+    if (!Object.hasOwn(object, key)) throw new Error('Missing indexed value ' + node.getText() + '.');
     return object[key];
   }
 
@@ -227,6 +221,15 @@ function evaluate(node, bindings) {
   throw new Error('Unsupported literal expression ' + node.getText() + '.');
 }
 
+const requiredByFile = {
+  'core/src/constants.ts': ['DailyModifierOdds'],
+  'core/src/brute/weapons.ts': ['weapons'],
+  'core/src/brute/skills.ts': ['skills', 'SkillModifiers', 'ExtraTieredSkillData'],
+  'core/src/brute/pets.ts': ['pets'],
+  'core/src/brute/bosses.ts': ['bosses'],
+  'core/src/Achievements.ts': ['AchievementData'],
+  'core/src/Titles.ts': ['TitleRequirements'],
+};
 const parseLiteralExports = async (relativePath) => {
   const sourcePath = path.join(expectedSourceDirectory, relativePath);
   const sourceText = await fs.readFile(sourcePath, 'utf8');
@@ -259,12 +262,13 @@ const parseLiteralExports = async (relativePath) => {
           relativePath + '#' + name,
           sourceText.slice(0, start).split('\n').length,
         );
-      } catch {
-        continue;
+      } catch (error) {
+        if (requiredByFile[relativePath].includes(name)) throw new Error(`${relativePath}#${name}: ${error.message}`, { cause: error });
       }
     }
   }
 
+  for (const name of requiredByFile[relativePath]) if (!sourceLines.has(relativePath + '#' + name)) throw new Error(`${relativePath}: missing required declaration ${name}`);
   return bindings;
 };
 
@@ -436,7 +440,7 @@ const achievementRecords = Object.entries(achievements).map(([id, value]) => ({
   titleRequirements: titleRequirements?.[id] ?? null,
   localized: Object.fromEntries(['es', 'en'].map((locale) => [
     locale,
-    translatedEntity(locale, 'achievement', id),
+    { ...translatedEntity(locale, 'achievement', id), description: locales[locale].achievement[id + '.description'] ?? '' },
   ])),
   source: makeSourceReference('core/src/Achievements.ts', 'AchievementData'),
 }));
@@ -477,13 +481,6 @@ for (const [category, records] of [
   }
 }
 
-for (const [fileName, records] of catalogues) {
-  if (!records || records.length === 0) {
-    throw new Error('Source extraction returned no records for ' + fileName + '.');
-  }
-
-  await saveJson(fileName, records);
-}
 
 const expectedCounts = new Map([
   ['weapons.json', 26],
@@ -502,7 +499,23 @@ for (const [fileName, expected] of expectedCounts) {
   }
 }
 
+const compareIds = async (name, records, enumName) => {
+  const expected = new Set(await readPrismaEnum(enumName));
+  const actual = new Set(records.map((record) => record.id));
+  const missing = [...expected].filter((id) => !actual.has(id));
+  const extra = [...actual].filter((id) => !expected.has(id));
+  if (actual.size !== records.length || missing.length || extra.length) throw new Error(`${name}: duplicate, missing [${missing}] or unexpected [${extra}] IDs`);
+};
+for (const [name, records, enumName] of [
+  ['weapons', weaponRecords, 'WeaponName'], ['skills', skillRecords, 'SkillName'],
+  ['pets', petRecords, 'PetName'], ['bosses', bossRecords, 'BossName'],
+  ['modifiers', modifierRecords, 'FightModifier'], ['inventory', inventoryRecords, 'InventoryItemType'],
+  ['achievements', achievementRecords, 'AchievementName'],
+]) await compareIds(name, records, enumName);
+if (Object.keys(titleRequirements).length !== achievementRecords.length || achievementRecords.some((record) => !Array.isArray(record.titleRequirements))) throw new Error('Missing achievement title requirements.');
+for (const [fileName, records] of catalogues) await saveJson(fileName, records);
+
 console.log(
   'Extracted ' + catalogues.length + ' source catalogues from '
-    + sourceRevision.commit + '.',
+    + sourceRevision.commit + ' into ' + outputDirectory + '. Review the diff before copying.',
 );

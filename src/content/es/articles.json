@@ -9,12 +9,19 @@
         "id": "tu-bruto",
         "title": "Conocé a tu bruto",
         "paragraphs": [
+          "Creá un bruto desde la pantalla inicial: elegí un nombre y un aspecto entre las opciones disponibles. Al confirmar, entrás a su celda; el juego genera sus atributos y una primera mejora.",
           "La celda reúne lo necesario para seguir el progreso del bruto: nivel, puntos de vida, atributos, armas, habilidades, mascotas y combates que le quedan.",
           "La Fuerza, la Agilidad, la Velocidad y los puntos de vida forman la base del bruto. Las habilidades, el arma activa y la mascota agregan efectos propios."
         ],
         "links": [
-          { "label": "Leer los atributos", "href": "/es/atributos/" },
-          { "label": "Consultar el catálogo de armas", "href": "/es/armas/" }
+          {
+            "label": "Leer los atributos",
+            "href": "/es/atributos/"
+          },
+          {
+            "label": "Consultar el catálogo de armas",
+            "href": "/es/armas/"
+          }
         ]
       },
       {
@@ -26,15 +33,21 @@
           "Si tu bruto tiene una subida de nivel pendiente, el juego te pide resolverla antes de volver a la arena."
         ],
         "links": [
-          { "label": "Cómo se resuelve un combate", "href": "/es/combate/" },
-          { "label": "Qué hace Vendaje", "href": "/es/habilidades/vendaje/" }
+          {
+            "label": "Cómo se resuelve un combate",
+            "href": "/es/combate/"
+          },
+          {
+            "label": "Qué hace Vendaje",
+            "href": "/es/habilidades/vendaje/"
+          }
         ]
       },
       {
         "id": "subir-nivel",
         "title": "Al subir de nivel, elegís una mejora",
         "paragraphs": [
-          "La experiencia habilita una elección. Según las opciones que aparecen, podés sumar un atributo o recibir un arma, una habilidad o una mascota. Las nuevas mejoras pueden aparecer en grados superiores.",
+          "La experiencia habilita dos alternativas; elegís una. Una suele ofrecer un arma, habilidad o mascota y la otra aumenta un atributo. Según las restricciones, ambas pueden ser aumentos de atributos.",
           "La elección no borra tu estilo de juego. Mirá qué problema querés resolver en combate y compará cada efecto con el arma y las habilidades de tu bruto."
         ],
         "callout": {
@@ -42,8 +55,18 @@
           "text": "Más Fuerza cambia el término de daño de los golpes cuerpo a cuerpo. Agilidad ayuda con la evasión y el primer intento de combo. Velocidad adelanta la iniciativa y reduce la demora entre acciones."
         },
         "links": [
-          { "label": "Comparar atributos", "href": "/es/atributos/" },
-          { "label": "Elegir entre dos mejoras", "href": "/es/guias/elegir-mejoras/" }
+          {
+            "label": "Comparar atributos",
+            "href": "/es/atributos/"
+          },
+          {
+            "label": "Elegir entre dos mejoras",
+            "href": "/es/guias/elegir-mejoras/"
+          },
+          {
+            "label": "Ver progresión y Destino",
+            "href": "/es/progresion/"
+          }
         ]
       },
       {
@@ -54,8 +77,14 @@
           "La primera regla para aprender el juego es observar la acción concreta. Una cifra del arma puede modificar varios tipos de tirada y su efecto depende de quién ataca, quién defiende y cómo se realiza el ataque."
         ],
         "links": [
-          { "label": "Empezar por el combate", "href": "/es/combate/" },
-          { "label": "Abrir el juego", "href": "https://mybrute.eternaltwin.org/" }
+          {
+            "label": "Empezar por el combate",
+            "href": "/es/combate/"
+          },
+          {
+            "label": "Abrir el juego",
+            "href": "https://mybrute.eternaltwin.org/"
+          }
         ]
       }
     ]
@@ -74,8 +103,14 @@
           "Una demora menor adelanta la siguiente acción. Por eso, la Velocidad del bruto y el tempo del arma afectan partes distintas del ritmo del combate."
         ],
         "links": [
-          { "label": "Entender la Velocidad", "href": "/es/atributos/velocidad/" },
-          { "label": "Comparar el tempo de armas", "href": "/es/armas/" }
+          {
+            "label": "Entender la Velocidad",
+            "href": "/es/atributos/velocidad/"
+          },
+          {
+            "label": "Comparar el tempo de armas",
+            "href": "/es/armas/"
+          }
         ]
       },
       {
@@ -84,15 +119,22 @@
         "paragraphs": [
           "En cuerpo a cuerpo, el rival puede contraatacar antes de recibir el golpe. Si el ataque sigue, puede bloquearse o esquivarse. Una reversión puede devolver la ofensiva al defensor.",
           "La Agilidad del defensor se compara con la del atacante para modificar la posibilidad de esquiva. Evasión también contribuye a esa defensa. La Precisión y la Destreza del atacante reducen la evasión del rival.",
-          "El bloqueo usa el Bloqueo del defensor y resta la Precisión del atacante. Los bloqueos de proyectiles tienen una tirada más difícil."
+          "El bloqueo usa el Bloqueo del defensor y resta la Precisión del atacante. Los bloqueos de proyectiles tienen una tirada más difícil.",
+          "En una tirada de golpe cuerpo a cuerpo, el motor calcula bloqueo y evasión por separado; al registrar el resultado da prioridad a la evasión. Si no hay evasión, puede romperse el escudo y luego registrarse el bloqueo. La reversión puede devolver el ataque; un defensor aturdido no puede revertir."
         ],
         "callout": {
           "title": "La Destreza pertenece al atacante",
           "text": "La Destreza del arma activa ayuda a superar la evasión del rival. Su valor depende del arma. Agilidad, en cambio, compara directamente los atributos de quien esquiva y quien ataca."
         },
         "links": [
-          { "label": "Qué hace la Agilidad", "href": "/es/atributos/agilidad/" },
-          { "label": "Qué significa Destreza", "href": "/es/atributos/destreza/" }
+          {
+            "label": "Qué hace la Agilidad",
+            "href": "/es/atributos/agilidad/"
+          },
+          {
+            "label": "Qué significa Destreza",
+            "href": "/es/atributos/destreza/"
+          }
         ]
       },
       {
@@ -103,9 +145,18 @@
           "Manos descubiertas usan su propio daño base. Rompecuellos sigue una fórmula separada que depende de la Fuerza del objetivo."
         ],
         "links": [
-          { "label": "Entender la Fuerza", "href": "/es/atributos/fuerza/" },
-          { "label": "Ver todas las armas", "href": "/es/armas/" },
-          { "label": "Habilidades que modifican el daño", "href": "/es/habilidades/" }
+          {
+            "label": "Entender la Fuerza",
+            "href": "/es/atributos/fuerza/"
+          },
+          {
+            "label": "Ver todas las armas",
+            "href": "/es/armas/"
+          },
+          {
+            "label": "Habilidades que modifican el daño",
+            "href": "/es/habilidades/"
+          }
         ]
       },
       {
@@ -116,9 +167,18 @@
           "El daño lanzado todavía puede anularse mediante bloqueo, evasión o desvío. Una habilidad, una condición del arma o un modificador diario también puede cambiar el resultado."
         ],
         "links": [
-          { "label": "Revisar la fórmula de lanzamiento", "href": "/es/atributos/fuerza/" },
-          { "label": "Explorar armas arrojadizas", "href": "/es/armas/?tipo=arrojadiza" },
-          { "label": "Consultar los modificadores", "href": "/es/combate/" }
+          {
+            "label": "Revisar la fórmula de lanzamiento",
+            "href": "/es/atributos/fuerza/"
+          },
+          {
+            "label": "Explorar armas arrojadizas",
+            "href": "/es/armas/"
+          },
+          {
+            "label": "Consultar los modificadores",
+            "href": "/es/combate/modificadores/"
+          }
         ]
       },
       {
@@ -126,12 +186,158 @@
         "title": "Combos, armas y efectos",
         "paragraphs": [
           "La posibilidad inicial de combo combina Combo del arma o del bruto con Agilidad. Al continuar una cadena, la probabilidad va disminuyendo. Un contraataque no inicia la misma secuencia de combos.",
-          "Las habilidades especiales tienen sus propias condiciones, usos y objetivos. Algunas alteran el arma, cambian de dueño a una mascota o aplican estados que impiden acciones posteriores."
+          "Las habilidades especiales tienen sus propias condiciones, usos y objetivos. Algunas alteran el arma, cambian de dueño a una mascota o aplican estados que impiden acciones posteriores.",
+          "Después de cada ataque adicional la probabilidad de combo se reduce a la mitad. La cadena se detiene si hay reversión o si el atacante recibe daño; algunas habilidades permiten un reintento adicional. Contraataques no inician esa cadena."
         ],
         "links": [
-          { "label": "Explorar armas por grado", "href": "/es/armas/" },
-          { "label": "Explorar habilidades", "href": "/es/habilidades/" },
-          { "label": "Consultar mascotas", "href": "/es/mascotas/" }
+          {
+            "label": "Explorar armas por grado",
+            "href": "/es/armas/"
+          },
+          {
+            "label": "Explorar habilidades",
+            "href": "/es/habilidades/"
+          },
+          {
+            "label": "Consultar mascotas",
+            "href": "/es/mascotas/"
+          }
+        ]
+      },
+      {
+        "id": "extraccion",
+        "title": "Sacar un arma y elegir objetivo",
+        "paragraphs": [
+          "Cuando el bruto intenta sacar un arma, el peso de extracción compite con los pesos de las demás armas disponibles y con la opción de no sacar ninguna. Con Martillo y Látigo de grado 1, ambos con peso 5, y manos descubiertas con peso 10, cada arma tiene 25 % dentro de esa tirada y quedarse sin sacar arma tiene 50 %. Esto no significa que esa tirada ocurra en cada turno.",
+          "El agarre, la retención del arma y los modificadores pueden impedir o cambiar una extracción. Un arma saboteada se pierde al sacarla y retrasa al combatiente. El objetivo se elige entre los rivales elegibles; mascotas atrapadas se excluyen y Enfoque puede limitar la selección al bruto o jefe rival."
+        ],
+        "links": [
+          {
+            "label": "Reglas de extracción y objetivos",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/utils/fight/fightMethods.ts"
+          }
+        ]
+      },
+      {
+        "id": "ejemplo-cuerpo-a-cuerpo",
+        "title": "Ejemplo anotado: Martillo cuerpo a cuerpo",
+        "paragraphs": [
+          "Imaginá un bruto con 10 de Fuerza y Martillo de grado 1 contra un rival, sin habilidades ni modificadores. Si actúa primero y logra extraer el arma, su rival puede contraatacar; si el ataque continúa, puede bloquearlo o esquivarlo. Suponemos que ninguna defensa tiene éxito.",
+          "Antes del azar, críticos y armadura, el término de daño es 55 + 10 × (0,2 + 55 × 0,05) = 84,5. El juego aplica la variación y redondeos, luego crítico si corresponde y armadura con reducción máxima del 90 %. Si el cálculo queda por debajo de 1, el daño final es 1. Una defensa exitosa o una habilidad puede cambiar el resultado.",
+          "Para cerrar el ejemplo, suponé una tirada de azar que multiplica por 1, sin crítico, y 20 % de armadura: floor(84,5) = 84 y luego ceil(84 × 0,8) = 68 de daño. Si el bruto rival principal tenía 68 PV y no hay otro bruto o jefe principal vivo en su equipo, cae y termina la pelea. Una mascota viva no sustituye a ese combatiente principal."
+        ],
+        "links": [
+          {
+            "label": "Ficha de Martillo",
+            "href": "/es/armas/martillo/"
+          },
+          {
+            "label": "Regla de daño",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/utils/fight/getDamage.ts"
+          }
+        ]
+      },
+      {
+        "id": "ejemplo-lanzamiento",
+        "title": "Ejemplo separado: lanzar Shuriken",
+        "paragraphs": [
+          "Con Shuriken de grado 1, Fuerza 10 y Agilidad 10, el término previo al azar y modificadores es 3 + 10 × 0,10 + 10 × 0,15 = 5,5. El juego aplica la variación de lanzamiento y redondea hacia abajo.",
+          "El lanzamiento no usa la reducción ordinaria de armadura; todavía puede ser bloqueado, esquivado o desviado. Si el modificador impide lanzar y se usa el arma cuerpo a cuerpo, corresponde la otra fórmula.",
+          "En una tirada hipotética sin bonificación aleatoria ni otros modificadores, floor(5,5) = 5. Si no hay defensa y el rival tenía 5 PV, el impacto lo deja en 0; se comprueba entonces si su equipo conserva otro bruto o jefe principal vivo."
+        ],
+        "links": [
+          {
+            "label": "Ficha de Shuriken",
+            "href": "/es/armas/shuriken/"
+          },
+          {
+            "label": "Cálculo del daño",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/utils/fight/getDamage.ts"
+          }
+        ]
+      },
+      {
+        "id": "estados",
+        "title": "Estados y defensas: condiciones que importan",
+        "paragraphs": [
+          "Un defensor atrapado o aturdido no puede contraatacar, bloquear ni esquivar en esas comprobaciones; mascotas y jefes no bloquean. El código limita las probabilidades ordinarias de contra, bloqueo y evasión al 90 % en sus respectivas escalas. Hay excepciones, como evasiones automáticas por efectos concretos.",
+          "Una habilidad puede atrapar, aturdir o hipnotizar y cada efecto tiene sus propias condiciones y forma de terminar. No confundas un efecto temporal de combate con una mejora permanente del bruto. La pelea concluye según los combatientes y equipos que sigan activos.",
+          "Una trampa o aturdimiento puede terminar cuando el combatiente vuelve a actuar; acciones específicas también pueden liberar o despertar. Al atacar a un objetivo hipnotizado, el motor elimina ese estado. La duración exacta depende de la habilidad y sus circunstancias."
+        ],
+        "links": [
+          {
+            "label": "Resolución de defensas y estados",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/utils/fight/fightMethods.ts"
+          },
+          {
+            "label": "Habilidades",
+            "href": "/es/habilidades/"
+          }
+        ]
+      },
+      {
+        "id": "danio-curacion",
+        "title": "Daño, mitigación y curación",
+        "paragraphs": [
+          "El golpe normal usa daño base más Fuerza × (0,2 + daño base × 0,05), con factor aleatorio entre 0,8 y 1,2 antes de los modificadores y el redondeo. Rompecuellos usa otra base: 10 + 0,6 × Fuerza del objetivo, con el mismo intervalo de variación y su propio multiplicador. El lanzamiento usa otro cálculo y factor entre 1 y 1,5.",
+          "Un arma dañada reduce el resultado según su penalización. Un crítico multiplica el daño y redondea hacia abajo; después, para golpes no lanzados, la armadura reduce hasta un máximo del 90 % y se redondea hacia arriba. El daño resultante tiene mínimo 1.",
+          "La regeneración cura al comenzar el turno si falta vida: redondea hacia arriba la fracción de PV máximos y no supera el máximo. Metabolismo rápido cura un 5 % de PV máximos durante sus activaciones y consume ese turno. La curación y la mitigación son efectos distintos."
+        ],
+        "links": [
+          {
+            "label": "Cálculo de daño",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/utils/fight/getDamage.ts"
+          },
+          {
+            "label": "Curación y turnos",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/utils/fight/fightMethods.ts"
+          }
+        ]
+      },
+      {
+        "id": "usos-recarga",
+        "title": "Usos, recarga y retroceso",
+        "paragraphs": [
+          "Las habilidades especiales elegibles compiten según su peso y sus condiciones; pueden tener usos por combate. Por ejemplo, Vampirismo se excluye si el usuario tiene más de la mitad de sus PV o no hay un bruto o jefe rival elegible.",
+          "Recarga restaura armas y habilidades recargables cuando se agotaron las opciones utilizables, no hay arma activa ni disponible y queda algo que recargar; consume uno de sus usos. Una habilidad pasiva o no recargable no se reemplaza al hacerlo.",
+          "Retroceso se activa ante una derrota del combatiente que lo posee si existe historial disponible. Restaura un estado anterior según su grado y consume esa activación: no es invulnerabilidad permanente. Las armas y habilidades temporales y Caos dependen de los modificadores del combate, no son adquisiciones permanentes."
+        ],
+        "links": [
+          {
+            "label": "Selección y recarga",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/utils/fight/fightMethods.ts"
+          },
+          {
+            "label": "Retroceso",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/utils/fight/fightRewind.ts"
+          },
+          {
+            "label": "Modificadores",
+            "href": "/es/combate/modificadores/"
+          }
+        ]
+      },
+      {
+        "id": "fin-combate",
+        "title": "Cuándo termina la pelea",
+        "paragraphs": [
+          "El equipo pierde cuando no queda con vida ningún bruto o jefe principal: una mascota o refuerzo cuyo maestro está indicado no prolonga por sí solo la pelea. El resultado y la repetición muestran qué equipo ganó.",
+          "El motor entra en tiempo extra después de 1.000 turnos: al final del turno de un combatiente vivo puede aplicarle veneno de un cuarto de sus PV máximos, redondeado hacia arriba, si hay un rival principal elegible. Si no hay perdedor tras 2.000 turnos, la generación falla en lugar de asignar automáticamente un ganador.",
+          "Las manos descubiertas tienen daño base 5. Artes Marciales también puede aplicarse a Taza en la rama correspondiente, pero no al lanzamiento ni a Rompecuellos. Un arma puede pertenecer a varios tipos: una etiqueta identifica qué reglas la consultan, no garantiza por sí sola una bonificación."
+        ],
+        "links": [
+          {
+            "label": "Bucle y resultado",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/utils/fight/generateFight.ts"
+          },
+          {
+            "label": "Fin y tiempo extra",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/utils/fight/fightMethods.ts"
+          },
+          {
+            "label": "Manos y modificadores",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/utils/fight/getDamage.ts"
+          }
         ]
       }
     ]
@@ -167,8 +373,14 @@
           "text": "La comparación de Shuriken aplica a su daño lanzado. No implica que Agilidad siempre sea mejor para el resto de las acciones del bruto."
         },
         "links": [
-          { "label": "Martillo", "href": "/es/armas/martillo/" },
-          { "label": "Shuriken", "href": "/es/armas/shuriken/" }
+          {
+            "label": "Martillo",
+            "href": "/es/armas/martillo/"
+          },
+          {
+            "label": "Shuriken",
+            "href": "/es/armas/shuriken/"
+          }
         ]
       },
       {
@@ -179,9 +391,18 @@
           "Al comparar los grados, observá el signo de cada valor, el tipo de arma y si el efecto aumenta, se reduce o permanece fijo."
         ],
         "links": [
-          { "label": "Comparador de armas", "href": "/es/armas/comparar/" },
-          { "label": "Ver habilidades", "href": "/es/habilidades/" },
-          { "label": "Ver mascotas", "href": "/es/mascotas/" }
+          {
+            "label": "Comparador de armas",
+            "href": "/es/armas/comparar/"
+          },
+          {
+            "label": "Ver habilidades",
+            "href": "/es/habilidades/"
+          },
+          {
+            "label": "Ver mascotas",
+            "href": "/es/mascotas/"
+          }
         ]
       }
     ]

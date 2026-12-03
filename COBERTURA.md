@@ -4,6 +4,8 @@ Completar este inventario durante la fase 3 del [plan de implementación](PLAN.m
 
 El inventario refleja el esquema del commit `fec565d6800c022e4e906255cb625603c9de4e94`. Los nombres de las listas ayudan a reconocer las fichas en ambos idiomas. El ID entre backticks sirve para comprobar cobertura y hacer coincidir traducciones. Se conserva el nombre propio del catálogo cuando el origen no ofrece una variante localizada. Para ubicar reglas y condiciones, consultar el [mapa de fuentes](FUENTES.md).
 
+La clasificación de disponibilidad de cada entrada y sus fuentes están en [DISPONIBILIDAD.md](DISPONIBILIDAD.md). Las casillas de este inventario siguen indicando si la ficha está completa.
+
 ## Recorridos y sistemas
 
 ### Empezar, arena y progresión

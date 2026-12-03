@@ -9,12 +9,19 @@
         "id": "your-brute",
         "title": "Meet your brute",
         "paragraphs": [
+          "Create a brute from the home screen: choose a name and an appearance from the available options. After confirming, you enter the cell; the game generates starting stats and one initial perk.",
           "Your cell brings together the details you need to follow your brute: level, hit points, stats, weapons, skills, pets, and remaining fights.",
           "Strength, Agility, Speed, and hit points form the brute’s foundation. Skills, the active weapon, and a pet add their own effects."
         ],
         "links": [
-          { "label": "Read about stats", "href": "/en/stats/" },
-          { "label": "Browse the weapon catalogue", "href": "/en/weapons/" }
+          {
+            "label": "Read about stats",
+            "href": "/en/stats/"
+          },
+          {
+            "label": "Browse the weapon catalogue",
+            "href": "/en/weapons/"
+          }
         ]
       },
       {
@@ -26,15 +33,21 @@
           "If your brute has a level-up choice waiting, the game asks you to resolve it before returning to the arena."
         ],
         "links": [
-          { "label": "How a fight works", "href": "/en/combat/" },
-          { "label": "What Bandage does", "href": "/en/skills/bandage/" }
+          {
+            "label": "How a fight works",
+            "href": "/en/combat/"
+          },
+          {
+            "label": "What Bandage does",
+            "href": "/en/skills/bandage/"
+          }
         ]
       },
       {
         "id": "level-up",
         "title": "Choose an upgrade when you level up",
         "paragraphs": [
-          "Experience unlocks a choice. Depending on the options shown, you can increase a stat or gain a weapon, skill, or pet. New perks can appear at higher tiers.",
+          "Experience unlocks two alternatives; choose one. One usually offers a weapon, skill, or pet and the other increases a stat. Depending on restrictions, both may increase stats.",
           "An upgrade does not lock your brute into a style. Think about the problem you want to solve in a fight, then compare each effect with your brute’s weapon and skills."
         ],
         "callout": {
@@ -42,8 +55,18 @@
           "text": "Strength changes the damage term for melee hits. Agility helps with evasion and the first combo attempt. Speed advances initiative and shortens the delay between actions."
         },
         "links": [
-          { "label": "Compare stats", "href": "/en/stats/" },
-          { "label": "Choose between two upgrades", "href": "/en/guides/choosing-upgrades/" }
+          {
+            "label": "Compare stats",
+            "href": "/en/stats/"
+          },
+          {
+            "label": "Choose between two upgrades",
+            "href": "/en/guides/choosing-upgrades/"
+          },
+          {
+            "label": "Read progression and Destiny",
+            "href": "/en/progression/"
+          }
         ]
       },
       {
@@ -54,8 +77,14 @@
           "The quickest way to learn a rule is to watch the action where it applies. One weapon stat can change different checks. Its effect depends on who attacks, who defends, and how the attack happens."
         ],
         "links": [
-          { "label": "Start with combat", "href": "/en/combat/" },
-          { "label": "Open the game", "href": "https://mybrute.eternaltwin.org/" }
+          {
+            "label": "Start with combat",
+            "href": "/en/combat/"
+          },
+          {
+            "label": "Open the game",
+            "href": "https://mybrute.eternaltwin.org/"
+          }
         ]
       }
     ]
@@ -74,8 +103,14 @@
           "A shorter delay advances the next action. This is why brute Speed and weapon tempo affect different parts of a fight’s rhythm."
         ],
         "links": [
-          { "label": "Understand Speed", "href": "/en/stats/speed/" },
-          { "label": "Compare weapon tempo", "href": "/en/weapons/" }
+          {
+            "label": "Understand Speed",
+            "href": "/en/stats/speed/"
+          },
+          {
+            "label": "Compare weapon tempo",
+            "href": "/en/weapons/"
+          }
         ]
       },
       {
@@ -84,15 +119,22 @@
         "paragraphs": [
           "In melee, the opponent may counter before the hit lands. If the attack continues, it may be blocked or evaded. A reversal can send the attack back to the defender.",
           "The defender’s Agility is compared with the attacker’s Agility to modify the evasion chance. Evasion also contributes to defence. The attacker’s Accuracy and Dexterity reduce the opponent’s evasion.",
-          "A block uses the defender’s Block stat and subtracts the attacker’s Accuracy. Blocks against projectiles use a harder check."
+          "A block uses the defender’s Block stat and subtracts the attacker’s Accuracy. Blocks against projectiles use a harder check.",
+          "On a melee hit, the engine rolls block and evasion separately; when recording the outcome it gives evasion priority. If the attack is not evaded, the shield may break and a block may then be recorded. A reversal can send the attack back; a stunned defender cannot reverse."
         ],
         "callout": {
           "title": "Dexterity belongs to the attacker",
           "text": "The active weapon’s Dexterity helps overcome an opponent’s evasion. Its value depends on the weapon. Agility directly compares the stats of the evading defender and the attacker."
         },
         "links": [
-          { "label": "What Agility does", "href": "/en/stats/agility/" },
-          { "label": "What Dexterity means", "href": "/en/stats/dexterity/" }
+          {
+            "label": "What Agility does",
+            "href": "/en/stats/agility/"
+          },
+          {
+            "label": "What Dexterity means",
+            "href": "/en/stats/dexterity/"
+          }
         ]
       },
       {
@@ -103,9 +145,18 @@
           "Unarmed attacks use their own base damage. Piledriver follows a separate formula that uses the target’s Strength."
         ],
         "links": [
-          { "label": "Understand Strength", "href": "/en/stats/strength/" },
-          { "label": "Browse all weapons", "href": "/en/weapons/" },
-          { "label": "Skills that modify damage", "href": "/en/skills/" }
+          {
+            "label": "Understand Strength",
+            "href": "/en/stats/strength/"
+          },
+          {
+            "label": "Browse all weapons",
+            "href": "/en/weapons/"
+          },
+          {
+            "label": "Skills that modify damage",
+            "href": "/en/skills/"
+          }
         ]
       },
       {
@@ -116,9 +167,18 @@
           "A thrown hit can still be blocked, evaded, or deflected. A skill, weapon condition, or daily modifier may also change the result."
         ],
         "links": [
-          { "label": "Review the throwing formula", "href": "/en/stats/strength/" },
-          { "label": "Browse thrown weapons", "href": "/en/weapons/?type=thrown" },
-          { "label": "Check fight modifiers", "href": "/en/combat/" }
+          {
+            "label": "Review the throwing formula",
+            "href": "/en/stats/strength/"
+          },
+          {
+            "label": "Browse thrown weapons",
+            "href": "/en/weapons/"
+          },
+          {
+            "label": "Check fight modifiers",
+            "href": "/en/combat/modifiers/"
+          }
         ]
       },
       {
@@ -126,12 +186,158 @@
         "title": "Combos, weapons, and effects",
         "paragraphs": [
           "The initial combo chance combines the weapon’s or brute’s Combo with Agility. The chance decreases as a chain continues. A counterattack does not begin the same combo sequence.",
-          "Special skills have their own conditions, uses, and targets. Some change weapons, make a pet switch owners, or apply a status that prevents later actions."
+          "Special skills have their own conditions, uses, and targets. Some change weapons, make a pet switch owners, or apply a status that prevents later actions.",
+          "After each additional attack the combo chance is halved. The chain stops on reversal or if the attacker takes damage; some skills allow an extra retry. Counterattacks do not start that chain."
         ],
         "links": [
-          { "label": "Explore weapons by tier", "href": "/en/weapons/" },
-          { "label": "Explore skills", "href": "/en/skills/" },
-          { "label": "Explore pets", "href": "/en/pets/" }
+          {
+            "label": "Explore weapons by tier",
+            "href": "/en/weapons/"
+          },
+          {
+            "label": "Explore skills",
+            "href": "/en/skills/"
+          },
+          {
+            "label": "Explore pets",
+            "href": "/en/pets/"
+          }
+        ]
+      },
+      {
+        "id": "drawing",
+        "title": "Drawing a weapon and choosing a target",
+        "paragraphs": [
+          "When a brute attempts to draw, the draw weight competes with the other available weapons and an option to draw nothing. With tier 1 Hammer and Whip, each weighing 5, and bare hands weighing 10, each weapon has a 25% chance within that roll and drawing nothing has 50%. This does not mean the roll happens every turn.",
+          "Grip, retaining a weapon, and modifiers can prevent or alter a draw. A sabotaged weapon is lost when drawn and delays the fighter. Targets are chosen among eligible opponents; trapped pets are excluded and Focus can restrict selection to the opposing brute or boss."
+        ],
+        "links": [
+          {
+            "label": "Draw and target rules",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/utils/fight/fightMethods.ts"
+          }
+        ]
+      },
+      {
+        "id": "melee-example",
+        "title": "Annotated example: Hammer in melee",
+        "paragraphs": [
+          "Imagine a brute with 10 Strength and tier 1 Hammer against an opponent, without skills or modifiers. If they act first and draw the weapon, the opponent may counter; if the attack continues, it may be blocked or evaded. Assume no defence succeeds.",
+          "Before randomness, critical hits, and armour, the damage term is 55 + 10 × (0.2 + 55 × 0.05) = 84.5. The game applies variation and rounding, a critical hit if applicable, and armour capped at 90% reduction. If the result is below 1, final damage is 1. A successful defence or a skill can change the outcome.",
+          "To complete the example, assume a random multiplier of 1, no critical hit, and 20% armour: floor(84.5) = 84, then ceil(84 × 0.8) = 68 damage. If the opposing main brute had 68 HP and its team has no other living main brute or boss, it falls and the fight ends. A living pet does not replace that main fighter."
+        ],
+        "links": [
+          {
+            "label": "Hammer entry",
+            "href": "/en/weapons/hammer/"
+          },
+          {
+            "label": "Damage rule",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/utils/fight/getDamage.ts"
+          }
+        ]
+      },
+      {
+        "id": "throw-example",
+        "title": "Separate example: throwing Shuriken",
+        "paragraphs": [
+          "With tier 1 Shuriken, 10 Strength and 10 Agility, the term before randomness and modifiers is 3 + 10 × 0.10 + 10 × 0.15 = 5.5. The game applies throw variation and rounds down.",
+          "A throw skips ordinary armour reduction, but can still be blocked, evaded, or deflected. If a modifier prevents throwing and the weapon is used in melee, the other formula applies.",
+          "In a hypothetical roll without a random bonus or other modifiers, floor(5.5) = 5. If no defence succeeds and the opponent had 5 HP, the hit leaves them at 0; the game then checks whether their team has another living main brute or boss."
+        ],
+        "links": [
+          {
+            "label": "Shuriken entry",
+            "href": "/en/weapons/shuriken/"
+          },
+          {
+            "label": "Damage calculation",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/utils/fight/getDamage.ts"
+          }
+        ]
+      },
+      {
+        "id": "statuses",
+        "title": "Statuses and defences: conditions that matter",
+        "paragraphs": [
+          "A trapped or stunned defender cannot counter, block, or evade in those checks; pets and bosses cannot block. The code caps ordinary counter, block, and evasion chances at 90% on their respective scales. There are exceptions, such as automatic evasion from specific effects.",
+          "A skill can trap, stun, or hypnotize, and each effect has its own conditions and ending. Do not confuse a temporary fight effect with a permanent upgrade. The fight ends according to the fighters and teams that remain active.",
+          "A trap or stun can end when the fighter acts again; specific actions can also free or wake them. Attacking a hypnotized target removes that status in the engine. Exact duration depends on the skill and circumstances."
+        ],
+        "links": [
+          {
+            "label": "Defence and status resolution",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/utils/fight/fightMethods.ts"
+          },
+          {
+            "label": "Skills",
+            "href": "/en/skills/"
+          }
+        ]
+      },
+      {
+        "id": "damage-healing",
+        "title": "Damage, mitigation and healing",
+        "paragraphs": [
+          "A normal hit uses base damage plus Strength × (0.2 + base damage × 0.05), with a random factor between 0.8 and 1.2 before modifiers and rounding. Piledriver uses a different base: 10 + 0.6 × the target’s Strength, with the same variation interval and its own multiplier. Throws use another calculation and a factor between 1 and 1.5.",
+          "A damaged weapon reduces the result by its penalty. A critical hit multiplies damage and rounds down; then armour reduces non-thrown hits by up to 90%, rounding up. Resulting damage has a minimum of 1.",
+          "Regeneration heals at the start of a turn when health is missing: it rounds the fraction of maximum HP up and cannot exceed maximum HP. Fast Metabolism heals 5% of maximum HP during its activations and consumes that turn. Healing and mitigation are distinct effects."
+        ],
+        "links": [
+          {
+            "label": "Damage calculation",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/utils/fight/getDamage.ts"
+          },
+          {
+            "label": "Healing and turns",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/utils/fight/fightMethods.ts"
+          }
+        ]
+      },
+      {
+        "id": "uses-reload",
+        "title": "Uses, reload and rewind",
+        "paragraphs": [
+          "Eligible super skills compete by weight and conditions; they can have uses per fight. For example, Vampirism is excluded when its user has more than half HP or no eligible opposing brute or boss.",
+          "Reload restores reloadable weapons and skills when usable options are exhausted, no weapon is active or available, and something remains to reload; it spends one use. Passive or non-reloadable skills are not replaced.",
+          "Rewind triggers when its owner would be defeated if history is available. It restores an earlier state based on tier and consumes that activation: it is not permanent invulnerability. Temporary weapons and skills and Chaos depend on fight modifiers and are not permanent acquisitions."
+        ],
+        "links": [
+          {
+            "label": "Selection and reload",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/utils/fight/fightMethods.ts"
+          },
+          {
+            "label": "Rewind",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/utils/fight/fightRewind.ts"
+          },
+          {
+            "label": "Modifiers",
+            "href": "/en/combat/modifiers/"
+          }
+        ]
+      },
+      {
+        "id": "fight-end",
+        "title": "When a fight ends",
+        "paragraphs": [
+          "A team loses when no main brute or boss remains alive: a pet or backup with a designated master does not prolong the fight on its own. The result and replay show which team won.",
+          "The engine enters overtime after 1,000 turns: at the end of a living fighter’s turn, poison can deal one quarter of maximum HP rounded up if an eligible main opponent exists. If there is no loser after 2,000 turns, generation fails rather than automatically choosing a winner.",
+          "Bare hands have base damage 5. Martial Arts can also apply to Mug in the relevant branch, but not to throws or Piledriver. A weapon can have multiple types: a label identifies the rules that check it and does not by itself guarantee a bonus."
+        ],
+        "links": [
+          {
+            "label": "Fight loop and outcome",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/utils/fight/generateFight.ts"
+          },
+          {
+            "label": "End and overtime",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/utils/fight/fightMethods.ts"
+          },
+          {
+            "label": "Bare hands and modifiers",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/utils/fight/getDamage.ts"
+          }
         ]
       }
     ]
@@ -167,8 +373,14 @@
           "text": "The Shuriken comparison describes thrown damage. It does not mean Agility is always better for every action your brute takes."
         },
         "links": [
-          { "label": "Hammer", "href": "/en/weapons/hammer/" },
-          { "label": "Shuriken", "href": "/en/weapons/shuriken/" }
+          {
+            "label": "Hammer",
+            "href": "/en/weapons/hammer/"
+          },
+          {
+            "label": "Shuriken",
+            "href": "/en/weapons/shuriken/"
+          }
         ]
       },
       {
@@ -179,9 +391,18 @@
           "When comparing tiers, look at the sign of each value, the weapon type, and whether an effect grows, decreases, or stays the same."
         ],
         "links": [
-          { "label": "Compare weapons", "href": "/en/weapons/compare/" },
-          { "label": "Browse skills", "href": "/en/skills/" },
-          { "label": "Browse pets", "href": "/en/pets/" }
+          {
+            "label": "Compare weapons",
+            "href": "/en/weapons/compare/"
+          },
+          {
+            "label": "Browse skills",
+            "href": "/en/skills/"
+          },
+          {
+            "label": "Browse pets",
+            "href": "/en/pets/"
+          }
         ]
       }
     ]

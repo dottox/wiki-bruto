@@ -4,7 +4,7 @@
   "description": "Gameplay wiki for EternalTwin: El Bruto",
   "main": "index.js",
   "scripts": {
-    "test": "node --test",
+    "test": "playwright test",
     "dev": "astro dev",
     "check": "astro check && npm run validate-content",
     "build": "npm run check && astro build && pagefind --site dist && node scripts/validate-links.mjs",
@@ -15,7 +15,7 @@
   },
   "keywords": [],
   "author": "",
-  "license": "ISC",
+  "license": "UNLICENSED",
   "type": "module",
   "private": true,
   "engines": {

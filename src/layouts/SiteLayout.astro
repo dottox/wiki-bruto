@@ -1,12 +1,14 @@
 ---
 import '../styles/global.css';
+import '../styles/mobile-navigation.css';
+import MobileNav from '../components/MobileNav.astro';
 import type { Locale } from '../lib/site-data';
 import { ui } from '../lib/site-data';
-const { locale, title, description, routePath, alternatePath, neutral = false } = Astro.props as { locale: Locale; title: string; description?: string; routePath?: string; alternatePath?: string; neutral?: boolean };
+const { locale, title, description, routePath, alternatePath, anchorMap = {}, neutral = false } = Astro.props as { locale: Locale; title: string; description?: string; routePath?: string; alternatePath?: string; anchorMap?: Record<string, string>; neutral?: boolean };
 const text = ui[locale ?? 'es'];
 const base = import.meta.env.BASE_URL;
 const urlFor = (path: string) => `${base}${path.replace(/^\/+/, '')}${path && !path.endsWith('/') ? '/' : ''}`;
-const current = routePath ?? `${locale}`;
+const current = routePath ?? (neutral ? '' : `${locale}`);
 const canonical = new URL(urlFor(current), Astro.site).toString();
 const altLocale = locale === 'es' ? 'en' : 'es';
 const alternate = alternatePath ? urlFor(alternatePath) : urlFor(`${altLocale}`);
@@ -52,13 +54,14 @@ const nav = locale === 'es'
           {nav.map((item) => <a href={urlFor(item.path)}>{item.label}</a>)}
           <a href={urlFor(locale === 'es' ? 'es/buscar' : 'en/search')}>{text.search}</a>
         </nav>}
+        {!neutral && <MobileNav nav={nav} base={base} locale={locale} search={text.search} />}
         <div class="header-controls">
           {neutral ? (
             <span class="muted locale-note">Español / English</span>
           ) : (
             <>
               <label class="control-label" for="language-switch">{text.language}</label>
-              <a id="language-switch" class="language-link" href={alternate} lang={altLocale} hreflang={altLocale} data-remember-language title={altLocale === 'es' ? 'Español' : 'English'}>{altLocale === 'es' ? 'ES' : 'EN'}</a>
+              <a id="language-switch" class="language-link" href={alternate} lang={altLocale} hreflang={altLocale} data-remember-language data-anchor-map={JSON.stringify(anchorMap)} title={altLocale === 'es' ? 'Español' : 'English'}>{altLocale === 'es' ? 'ES' : 'EN'}</a>
             </>
           )}
           <label class="control-label" for="theme-select">{text.theme}</label>
@@ -118,8 +121,8 @@ const nav = locale === 'es'
         let current = '';
         const run = async () => {
           const query = input?.value.trim() || '';
-          if (query.length < 2 || !list) { list.replaceChildren(); if (live) live.textContent = ''; return; }
           current = query;
+          if (query.length < 2 || !list) { list?.replaceChildren(); if (live) live.textContent = ''; return; }
           try {
             const pagefind = await loadPagefind();
             const found = await pagefind.search(query);
@@ -135,11 +138,36 @@ const nav = locale === 'es'
               link.append(title, excerpt); list.append(link);
             }
             if (live) live.textContent = items.length ? `${items.length} ${document.documentElement.lang === 'es' ? 'resultados' : 'results'}` : (document.documentElement.lang === 'es' ? 'No se encontraron resultados.' : 'No results found.');
-          } catch { if (live) live.textContent = document.documentElement.lang === 'es' ? 'El índice no está disponible. Usá los catálogos.' : 'Search is unavailable. Browse the catalogues.'; }
+          } catch {
+            if (query !== current) return;
+            pagefindPromise = undefined;
+            list.replaceChildren();
+            if (live) live.textContent = document.documentElement.lang === 'es' ? 'El índice no está disponible. Usá los catálogos.' : 'Search is unavailable. Browse the catalogues.';
+          }
         };
-        input?.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(run, 160); });
+        input?.addEventListener('input', () => { current = input.value.trim(); clearTimeout(timer); timer = setTimeout(run, 160); });
         if (input && new URLSearchParams(location.search).has('q')) { input.value = new URLSearchParams(location.search).get('q') || ''; run(); }
       }
+      const languageLink = document.querySelector('#language-switch');
+      if (languageLink) {
+        const original = languageLink.getAttribute('href');
+        const anchors = JSON.parse(languageLink.getAttribute('data-anchor-map') || '{}');
+        const syncAnchor = () => {
+          const current = decodeURIComponent(location.hash.slice(1));
+          const target = anchors[current];
+          languageLink.setAttribute('href', original + (target ? `#${encodeURIComponent(target)}` : ''));
+        };
+        syncAnchor();
+        window.addEventListener('hashchange', syncAnchor);
+      }
+      try {
+        const preferred = localStorage.getItem('bruto-wiki-locale');
+        if (preferred === 'es' || preferred === 'en') {
+          const preferredLink = document.querySelector(`[data-language-choice="${preferred}"]`);
+          preferredLink?.classList.add('preferred-language');
+          preferredLink?.setAttribute('aria-current', 'true');
+        }
+      } catch {}
       for (const link of document.querySelectorAll('[data-remember-language]')) link.addEventListener('click', () => {
         try { localStorage.setItem('bruto-wiki-locale', link.getAttribute('hreflang') || 'es'); } catch {}
       });

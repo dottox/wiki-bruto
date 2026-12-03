@@ -1,16 +1,347 @@
 [
-  {"id":"strength","slug":"strength","title":"Strength","summary":"Increases melee hit damage and also contributes to throws.","sections":[{"id":"effect","title":"What it does","paragraphs":["For a normal melee hit, Strength increases the damage term in proportion to the weapon’s base damage: base damage + Strength × (0.2 + base damage × 0.05). The same point therefore adds more with a weapon that has higher base damage.","When throwing, Strength adds 0.10 per point to the damage term. Agility also contributes and should not be treated as Strength."]},{"id":"example","title":"Example and limits","paragraphs":["With a tier 1 Hammer, whose base damage is 55, ten additional Strength add 29.5 to the term before randomness and other modifiers. With a thrown Shuriken, those ten points add 1.","This does not make every attack hit hard: Accuracy, Evasion, Block, armour, criticals, skills, and randomness still affect the result."]}]},
-  {"id":"agility","slug":"agility","title":"Agility","summary":"Helps evade and start combos; defence compares the attacker with the defender.","sections":[{"id":"effect","title":"What it does","paragraphs":["In the ordinary evasion check, the difference between defender and attacker Agility contributes 2 percentage points per point. This term is capped at ±40 percentage points; it then combines with the defender’s Evasion and is reduced by the attacker’s Accuracy and Dexterity.","Effective Agility also adds one percentage point per point to the initial combo chance. This can apply to strike chains and, when the weapon allows it, throw chains."]},{"id":"example","title":"When it helps","paragraphs":["Ten additional Agility add up to 20 percentage points to the differential evasion term while it remains below its cap, and 10 points to the initial combo term.","It also adds 0.15 per point to thrown damage. Agility can therefore increase throw damage; it does not make every melee hit stronger."]}]},
-  {"id":"speed","slug":"speed","title":"Speed","summary":"Affects who starts and how long the brute waits before acting again.","sections":[{"id":"effect","title":"Initiative and frequency","paragraphs":["Initiative sets the initial order of combatants. Speed contributes to initiative and to the delay between turns.","That delay also depends on weapon tempo and hit-speed modifiers. High Speed does not replace the effect of a slow or fast weapon."]},{"id":"example","title":"Reading combat rhythm","paragraphs":["Compare the actions between your brute’s turns. If an opponent acts several times, review the delay, weapon, and active effects. Weapon tempo appears on the weapon card; a lower value means less delay, all else equal.","Speed helps with rhythm; it does not directly increase hit chance or weapon base damage."]}]},
-  {"id":"hp","slug":"hit-points","title":"Hit points (HP)","summary":"How much damage the brute can take before losing.","sections":[{"id":"effect","title":"What they represent","paragraphs":["HP is the life reserve during a fight. Damage reduces it; once the defeat condition is reached, the fight ends.","In the reviewed formula, maximum HP is at least 1 and is calculated from level, base HP stat, and modifier: floor(50 + hpStat × hpModifier + level × 2). Skills and effects can change the effective value."]},{"id":"example","title":"Survival and recovery","paragraphs":["More HP helps you survive when an opponent connects, but does not prevent hits. Armour, Evasion, Block, and healing effects reduce or restore damage in different ways.","A pet can apply an HP penalty to its owner. Check the effective value, not only the base figure on a card."]}]},
-  {"id":"dexterity","slug":"dexterity","title":"Dexterity","summary":"An attacker’s weapon modifier that helps overcome an opponent’s Evasion.","sections":[{"id":"effect","title":"Weapon Dexterity","paragraphs":["Dexterity is not one of the four base stats chosen at level-up. It comes from the active weapon and contributes to the evasion check.","In that check, the attacker’s Dexterity and Accuracy reduce the defender’s chance to evade. A negative value hurts the attacker."]},{"id":"example","title":"How to use it","paragraphs":["When comparing weapons, positive Dexterity helps connect against opponents who evade. It is not the same as Agility: Agility compares defender and attacker and also affects the initial combo chance.","Check the sign and weapon tier. Weapons can change during a fight, so the effective modifier can also change."]}]},
-  {"id":"accuracy","slug":"accuracy","title":"Accuracy","summary":"Helps attacks connect by reducing an opponent’s Evasion and Block.","sections":[{"id":"effect","title":"What it does","paragraphs":["Accuracy contributes to an attack. In defensive checks, it helps overcome Evasion and is subtracted from the opponent’s Block.","The value can come from the brute, weapon, or skill. The final result also depends on the target, action type, state, and limits of each check."]},{"id":"example","title":"Read the sign","paragraphs":["A positive value helps the attacker; a negative value makes the check harder. It should not be read as the final hit percentage without considering the other terms."]}]},
-  {"id":"initiative","slug":"initiative","title":"Initiative","summary":"Determines the order in which combatants begin acting.","sections":[{"id":"effect","title":"Starting order","paragraphs":["Initiative orders who takes the first action and is calculated before the rhythm of later turns.","Speed, skills, pets, and other modifiers can change the effective value."]},{"id":"example","title":"Different from Speed","paragraphs":["Initiative decides who starts; Speed and tempo help determine how long until the next action."]}]},
-  {"id":"tempo","slug":"tempo","title":"Weapon tempo","summary":"Changes the delay between actions; lower values mean less delay.","sections":[{"id":"effect","title":"Cadence","paragraphs":["Tempo is a weapon-card value that contributes to turn delay. The engine combines it with Speed and hit modifiers.","It is not starting order, reach, or a promise of attacks per second: combat also contains actions, states, and checks."]},{"id":"example","title":"Comparing weapons","paragraphs":["Compare weapons with the same brute. A lower-tempo weapon tends to allow earlier actions, although its damage, reach, Accuracy, and other effects may make another choice better."]}]},
-  {"id":"evasion","slug":"evasion","title":"Evasion","summary":"Defence that can avoid an attack; Agility difference and the incoming attack modify it.","sections":[{"id":"effect","title":"The defensive check","paragraphs":["Evasion belongs to the defender. It combines with the Agility difference and is reduced by the attacker’s Accuracy and Dexterity.","A successful evade avoids that attack. Its chances have caps and conditions, so the value is not a final probability on its own."]},{"id":"example","title":"Defending consistently","paragraphs":["Evasion helps if the opponent lands many attacks; Agility changes the difference against that opponent. Block protects through a separate check and can cover different situations."]}]},
-  {"id":"block","slug":"block","title":"Block","summary":"A defence that reduces or stops a hit if its check succeeds.","sections":[{"id":"effect","title":"The block check","paragraphs":["Block is a defensive value on a brute or the defending weapon. The attacker’s Accuracy lowers it in the check.","Projectiles have block conditions that differ from melee hits."]},{"id":"example","title":"Block and Evasion","paragraphs":["Block and Evasion are separate defences. A weapon can contribute to both, and a skill can change one without changing the other."]}]},
-  {"id":"combo","slug":"combo","title":"Combo","summary":"The chance to continue a chain of attacks.","sections":[{"id":"effect","title":"First attempt and chain","paragraphs":["The initial chance combines weapon or brute Combo with Agility. Later chances decrease as a chain continues.","Counters do not necessarily start the same sequence as a normal attack. Special actions and weapon type can have other conditions."]},{"id":"example","title":"What a combo improves","paragraphs":["A combo allows more attack attempts before the action ends. It does not guarantee that attacks connect: each one can be blocked or evaded."]}]},
-  {"id":"reach","slug":"reach","title":"Reach","summary":"Affects which weapons can respond or attack from a given distance.","sections":[{"id":"effect","title":"Attack distance","paragraphs":["Reach is a weapon property. Combat also adjusts distance between opponents, and a movement action may be needed.","Counter rules can compare weapon reach. Do not confuse reach with the Long weapon type: a label and a distance rule are related but distinct."]},{"id":"example","title":"Choosing a long-reach weapon","paragraphs":["A weapon with more reach can preserve an attack or counter option at distance. Its damage and rhythm remain separate factors."]}]},
-  {"id":"armor","slug":"armor","title":"Armour","summary":"Reduces damage in specific melee branches.","sections":[{"id":"effect","title":"Mitigation","paragraphs":["Armour reduces melee hit damage according to the damage branch and its rules. It does not apply to throw damage in the same way.","Protection can come from a skill or another effect and can coexist with Evasion or Block."]},{"id":"example","title":"It is not extra HP","paragraphs":["Armour reduces incoming damage; HP is the life reserve. Throws omit ordinary armour mitigation in the reviewed formula."]}]},
-  {"id":"damage","slug":"damage","title":"Damage","summary":"The result combines an attack, stats, variation, skills, and defences.","sections":[{"id":"effect","title":"Normal strikes","paragraphs":["Melee damage starts with base damage and adds Strength using a coefficient that depends on the weapon. Rounding, variation, modifiers, criticals, effects, and armour then apply.","Piledriver uses a special branch that depends on the target’s Strength."]},{"id":"throw","title":"Throws","paragraphs":["The throw damage term adds 0.10 per Strength and 0.15 per Agility to base damage. It does not use ordinary armour mitigation, although a projectile can still be blocked, evaded, or deflected."]}]}
+  {
+    "id": "strength",
+    "slug": "strength",
+    "title": "Strength",
+    "summary": "Increases melee hit damage and also contributes to throws.",
+    "sections": [
+      {
+        "id": "effect",
+        "title": "What it does",
+        "paragraphs": [
+          "For a normal melee hit, Strength increases the damage term in proportion to the weapon’s base damage: base damage + Strength × (0.2 + base damage × 0.05). The same point therefore adds more with a weapon that has higher base damage.",
+          "When throwing, Strength adds 0.10 per point to the damage term. Agility also contributes and should not be treated as Strength."
+        ],
+        "links": [
+          {
+            "label": "View rule in reviewed source",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/utils/fight/getDamage.ts"
+          }
+        ]
+      },
+      {
+        "id": "example",
+        "title": "Example and limits",
+        "paragraphs": [
+          "With a tier 1 Hammer, whose base damage is 55, ten additional Strength add 29.5 to the term before randomness and other modifiers. With a thrown Shuriken, those ten points add 1.",
+          "This does not make every attack hit hard: Accuracy, Evasion, Block, armour, criticals, skills, and randomness still affect the result."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "agility",
+    "slug": "agility",
+    "title": "Agility",
+    "summary": "Helps evade and start combos; defence compares the attacker with the defender.",
+    "sections": [
+      {
+        "id": "effect",
+        "title": "What it does",
+        "paragraphs": [
+          "In the ordinary evasion check, the difference between defender and attacker Agility contributes 2 percentage points per point. This term is capped at ±40 percentage points; it then combines with the defender’s Evasion and is reduced by the attacker’s Accuracy and Dexterity.",
+          "Effective Agility also adds one percentage point per point to the initial combo chance. This can apply to strike chains and, when the weapon allows it, throw chains."
+        ],
+        "links": [
+          {
+            "label": "View rule in reviewed source",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/utils/fight/fightMethods.ts"
+          }
+        ]
+      },
+      {
+        "id": "example",
+        "title": "When it helps",
+        "paragraphs": [
+          "Ten additional Agility add up to 20 percentage points to the differential evasion term while it remains below its cap, and 10 points to the initial combo term.",
+          "It also adds 0.15 per point to thrown damage. Agility can therefore increase throw damage; it does not make every melee hit stronger."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "speed",
+    "slug": "speed",
+    "title": "Speed",
+    "summary": "Affects who starts and how long the brute waits before acting again.",
+    "sections": [
+      {
+        "id": "effect",
+        "title": "Initiative and frequency",
+        "paragraphs": [
+          "Initiative sets the initial order of combatants. Speed contributes to initiative and to the delay between turns.",
+          "That delay also depends on weapon tempo and hit-speed modifiers. High Speed does not replace the effect of a slow or fast weapon."
+        ]
+      },
+      {
+        "id": "example",
+        "title": "Reading combat rhythm",
+        "paragraphs": [
+          "Compare the actions between your brute’s turns. If an opponent acts several times, review the delay, weapon, and active effects. Weapon tempo appears on the weapon card; a lower value means less delay, all else equal.",
+          "Speed helps with rhythm; it does not directly increase hit chance or weapon base damage."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hp",
+    "slug": "hit-points",
+    "title": "Hit points (HP)",
+    "summary": "How much damage the brute can take before losing.",
+    "sections": [
+      {
+        "id": "effect",
+        "title": "What they represent",
+        "paragraphs": [
+          "HP is the life reserve during a fight. Damage reduces it; once the defeat condition is reached, the fight ends.",
+          "In the reviewed formula, maximum HP is at least 1 and is calculated from level, base HP stat, and modifier: floor(50 + hpStat × hpModifier + level × 2). Skills and effects can change the effective value."
+        ]
+      },
+      {
+        "id": "example",
+        "title": "Survival and recovery",
+        "paragraphs": [
+          "More HP helps you survive when an opponent connects, but does not prevent hits. Armour, Evasion, Block, and healing effects reduce or restore damage in different ways.",
+          "A pet can apply an HP penalty to its owner. Check the effective value, not only the base figure on a card."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dexterity",
+    "slug": "dexterity",
+    "title": "Dexterity",
+    "summary": "An attacker’s weapon modifier that helps overcome an opponent’s Evasion.",
+    "sections": [
+      {
+        "id": "effect",
+        "title": "Weapon Dexterity",
+        "paragraphs": [
+          "Dexterity is not one of the four base stats chosen at level-up. It comes from the active weapon and contributes to the evasion check.",
+          "In that check, the attacker’s Dexterity and Accuracy reduce the defender’s chance to evade. A negative value hurts the attacker."
+        ],
+        "links": [
+          {
+            "label": "View rule in reviewed source",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/utils/fight/getFighterStat.ts"
+          }
+        ]
+      },
+      {
+        "id": "example",
+        "title": "How to use it",
+        "paragraphs": [
+          "When comparing weapons, positive Dexterity helps connect against opponents who evade. It is not the same as Agility: Agility compares defender and attacker and also affects the initial combo chance.",
+          "Check the sign and weapon tier. Weapons can change during a fight, so the effective modifier can also change."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "accuracy",
+    "slug": "accuracy",
+    "title": "Accuracy",
+    "summary": "Helps attacks connect by reducing an opponent’s Evasion and Block.",
+    "sections": [
+      {
+        "id": "effect",
+        "title": "What it does",
+        "paragraphs": [
+          "Accuracy contributes to an attack. In defensive checks, it helps overcome Evasion and is subtracted from the opponent’s Block.",
+          "The value can come from the brute, weapon, or skill. The final result also depends on the target, action type, state, and limits of each check."
+        ]
+      },
+      {
+        "id": "example",
+        "title": "Read the sign",
+        "paragraphs": [
+          "A positive value helps the attacker; a negative value makes the check harder. It should not be read as the final hit percentage without considering the other terms."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "initiative",
+    "slug": "initiative",
+    "title": "Initiative",
+    "summary": "Determines the order in which combatants begin acting.",
+    "sections": [
+      {
+        "id": "effect",
+        "title": "Starting order",
+        "paragraphs": [
+          "Initiative orders who takes the first action and is calculated before the rhythm of later turns.",
+          "Speed, skills, pets, and other modifiers can change the effective value."
+        ]
+      },
+      {
+        "id": "example",
+        "title": "Different from Speed",
+        "paragraphs": [
+          "Initiative decides who starts; Speed and tempo help determine how long until the next action."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tempo",
+    "slug": "tempo",
+    "title": "Weapon tempo",
+    "summary": "Changes the delay between actions; lower values mean less delay.",
+    "sections": [
+      {
+        "id": "effect",
+        "title": "Cadence",
+        "paragraphs": [
+          "Tempo is a weapon-card value that contributes to turn delay. The engine combines it with Speed and hit modifiers.",
+          "It is not starting order, reach, or a promise of attacks per second: combat also contains actions, states, and checks."
+        ]
+      },
+      {
+        "id": "example",
+        "title": "Comparing weapons",
+        "paragraphs": [
+          "Compare weapons with the same brute. A lower-tempo weapon tends to allow earlier actions, although its damage, reach, Accuracy, and other effects may make another choice better."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evasion",
+    "slug": "evasion",
+    "title": "Evasion",
+    "summary": "Defence that can avoid an attack; Agility difference and the incoming attack modify it.",
+    "sections": [
+      {
+        "id": "effect",
+        "title": "The defensive check",
+        "paragraphs": [
+          "Evasion belongs to the defender. It combines with the Agility difference and is reduced by the attacker’s Accuracy and Dexterity.",
+          "A successful evade avoids that attack. Its chances have caps and conditions, so the value is not a final probability on its own."
+        ]
+      },
+      {
+        "id": "example",
+        "title": "Defending consistently",
+        "paragraphs": [
+          "Evasion helps if the opponent lands many attacks; Agility changes the difference against that opponent. Block protects through a separate check and can cover different situations."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "block",
+    "slug": "block",
+    "title": "Block",
+    "summary": "A defence that reduces or stops a hit if its check succeeds.",
+    "sections": [
+      {
+        "id": "effect",
+        "title": "The block check",
+        "paragraphs": [
+          "Block is a defensive value on a brute or the defending weapon. The attacker’s Accuracy lowers it in the check.",
+          "Projectiles have block conditions that differ from melee hits."
+        ]
+      },
+      {
+        "id": "example",
+        "title": "Block and Evasion",
+        "paragraphs": [
+          "Block and Evasion are separate defences. A weapon can contribute to both, and a skill can change one without changing the other."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "combo",
+    "slug": "combo",
+    "title": "Combo",
+    "summary": "The chance to continue a chain of attacks.",
+    "sections": [
+      {
+        "id": "effect",
+        "title": "First attempt and chain",
+        "paragraphs": [
+          "The initial chance combines weapon or brute Combo with Agility. Later chances decrease as a chain continues.",
+          "Counters do not necessarily start the same sequence as a normal attack. Special actions and weapon type can have other conditions."
+        ]
+      },
+      {
+        "id": "example",
+        "title": "What a combo improves",
+        "paragraphs": [
+          "A combo allows more attack attempts before the action ends. It does not guarantee that attacks connect: each one can be blocked or evaded."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "reach",
+    "slug": "reach",
+    "title": "Reach",
+    "summary": "Affects which weapons can respond or attack from a given distance.",
+    "sections": [
+      {
+        "id": "effect",
+        "title": "Attack distance",
+        "paragraphs": [
+          "Reach is a weapon property. Combat also adjusts distance between opponents, and a movement action may be needed.",
+          "Counter rules can compare weapon reach. Do not confuse reach with the Long weapon type: a label and a distance rule are related but distinct."
+        ]
+      },
+      {
+        "id": "example",
+        "title": "Choosing a long-reach weapon",
+        "paragraphs": [
+          "A weapon with more reach can preserve an attack or counter option at distance. Its damage and rhythm remain separate factors."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "armor",
+    "slug": "armor",
+    "title": "Armour",
+    "summary": "Reduces damage in specific melee branches.",
+    "sections": [
+      {
+        "id": "effect",
+        "title": "Mitigation",
+        "paragraphs": [
+          "Armour reduces melee hit damage according to the damage branch and its rules. It does not apply to throw damage in the same way.",
+          "Protection can come from a skill or another effect and can coexist with Evasion or Block."
+        ]
+      },
+      {
+        "id": "example",
+        "title": "It is not extra HP",
+        "paragraphs": [
+          "Armour reduces incoming damage; HP is the life reserve. Throws omit ordinary armour mitigation in the reviewed formula."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "damage",
+    "slug": "damage",
+    "title": "Damage",
+    "summary": "The result combines an attack, stats, variation, skills, and defences.",
+    "sections": [
+      {
+        "id": "effect",
+        "title": "Normal strikes",
+        "paragraphs": [
+          "Melee damage starts with base damage and adds Strength using a coefficient that depends on the weapon. Rounding, variation, modifiers, criticals, effects, and armour then apply.",
+          "Piledriver uses a special branch that depends on the target’s Strength."
+        ]
+      },
+      {
+        "id": "throw",
+        "title": "Throws",
+        "paragraphs": [
+          "The throw damage term adds 0.10 per Strength and 0.15 per Agility to base damage. It does not use ordinary armour mitigation, although a projectile can still be blocked, evaded, or deflected."
+        ]
+      }
+    ]
+  }
 ]

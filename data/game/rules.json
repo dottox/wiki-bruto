@@ -1,0 +1,4 @@
+[
+  {"id":"thrown-damage", "sourceIds":["damage"], "formula":"base + 0.10 * strength + 0.15 * agility", "conditions":"Antes de azar, redondeos y otros modificadores; se aplica al lanzamiento."},
+  {"id":"bodybuilder-heavy", "sourceIds":["skills", "weapons"], "conditions":"Culturista modifica el uso de armas pesadas; Martillo es pesada."}
+]

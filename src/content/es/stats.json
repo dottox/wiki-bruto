@@ -1,16 +1,347 @@
 [
-  {"id":"strength","slug":"fuerza","title":"Fuerza","summary":"Aumenta el daño de los golpes cuerpo a cuerpo y también contribuye al lanzar.","sections":[{"id":"efecto","title":"Qué hace","paragraphs":["En un golpe cuerpo a cuerpo normal, la Fuerza amplía el término de daño en proporción al daño base del arma: daño base + Fuerza × (0,2 + daño base × 0,05). Por eso el mismo punto aporta más cuando el arma tiene daño base alto.","Al lanzar, la Fuerza añade 0,10 por punto al término de daño. La Agilidad también suma y no debe tratarse como si fuera Fuerza."]},{"id":"ejemplo","title":"Ejemplo y límites","paragraphs":["Con Martillo de grado 1, cuyo daño base es 55, diez puntos de Fuerza añaden 29,5 al término previo al azar y a otros modificadores. Con Shuriken lanzado, los mismos diez puntos añaden 1.","No convierte todos los ataques en golpes fuertes: precisión, evasión, bloqueo, armadura, críticos, habilidades y el azar todavía afectan el resultado."]}]},
-  {"id":"agility","slug":"agilidad","title":"Agilidad","summary":"Ayuda a esquivar y a iniciar combos; su defensa compara al atacante con quien se defiende.","sections":[{"id":"efecto","title":"Qué hace","paragraphs":["En la evasión ordinaria, la diferencia entre la Agilidad del defensor y la del atacante aporta 2 puntos porcentuales por punto. Ese término se limita a ±40 puntos porcentuales; después se combina con Evasión del defensor y se reduce con Precisión y Destreza del atacante.","La Agilidad efectiva también aporta un punto porcentual por punto a la probabilidad inicial de combo. Esto puede aplicarse a cadenas de golpes y, si el arma lo permite, a lanzamientos."]},{"id":"ejemplo","title":"Cuándo conviene","paragraphs":["Diez puntos más de Agilidad aportan hasta 20 puntos porcentuales al término diferencial de evasión mientras no se alcance el tope, y 10 al término inicial de combo.","También suma 0,15 por punto al daño base del lanzamiento. Por eso puede ser una mejora de daño al lanzar; su beneficio depende de la acción y no vuelve más fuertes todos los golpes cuerpo a cuerpo."]}]},
-  {"id":"speed","slug":"velocidad","title":"Velocidad","summary":"Afecta quién empieza y cuánto tarda el bruto en volver a actuar.","sections":[{"id":"efecto","title":"Iniciativa y frecuencia","paragraphs":["La iniciativa establece el orden inicial de los combatientes. La Velocidad contribuye a esa iniciativa y a la demora entre turnos.","La demora también toma en cuenta el tempo del arma y los modificadores de velocidad de golpe. Una Velocidad alta no sustituye el efecto de un arma lenta o rápida."]},{"id":"ejemplo","title":"Leer el ritmo","paragraphs":["Compará las acciones entre dos turnos propios: si un rival actúa varias veces, revisá la demora, el arma y los efectos activos. El tempo del arma se expresa en la ficha y un valor menor significa menos demora en igualdad de condiciones.","Velocidad ayuda al ritmo; no aumenta directamente la probabilidad de acertar ni el daño base del arma."]}]},
-  {"id":"hp","slug":"puntos-de-vida","title":"Puntos de vida (PV)","summary":"La cantidad de daño que el bruto puede aguantar antes de perder.","sections":[{"id":"efecto","title":"Qué representan","paragraphs":["Los PV son la reserva de vida durante la pelea. El daño recibido la reduce; cuando se alcanza la condición de derrota, el combate termina.","En la fórmula consultada, el máximo es como mínimo 1 y se calcula con nivel, estadística base de PV y modificador: floor(50 + hpStat × hpModifier + nivel × 2). Las habilidades y efectos pueden cambiar el valor efectivo."]},{"id":"ejemplo","title":"Aguante y recuperación","paragraphs":["Más PV ayudan a sobrevivir si el rival logra conectar, pero no evitan impactos. Armadura, evasión, bloqueo y efectos de curación reducen o reparan daño por vías diferentes.","Una mascota puede llevar una penalización de PV a su dueño. Mirá el valor efectivo, no solo el número base de la ficha."]}]},
-  {"id":"dexterity","slug":"destreza","title":"Destreza","summary":"Modificador del arma atacante que ayuda a superar la evasión del rival.","sections":[{"id":"efecto","title":"Destreza del arma","paragraphs":["Destreza no es uno de los cuatro atributos base que el jugador elige al subir de nivel. La aporta el arma activa y se suma a las condiciones de la tirada de evasión.","En esa tirada, la Destreza y la Precisión del atacante reducen la posibilidad de evasión del defensor. Un valor negativo perjudica al atacante."]},{"id":"ejemplo","title":"Cómo usarla","paragraphs":["Al comparar dos armas, una Destreza positiva ayuda a conectar contra rivales que esquivan. No es igual que Agilidad: la Agilidad compara defensor y atacante y también influye en el combo inicial.","Revisá el signo y el grado del arma activa. Las armas pueden cambiar durante una pelea, así que el modificador efectivo también puede cambiar."]}]},
-  {"id":"accuracy","slug":"precision","title":"Precisión","summary":"Ayuda a acertar al reducir la evasión y el bloqueo del oponente.","sections":[{"id":"effect","title":"Qué hace","paragraphs":["Precisión es una contribución al ataque. En las tiradas defensivas, ayuda a superar Evasión y se resta del Bloqueo rival.","El valor puede venir del bruto, el arma o una habilidad. El resultado final depende también del objetivo, tipo de acción, estado y límites de cada tirada."]},{"id":"example","title":"Leer el signo","paragraphs":["Un valor positivo ayuda al atacante; uno negativo dificulta la tirada. No debe leerse como porcentaje final de acierto sin considerar los demás términos."]}]},
-  {"id":"initiative","slug":"iniciativa","title":"Iniciativa","summary":"Determina el orden para comenzar a actuar.","sections":[{"id":"effect","title":"Orden inicial","paragraphs":["La iniciativa ordena quién realiza la primera acción y se calcula antes del ritmo de los siguientes turnos.","Velocidad, habilidades, mascota y otros modificadores pueden cambiar el valor efectivo."]},{"id":"example","title":"No es lo mismo que Velocidad","paragraphs":["Iniciativa decide quién comienza; Velocidad y tempo intervienen en cuánto tarda en llegar la siguiente acción."]}]},
-  {"id":"tempo","slug":"tempo","title":"Tempo del arma","summary":"Modifica la demora entre acciones; un valor menor indica menos demora.","sections":[{"id":"effect","title":"Cadencia","paragraphs":["Tempo es un valor de la ficha del arma que participa en la demora de los turnos. El motor lo combina con la Velocidad y modificadores de golpe.","No es el orden de inicio, el alcance ni una promesa de ataques por segundo: el combate también contiene acciones, estados y tiradas."]},{"id":"example","title":"Comparar armas","paragraphs":["Compará armas a igualdad de bruto. Una con menor tempo tiende a permitir acciones antes, aunque su daño, alcance, precisión y demás efectos pueden hacer más conveniente otra arma."]}]},
-  {"id":"evasion","slug":"evasion","title":"Evasión","summary":"Defensa que puede evitar un ataque; la Agilidad diferencial y el ataque enemigo la modifican.","sections":[{"id":"effect","title":"La tirada defensiva","paragraphs":["Evasión pertenece al defensor. Se combina con la diferencia de Agilidad y se reduce con Precisión y Destreza del atacante.","Una evasión exitosa evita el ataque correspondiente. Sus probabilidades tienen topes y condiciones, por lo que el número no equivale a una probabilidad total aislada."]},{"id":"example","title":"Defenderse de forma consistente","paragraphs":["Evasión ayuda si el rival conecta muchos ataques; Agilidad cambia la diferencia frente a ese rival. Bloqueo protege mediante otra tirada y puede cubrir situaciones distintas."]}]},
-  {"id":"block","slug":"bloqueo","title":"Bloqueo","summary":"Una defensa que reduce o anula el golpe si la tirada tiene éxito.","sections":[{"id":"effect","title":"La tirada de bloqueo","paragraphs":["Bloqueo es un valor defensivo del bruto o del arma que está defendiendo. Precisión del atacante reduce ese valor en la tirada.","Los proyectiles tienen condiciones de bloqueo distintas de un golpe cuerpo a cuerpo."]},{"id":"example","title":"Bloqueo y evasión","paragraphs":["Bloqueo y Evasión son defensas separadas. Un arma puede aportar ambos valores y una habilidad puede alterar uno sin cambiar el otro."]}]},
-  {"id":"combo","slug":"combo","title":"Combo","summary":"Posibilidad de continuar una cadena de ataques.","sections":[{"id":"effect","title":"Intento inicial y cadena","paragraphs":["La probabilidad inicial reúne Combo del arma o del bruto con la contribución de Agilidad. Las probabilidades posteriores de una cadena se reducen conforme continúa.","Los contraataques no inician necesariamente la misma secuencia que un ataque normal. Las acciones especiales y el tipo de arma pueden tener otras condiciones."]},{"id":"example","title":"Qué mejora un combo","paragraphs":["Un combo permite más intentos de ataque antes de terminar la acción. No garantiza que los ataques conecten: cada uno puede ser bloqueado o esquivado."]}]},
-  {"id":"reach","slug":"alcance","title":"Alcance","summary":"Modifica qué armas pueden responder o atacar desde cierta distancia.","sections":[{"id":"effect","title":"Distancia de ataque","paragraphs":["Alcance es una propiedad del arma. El combate también ajusta la distancia entre los combatientes y una acción de aproximación puede ser necesaria.","Las reglas de contra pueden comparar el alcance de las armas. No confundas alcance con categoría larga: una etiqueta y una regla de distancia son conceptos relacionados pero distintos."]},{"id":"example","title":"Elegir un arma de alcance","paragraphs":["Un arma con más alcance puede mantener una opción de ataque o contra a distancia. Su daño y ritmo siguen siendo factores separados."]}]},
-  {"id":"armor","slug":"armadura","title":"Armadura","summary":"Reduce daño en ramas cuerpo a cuerpo concretas.","sections":[{"id":"effect","title":"Mitigación","paragraphs":["La armadura reduce daño de golpes cuerpo a cuerpo según la rama de daño y sus reglas. No se aplica de la misma forma al daño de lanzamiento.","La protección puede venir de una habilidad u otro efecto y coexistir con evasión o bloqueo."]},{"id":"example","title":"No es vida adicional","paragraphs":["La armadura reduce el daño que llega; los PV son la reserva de vida. Los lanzamientos omiten la mitigación ordinaria por armadura en la fórmula revisada."]}]},
-  {"id":"damage","slug":"dano","title":"Daño","summary":"El resultado combina el ataque, los atributos, variación, habilidades y defensas.","sections":[{"id":"effect","title":"Golpes normales","paragraphs":["El daño cuerpo a cuerpo parte del daño base y suma Fuerza con un coeficiente que depende del arma. Después intervienen redondeos, variación, modificadores, críticos, efectos y armadura.","Rompecuellos usa una rama especial que depende de la Fuerza del objetivo."]},{"id":"throw","title":"Lanzamientos","paragraphs":["El término de daño de lanzamiento suma 0,10 por punto de Fuerza y 0,15 por punto de Agilidad al daño base. La rama no usa la mitigación ordinaria por armadura, aunque el proyectil aún puede bloquearse, esquivarse o desviarse."]}]}
+  {
+    "id": "strength",
+    "slug": "fuerza",
+    "title": "Fuerza",
+    "summary": "Aumenta el daño de los golpes cuerpo a cuerpo y también contribuye al lanzar.",
+    "sections": [
+      {
+        "id": "efecto",
+        "title": "Qué hace",
+        "paragraphs": [
+          "En un golpe cuerpo a cuerpo normal, la Fuerza amplía el término de daño en proporción al daño base del arma: daño base + Fuerza × (0,2 + daño base × 0,05). Por eso el mismo punto aporta más cuando el arma tiene daño base alto.",
+          "Al lanzar, la Fuerza añade 0,10 por punto al término de daño. La Agilidad también suma y no debe tratarse como si fuera Fuerza."
+        ],
+        "links": [
+          {
+            "label": "Consultar regla de la revisión",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/utils/fight/getDamage.ts"
+          }
+        ]
+      },
+      {
+        "id": "ejemplo",
+        "title": "Ejemplo y límites",
+        "paragraphs": [
+          "Con Martillo de grado 1, cuyo daño base es 55, diez puntos de Fuerza añaden 29,5 al término previo al azar y a otros modificadores. Con Shuriken lanzado, los mismos diez puntos añaden 1.",
+          "No convierte todos los ataques en golpes fuertes: precisión, evasión, bloqueo, armadura, críticos, habilidades y el azar todavía afectan el resultado."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "agility",
+    "slug": "agilidad",
+    "title": "Agilidad",
+    "summary": "Ayuda a esquivar y a iniciar combos; su defensa compara al atacante con quien se defiende.",
+    "sections": [
+      {
+        "id": "efecto",
+        "title": "Qué hace",
+        "paragraphs": [
+          "En la evasión ordinaria, la diferencia entre la Agilidad del defensor y la del atacante aporta 2 puntos porcentuales por punto. Ese término se limita a ±40 puntos porcentuales; después se combina con Evasión del defensor y se reduce con Precisión y Destreza del atacante.",
+          "La Agilidad efectiva también aporta un punto porcentual por punto a la probabilidad inicial de combo. Esto puede aplicarse a cadenas de golpes y, si el arma lo permite, a lanzamientos."
+        ],
+        "links": [
+          {
+            "label": "Consultar regla de la revisión",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/utils/fight/fightMethods.ts"
+          }
+        ]
+      },
+      {
+        "id": "ejemplo",
+        "title": "Cuándo conviene",
+        "paragraphs": [
+          "Diez puntos más de Agilidad aportan hasta 20 puntos porcentuales al término diferencial de evasión mientras no se alcance el tope, y 10 al término inicial de combo.",
+          "También suma 0,15 por punto al daño base del lanzamiento. Por eso puede ser una mejora de daño al lanzar; su beneficio depende de la acción y no vuelve más fuertes todos los golpes cuerpo a cuerpo."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "speed",
+    "slug": "velocidad",
+    "title": "Velocidad",
+    "summary": "Afecta quién empieza y cuánto tarda el bruto en volver a actuar.",
+    "sections": [
+      {
+        "id": "efecto",
+        "title": "Iniciativa y frecuencia",
+        "paragraphs": [
+          "La iniciativa establece el orden inicial de los combatientes. La Velocidad contribuye a esa iniciativa y a la demora entre turnos.",
+          "La demora también toma en cuenta el tempo del arma y los modificadores de velocidad de golpe. Una Velocidad alta no sustituye el efecto de un arma lenta o rápida."
+        ]
+      },
+      {
+        "id": "ejemplo",
+        "title": "Leer el ritmo",
+        "paragraphs": [
+          "Compará las acciones entre dos turnos propios: si un rival actúa varias veces, revisá la demora, el arma y los efectos activos. El tempo del arma se expresa en la ficha y un valor menor significa menos demora en igualdad de condiciones.",
+          "Velocidad ayuda al ritmo; no aumenta directamente la probabilidad de acertar ni el daño base del arma."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hp",
+    "slug": "puntos-de-vida",
+    "title": "Puntos de vida (PV)",
+    "summary": "La cantidad de daño que el bruto puede aguantar antes de perder.",
+    "sections": [
+      {
+        "id": "efecto",
+        "title": "Qué representan",
+        "paragraphs": [
+          "Los PV son la reserva de vida durante la pelea. El daño recibido la reduce; cuando se alcanza la condición de derrota, el combate termina.",
+          "En la fórmula consultada, el máximo es como mínimo 1 y se calcula con nivel, estadística base de PV y modificador: floor(50 + hpStat × hpModifier + nivel × 2). Las habilidades y efectos pueden cambiar el valor efectivo."
+        ]
+      },
+      {
+        "id": "ejemplo",
+        "title": "Aguante y recuperación",
+        "paragraphs": [
+          "Más PV ayudan a sobrevivir si el rival logra conectar, pero no evitan impactos. Armadura, evasión, bloqueo y efectos de curación reducen o reparan daño por vías diferentes.",
+          "Una mascota puede llevar una penalización de PV a su dueño. Mirá el valor efectivo, no solo el número base de la ficha."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dexterity",
+    "slug": "destreza",
+    "title": "Destreza",
+    "summary": "Modificador del arma atacante que ayuda a superar la evasión del rival.",
+    "sections": [
+      {
+        "id": "efecto",
+        "title": "Destreza del arma",
+        "paragraphs": [
+          "Destreza no es uno de los cuatro atributos base que el jugador elige al subir de nivel. La aporta el arma activa y se suma a las condiciones de la tirada de evasión.",
+          "En esa tirada, la Destreza y la Precisión del atacante reducen la posibilidad de evasión del defensor. Un valor negativo perjudica al atacante."
+        ],
+        "links": [
+          {
+            "label": "Consultar regla de la revisión",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/utils/fight/getFighterStat.ts"
+          }
+        ]
+      },
+      {
+        "id": "ejemplo",
+        "title": "Cómo usarla",
+        "paragraphs": [
+          "Al comparar dos armas, una Destreza positiva ayuda a conectar contra rivales que esquivan. No es igual que Agilidad: la Agilidad compara defensor y atacante y también influye en el combo inicial.",
+          "Revisá el signo y el grado del arma activa. Las armas pueden cambiar durante una pelea, así que el modificador efectivo también puede cambiar."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "accuracy",
+    "slug": "precision",
+    "title": "Precisión",
+    "summary": "Ayuda a acertar al reducir la evasión y el bloqueo del oponente.",
+    "sections": [
+      {
+        "id": "effect",
+        "title": "Qué hace",
+        "paragraphs": [
+          "Precisión es una contribución al ataque. En las tiradas defensivas, ayuda a superar Evasión y se resta del Bloqueo rival.",
+          "El valor puede venir del bruto, el arma o una habilidad. El resultado final depende también del objetivo, tipo de acción, estado y límites de cada tirada."
+        ]
+      },
+      {
+        "id": "example",
+        "title": "Leer el signo",
+        "paragraphs": [
+          "Un valor positivo ayuda al atacante; uno negativo dificulta la tirada. No debe leerse como porcentaje final de acierto sin considerar los demás términos."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "initiative",
+    "slug": "iniciativa",
+    "title": "Iniciativa",
+    "summary": "Determina el orden para comenzar a actuar.",
+    "sections": [
+      {
+        "id": "effect",
+        "title": "Orden inicial",
+        "paragraphs": [
+          "La iniciativa ordena quién realiza la primera acción y se calcula antes del ritmo de los siguientes turnos.",
+          "Velocidad, habilidades, mascota y otros modificadores pueden cambiar el valor efectivo."
+        ]
+      },
+      {
+        "id": "example",
+        "title": "No es lo mismo que Velocidad",
+        "paragraphs": [
+          "Iniciativa decide quién comienza; Velocidad y tempo intervienen en cuánto tarda en llegar la siguiente acción."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tempo",
+    "slug": "tempo",
+    "title": "Tempo del arma",
+    "summary": "Modifica la demora entre acciones; un valor menor indica menos demora.",
+    "sections": [
+      {
+        "id": "effect",
+        "title": "Cadencia",
+        "paragraphs": [
+          "Tempo es un valor de la ficha del arma que participa en la demora de los turnos. El motor lo combina con la Velocidad y modificadores de golpe.",
+          "No es el orden de inicio, el alcance ni una promesa de ataques por segundo: el combate también contiene acciones, estados y tiradas."
+        ]
+      },
+      {
+        "id": "example",
+        "title": "Comparar armas",
+        "paragraphs": [
+          "Compará armas a igualdad de bruto. Una con menor tempo tiende a permitir acciones antes, aunque su daño, alcance, precisión y demás efectos pueden hacer más conveniente otra arma."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evasion",
+    "slug": "evasion",
+    "title": "Evasión",
+    "summary": "Defensa que puede evitar un ataque; la Agilidad diferencial y el ataque enemigo la modifican.",
+    "sections": [
+      {
+        "id": "effect",
+        "title": "La tirada defensiva",
+        "paragraphs": [
+          "Evasión pertenece al defensor. Se combina con la diferencia de Agilidad y se reduce con Precisión y Destreza del atacante.",
+          "Una evasión exitosa evita el ataque correspondiente. Sus probabilidades tienen topes y condiciones, por lo que el número no equivale a una probabilidad total aislada."
+        ]
+      },
+      {
+        "id": "example",
+        "title": "Defenderse de forma consistente",
+        "paragraphs": [
+          "Evasión ayuda si el rival conecta muchos ataques; Agilidad cambia la diferencia frente a ese rival. Bloqueo protege mediante otra tirada y puede cubrir situaciones distintas."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "block",
+    "slug": "bloqueo",
+    "title": "Bloqueo",
+    "summary": "Una defensa que reduce o anula el golpe si la tirada tiene éxito.",
+    "sections": [
+      {
+        "id": "effect",
+        "title": "La tirada de bloqueo",
+        "paragraphs": [
+          "Bloqueo es un valor defensivo del bruto o del arma que está defendiendo. Precisión del atacante reduce ese valor en la tirada.",
+          "Los proyectiles tienen condiciones de bloqueo distintas de un golpe cuerpo a cuerpo."
+        ]
+      },
+      {
+        "id": "example",
+        "title": "Bloqueo y evasión",
+        "paragraphs": [
+          "Bloqueo y Evasión son defensas separadas. Un arma puede aportar ambos valores y una habilidad puede alterar uno sin cambiar el otro."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "combo",
+    "slug": "combo",
+    "title": "Combo",
+    "summary": "Posibilidad de continuar una cadena de ataques.",
+    "sections": [
+      {
+        "id": "effect",
+        "title": "Intento inicial y cadena",
+        "paragraphs": [
+          "La probabilidad inicial reúne Combo del arma o del bruto con la contribución de Agilidad. Las probabilidades posteriores de una cadena se reducen conforme continúa.",
+          "Los contraataques no inician necesariamente la misma secuencia que un ataque normal. Las acciones especiales y el tipo de arma pueden tener otras condiciones."
+        ]
+      },
+      {
+        "id": "example",
+        "title": "Qué mejora un combo",
+        "paragraphs": [
+          "Un combo permite más intentos de ataque antes de terminar la acción. No garantiza que los ataques conecten: cada uno puede ser bloqueado o esquivado."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "reach",
+    "slug": "alcance",
+    "title": "Alcance",
+    "summary": "Modifica qué armas pueden responder o atacar desde cierta distancia.",
+    "sections": [
+      {
+        "id": "effect",
+        "title": "Distancia de ataque",
+        "paragraphs": [
+          "Alcance es una propiedad del arma. El combate también ajusta la distancia entre los combatientes y una acción de aproximación puede ser necesaria.",
+          "Las reglas de contra pueden comparar el alcance de las armas. No confundas alcance con categoría larga: una etiqueta y una regla de distancia son conceptos relacionados pero distintos."
+        ]
+      },
+      {
+        "id": "example",
+        "title": "Elegir un arma de alcance",
+        "paragraphs": [
+          "Un arma con más alcance puede mantener una opción de ataque o contra a distancia. Su daño y ritmo siguen siendo factores separados."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "armor",
+    "slug": "armadura",
+    "title": "Armadura",
+    "summary": "Reduce daño en ramas cuerpo a cuerpo concretas.",
+    "sections": [
+      {
+        "id": "effect",
+        "title": "Mitigación",
+        "paragraphs": [
+          "La armadura reduce daño de golpes cuerpo a cuerpo según la rama de daño y sus reglas. No se aplica de la misma forma al daño de lanzamiento.",
+          "La protección puede venir de una habilidad u otro efecto y coexistir con evasión o bloqueo."
+        ]
+      },
+      {
+        "id": "example",
+        "title": "No es vida adicional",
+        "paragraphs": [
+          "La armadura reduce el daño que llega; los PV son la reserva de vida. Los lanzamientos omiten la mitigación ordinaria por armadura en la fórmula revisada."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "damage",
+    "slug": "dano",
+    "title": "Daño",
+    "summary": "El resultado combina el ataque, los atributos, variación, habilidades y defensas.",
+    "sections": [
+      {
+        "id": "effect",
+        "title": "Golpes normales",
+        "paragraphs": [
+          "El daño cuerpo a cuerpo parte del daño base y suma Fuerza con un coeficiente que depende del arma. Después intervienen redondeos, variación, modificadores, críticos, efectos y armadura.",
+          "Rompecuellos usa una rama especial que depende de la Fuerza del objetivo."
+        ]
+      },
+      {
+        "id": "throw",
+        "title": "Lanzamientos",
+        "paragraphs": [
+          "El término de daño de lanzamiento suma 0,10 por punto de Fuerza y 0,15 por punto de Agilidad al daño base. La rama no usa la mitigación ordinaria por armadura, aunque el proyectil aún puede bloquearse, esquivarse o desviarse."
+        ]
+      }
+    ]
+  }
 ]

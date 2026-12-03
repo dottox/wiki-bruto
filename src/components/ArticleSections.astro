@@ -1,8 +1,48 @@
 ---
+import { statList, catalogList, routes } from '../lib/site-data';
 const { content, locale, base, showIndex = true } = Astro.props as { content: any; locale: 'es' | 'en'; base: string; showIndex?: boolean };
 const linkTo = (href: string) => href.startsWith('/') ? `${base}${href.slice(1)}` : href;
 const sections = content?.sections ?? [];
 const heading = locale === 'es' ? 'En esta página' : 'On this page';
+// The glossary takes precedence over catalog names that also describe a mechanic.
+// Catalog names match the game's capitalization so ordinary prose is not linked to an unrelated item.
+type Term = { word: string; id: string; path: string; insensitive: boolean };
+const terms: Term[] = [];
+for (const stat of statList(locale)) {
+  const route = routes.find((item) => item.locale === locale && item.kind === 'stat' && item.id === stat.id);
+  if (route) terms.push({ word: stat.title, id: `stat:${stat.id}`, path: route.path, insensitive: true });
+}
+const hpRoute = routes.find((item) => item.locale === locale && item.kind === 'stat' && item.id === 'hp');
+if (hpRoute) for (const word of (locale === 'es' ? ['puntos de vida', 'PV'] : ['hit points', 'HP'])) terms.push({ word, id: 'stat:hp', path: hpRoute.path, insensitive: word.length > 2 });
+for (const category of ['weapons', 'skills', 'pets']) {
+  for (const item of catalogList(category)) {
+    const name = item.localized?.[locale]?.label;
+    const route = routes.find((entry) => entry.locale === locale && entry.kind === 'entity' && entry.category === category && entry.id === item.id);
+    if (typeof name !== 'string' || name.length < 3 || !route) continue;
+    if (terms.some((term) => term.word.toLocaleLowerCase(locale) === name.toLocaleLowerCase(locale))) continue;
+    terms.push({ word: name, id: `${category}:${item.id}`, path: route.path, insensitive: false });
+  }
+}
+terms.sort((a, b) => b.word.length - a.word.length);
+const linked = new Set<string>();
+for (const term of terms) if (term.id === `stat:${content.id}`) linked.add(term.id);
+const escapeRegex = (value: string) => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+const pattern = new RegExp(`(?<![\\p{L}\\p{N}])(${terms.map((term) => escapeRegex(term.word)).join('|')})(?![\\p{L}\\p{N}])`, 'giu');
+const linkTerms = (text: string) => {
+  const parts: { text: string; href?: string }[] = [];
+  let previous = 0;
+  for (const match of text.matchAll(pattern)) {
+    const term = terms.find((item) => item.insensitive
+      ? item.word.toLocaleLowerCase(locale) === match[0].toLocaleLowerCase(locale)
+      : item.word === match[0]);
+    if (!term || linked.has(term.id) || match.index === undefined) continue;
+    parts.push({text: text.slice(previous, match.index)}, {text: match[0], href: `${base}${term.path}/`});
+    linked.add(term.id);
+    previous = match.index + match[0].length;
+  }
+  parts.push({text: text.slice(previous)});
+  return parts;
+};
 ---
 {showIndex && sections.length > 2 && <nav class="article-index" aria-label={heading}>
   <h2>{heading}</h2>
@@ -11,9 +51,9 @@ const heading = locale === 'es' ? 'En esta página' : 'On this page';
 <div class="article-body">
   {sections.map((section: any) => <section id={section.id} class="article-section">
     <h2>{section.title}</h2>
-    {section.paragraphs?.map((paragraph: string) => <p>{paragraph}</p>)}
-    {section.bullets && <ul>{section.bullets.map((item: string) => <li>{item}</li>)}</ul>}
-    {section.callout && <aside class="note"><h3>{section.callout.title}</h3><p>{section.callout.text}</p></aside>}
+    {section.paragraphs?.map((paragraph: string) => <p>{linkTerms(paragraph).map((part) => part.href ? <a href={part.href}>{part.text}</a> : part.text)}</p>)}
+    {section.bullets && <ul>{section.bullets.map((item: string) => <li>{linkTerms(item).map((part) => part.href ? <a href={part.href}>{part.text}</a> : part.text)}</li>)}</ul>}
+    {section.callout && <aside class="note"><h3>{section.callout.title}</h3><p>{linkTerms(section.callout.text).map((part) => part.href ? <a href={part.href}>{part.text}</a> : part.text)}</p></aside>}
     {section.links?.length > 0 && <div class="inline-links">{section.links.map((link: any) => <a class="button-secondary" href={linkTo(link.href)}>{link.label}</a>)}</div>}
   </section>)}
 </div>

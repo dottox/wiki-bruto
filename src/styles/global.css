@@ -5,7 +5,7 @@
   --surface-muted: #eeeadf;
   --surface-highlight: #e8e1f7;
   --ink: #292435;
-  --ink-muted: #6f697b;
+  --ink-muted: #615b6b;
   --accent: #6743bc;
   --accent-strong: #4c3090;
   --border: #ded9ce;
@@ -230,3 +230,10 @@ h3 { margin: 0; font-size: 1.45rem; }
 .table-context { color: var(--ink-muted); font-size: .8rem; }
 .footer-small { font-size: .78rem; }
 @media (max-width: 680px) { .article-layout .article-index, .article-layout .article-body { grid-column: 1; grid-row: auto; } }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .brand-mark,
+  :root:not([data-theme="light"]) .button-primary { color: #21182e; }
+}
+
+/* Keep filtered entries and unavailable controls hidden when display is styled. */
+[data-catalog] [hidden] { display: none; }

@@ -13,6 +13,8 @@ npm run check
 npm run build
 node scripts/validate-links.mjs
 npm run preview
+npx playwright install chromium
+npm test
 ```
 
 Por defecto el sitio se construye bajo `/bruto-wiki/`. Para probar la raíz o configurar el dominio y prefijo reales:
@@ -26,17 +28,19 @@ Para una compilación en la raíz usar `SITE_BASE=/`. No se debe copiar `dist` c
 
 ## Contenido y fuentes
 
-Los textos por idioma están en `src/content/`, la interfaz en `src/lib/site-data.ts` y los datos de juego en `data/game/`. La revisión consultada figura en `data/source-revision.json`. Para actualizar catálogos, clonar el repositorio de EternalTwin por separado, revisar el SHA fijado y ejecutar:
+El contrato de datos y contenido está en [data/game/SCHEMA.md](data/game/SCHEMA.md). Los textos por idioma están en `src/content/`, la interfaz en `src/i18n/ui.ts` y los datos de juego en `data/game/`. La revisión consultada figura en `data/source-revision.json`. Para actualizar catálogos, clonar el repositorio de EternalTwin por separado, revisar el SHA fijado y ejecutar:
 
 ```sh
-SOURCE_DIR=/ruta/al/clon npm run source:extract
+SOURCE_DIR=/ruta/al/clon OUTPUT_DIR=/tmp/bruto-catalogos npm run source:extract
+diff -ru data/game /tmp/bruto-catalogos
+# Revisar diferencias y copiar únicamente los JSON extraídos que correspondan.
 npm run check
 npm run build
 ```
 
-Revisar los cambios numéricos y las condiciones de aplicación en el código del juego antes de publicar. [FUENTES.md](FUENTES.md) contiene el mapa de evidencia y [COBERTURA.md](COBERTURA.md) registra lo que aún falta comprobar.
+El extractor exige el commit fijado y un clon sin cambios versionados. Escribe en un directorio separado para revisar el diff antes de sustituir datos. Revisar los cambios numéricos y las condiciones de aplicación en el código del juego antes de publicar. [FUENTES.md](FUENTES.md) contiene el mapa de evidencia y [COBERTURA.md](COBERTURA.md) registra lo que aún falta comprobar.
 
-El Bruto y su código son de [EternalTwin](https://gitlab.com/eternaltwin/labrute/labrute-react). Su repositorio distingue PolyForm Noncommercial 1.0.0 para código y CC BY-NC-SA 4.0 para recursos del juego. Esta guía es independiente y utiliza diseño propio; los nombres y datos de juego se incluyen para describir sus mecánicas.
+El Bruto y su código son de [EternalTwin](https://gitlab.com/eternaltwin/labrute/labrute-react). Su repositorio distingue PolyForm Noncommercial 1.0.0 para código y CC BY-NC-SA 4.0 para recursos del juego. Esta guía es independiente y utiliza diseño propio; los catálogos incluyen nombres, algunas descripciones traducidas y datos extraídos de la fuente. Ver [CRÉDITOS.md](CRÉDITOS.md) para autores, origen, modificaciones y condiciones de uso.
 
 ## GitHub Pages
 

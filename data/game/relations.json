@@ -1,0 +1,4 @@
+[
+  {"id":"bodybuilder-hammer", "from":{"category":"skills","id":"bodybuilder"}, "to":{"category":"weapons","id":"axe"}, "ruleId":"bodybuilder-heavy"},
+  {"id":"thrown-shuriken", "from":{"category":"weapons","id":"shuriken"}, "to":{"category":"rules","id":"thrown-damage"}, "ruleId":"thrown-damage"}
+]

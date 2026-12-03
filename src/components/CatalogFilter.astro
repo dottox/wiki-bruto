@@ -1,0 +1,27 @@
+---
+import { routes, type Locale } from '../lib/site-data';
+const { category, locale, items, base } = Astro.props as { category: string; locale: Locale; items: any[]; base: string };
+const names: Record<string, Record<Locale, string>> = {
+  fast: { es: 'Rápida', en: 'Fast' }, sharp: { es: 'Afilada', en: 'Sharp' }, heavy: { es: 'Pesada', en: 'Heavy' }, long: { es: 'De alcance', en: 'Long' }, thrown: { es: 'Arrojadiza', en: 'Thrown' }, blunt: { es: 'Contundente', en: 'Blunt' }, booster: { es: 'Potenciador', en: 'Booster' }, passive: { es: 'Pasiva', en: 'Passive' }, super: { es: 'Especial', en: 'Super' }, talent: { es: 'Talento', en: 'Talent' }, common: { es: 'Común', en: 'Common' }, uncommon: { es: 'Poco común', en: 'Uncommon' }, rare: { es: 'Raro', en: 'Rare' }, epic: { es: 'Épico', en: 'Epic' }, legendary: { es: 'Legendario', en: 'Legendary' }
+};
+const group = (item: any) => category === 'weapons' ? item.types : category === 'skills' ? [item.type] : category === 'achievements' ? [item.rarety] : [];
+const groups = [...new Set(items.flatMap(group))] as string[];
+const sorted = [...items].sort((a, b) => a.localized[locale].label.localeCompare(b.localized[locale].label, locale));
+---
+<div data-catalog>
+  {groups.length > 0 && <div class="compare-tools" data-catalog-controls hidden data-pagefind-ignore><div class="compare-field"><label for="catalog-group">{category === 'achievements' ? (locale === 'es' ? 'Filtrar por rareza' : 'Filter by rarity') : category === 'skills' ? (locale === 'es' ? 'Filtrar por categoría' : 'Filter by category') : (locale === 'es' ? 'Filtrar por tipo' : 'Filter by type')}</label><select id="catalog-group" data-catalog-filter><option value="">{locale === 'es' ? 'Todos' : 'All'}</option>{groups.map((key) => <option value={key}>{names[key]?.[locale] ?? key}</option>)}</select></div>{category === 'weapons' && <div class="compare-field"><label for="catalog-tier">{locale === 'es' ? 'Mostrar grado' : 'Show tier'}</label><select id="catalog-tier" data-catalog-tier>{[1, 2, 3].map((tier) => <option value={tier}>{tier}</option>)}</select></div>}<p aria-live="polite" data-catalog-count></p></div>}
+  <div class="entity-grid">{sorted.map((item: any) => { const target = routes.find((r) => r.locale === locale && r.kind === 'entity' && r.category === category && r.id === item.id); return target && <a class="entity-link" data-catalog-item data-groups={group(item).join(' ')} href={`${base}${target.path}/`}><span><span class="entity-name">{item.localized?.[locale]?.label ?? item.id}</span>{group(item).length > 0 && <><br /><span class="entity-detail">{group(item).map((key: string) => names[key]?.[locale] ?? key).join(' · ')}</span></>}{category === 'weapons' && <><br /><span class="entity-detail" data-tier-display data-damage={JSON.stringify(item.damage)}>{locale === 'es' ? 'Daño base' : 'Base damage'}: {item.damage[0]}</span></>}</span><span aria-hidden="true">→</span></a>; })}</div>
+</div>
+<script>
+  for (const catalog of document.querySelectorAll<HTMLElement>('[data-catalog]')) {
+    const select = catalog.querySelector<HTMLSelectElement>('[data-catalog-filter]');
+    const items = [...catalog.querySelectorAll<HTMLElement>('[data-catalog-item]')];
+    const count = catalog.querySelector<HTMLElement>('[data-catalog-count]');
+    const tier = catalog.querySelector<HTMLSelectElement>('[data-catalog-tier]');
+    const es = document.documentElement.lang === 'es';
+    if (!select) continue;
+    catalog.querySelector<HTMLElement>('[data-catalog-controls]')?.removeAttribute('hidden');
+    const update = () => { let visible = 0; for (const item of items) { const show = !select.value || (item.dataset.groups || '').split(' ').includes(select.value); item.hidden = !show; if (show) visible++; const display = item.querySelector<HTMLElement>('[data-tier-display]'); if (display && tier) { const damage = JSON.parse(display.dataset.damage || '[]'); display.textContent = `${es ? 'Daño base' : 'Base damage'}: ${damage[Number(tier.value) - 1]}`; } } if (count) count.textContent = `${visible} / ${items.length}`; };
+    select.addEventListener('change', update); tier?.addEventListener('change', update); update();
+  }
+</script>

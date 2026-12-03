@@ -1,0 +1,659 @@
+[
+  {
+    "id": "progression",
+    "slug": "progresion",
+    "title": "Progresión, Destino y ascensión",
+    "summary": "Cómo avanzan el nivel y el rango, qué se elige y qué conserva un reinicio.",
+    "sections": [
+      {
+        "id": "nivel",
+        "title": "Experiencia y las dos opciones",
+        "paragraphs": [
+          "La XP necesaria para pasar al nivel N es floor(1,2 × N + 3): pasar de nivel 1 a 2 cuesta 5 XP. Al elegir se descuenta ese umbral de la XP disponible. Si hay una subida pendiente, resolvela antes de volver a la arena.",
+          "El juego ofrece dos alternativas en orden aleatorio. Una aumenta en 2 un atributo elegido por el juego; si es PV, suma 12 a su estadística de PV. La otra suele ofrecer un arma, habilidad o mascota. Si la mejora seleccionada no es válida, en su lugar aparecen aumentos de dos atributos diferentes: +1 y +1, o +6 cuando uno es PV.",
+          "Ejemplo: si aparecen +2 Fuerza y una habilidad, elegís una sola. Si aparecen +2 Fuerza y +1 Agilidad / +1 Velocidad, también elegís solo una de esas dos alternativas. Los puntos de PV son cambios de estadística, no necesariamente el aumento final de la vida mostrada."
+        ],
+        "links": [
+          {
+            "label": "Cómo se generan las opciones",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/getLevelUpChoices.ts"
+          },
+          {
+            "label": "Consumo de XP al elegir",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/controllers/Brutes.ts"
+          }
+        ]
+      },
+      {
+        "id": "obtencion",
+        "title": "Cómo aparecen armas, habilidades y mascotas",
+        "paragraphs": [
+          "Al crear el bruto se sortean atributos iniciales y una mejora inicial de arma, habilidad o mascota; el sorteo inicial vuelve a intentar hasta encontrar una opción válida. En subidas posteriores, las categorías y sus entradas usan pesos relativos, no porcentajes directos: una opción rechazada puede convertirse en la alternativa de dos atributos.",
+          "Una mejora que ya tenés puede subir al grado 2 y luego al 3; una que ya está en grado 3 no vuelve a ofrecerse como mejora válida. Para Toby necesitás a Firulais; para Milo, a Firulais y Toby. El juego restringe a 13 los tipos de armas de su lista limitada; no es un límite de 13 armas de todo el catálogo.",
+          "Los potenciadores adicionales de grado inicial se vuelven menos frecuentes según cuántos ya tengas; mejorar un potenciador existente sigue otra rama. Desde el nivel 80 existe una tirada que puede reemplazar la mejora por atributos; su frecuencia aumenta con el nivel. La condición de coexistencia de Lobo y Oso tiene una discrepancia entre comentario y código, por lo que no damos una probabilidad como confirmada."
+        ],
+        "links": [
+          {
+            "label": "Sorteo y restricciones",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/getRandomBonus.ts"
+          },
+          {
+            "label": "Armas limitadas",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/weapons.ts"
+          },
+          {
+            "label": "Creación inicial",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/createRandomBruteStats.ts"
+          }
+        ]
+      },
+      {
+        "id": "destino",
+        "title": "Destino y ramas",
+        "paragraphs": [
+          "Destino guarda las opciones izquierda y derecha asociadas al camino de elecciones de tu bruto. Cuando volvés a un punto con opciones ya guardadas, el juego recupera esas opciones; abrir la pantalla otra vez no genera nuevas alternativas para esa misma rama.",
+          "Al reiniciar, el camino actual vuelve al principio y se guarda el camino anterior. Podés elegir la otra alternativa al volver a alcanzar una bifurcación y descubrir las opciones correspondientes a ese recorrido. El primer bono y las mejoras ascendidas se usan para reconstruir el bruto."
+        ],
+        "links": [
+          {
+            "label": "Opciones guardadas",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/controllers/Brutes.ts"
+          },
+          {
+            "label": "Reconstrucción y camino anterior",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/utils/brute/resetBrute.ts"
+          }
+        ]
+      },
+      {
+        "id": "rango",
+        "title": "Subir de rango",
+        "paragraphs": [
+          "Hay doce rangos, desde el índice 11 inicial hasta el 0 máximo. Para pasar de un rango mayor que 0 al siguiente se necesitan 12 menos el índice actual en victorias de torneo diario: desde 11 necesitás 1; desde 10 necesitás 2; desde 1 necesitás 11. El requisito corresponde a victorias de torneo acumuladas para esa subida, no a victorias individuales en la arena.",
+          "Al alcanzar el requisito se habilita la acción, que debés confirmar. Subir de rango es gratis, baja el índice en uno, reinicia nivel y recorrido, conserva las mejoras ascendidas y otorga una ficha de personalización. Las victorias de torneo acumuladas para la siguiente subida vuelven a cero. Por ejemplo, subir de 11 a 10 conserva tu primer bono y las ascensiones previas, pero no el nivel de la carrera anterior."
+        ],
+        "links": [
+          {
+            "label": "Victorias requeridas",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/getWinsNeededToRankUp.ts"
+          },
+          {
+            "label": "Victoria del torneo diario",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/dailyJob.ts"
+          },
+          {
+            "label": "Acción de subir de rango",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/controllers/Brutes.ts"
+          }
+        ]
+      },
+      {
+        "id": "ascension",
+        "title": "Ascender una mejora",
+        "paragraphs": [
+          "En el rango 0, ganar 12 torneos diarios más el número de ascensiones previas habilita ascender: la primera ascensión requiere 12 y la segunda, 13. Elegís exactamente un arma, habilidad o mascota que posea el bruto; la acción es gratuita y suma una ascensión. La mejora también debe tener una elección correspondiente en el camino actual de Destino.",
+          "La mejora elegida se conserva como mejora ascendida en los siguientes recorridos. El juego sustituye la primera aparición correspondiente en el camino actual de Destino por una opción de atributos. Una copia ascendida contribuye al grado de la mejora; las elecciones posteriores siguen sujetas al máximo de grado 3.",
+          "Para ascender a Toby primero debés haber ascendido a Firulais; para Milo, a Toby. Ejemplo: al ascender una habilidad de grado 2 elegís una copia para conservar, no todo el nivel de tu carrera; tras reiniciar podés obtener grados posteriores si las reglas lo permiten."
+        ],
+        "links": [
+          {
+            "label": "Requisitos de ascensión",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/controllers/Brutes.ts"
+          },
+          {
+            "label": "Reemplazo en Destino",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/utils/brute/removeChoiceFromDestiny.ts"
+          },
+          {
+            "label": "Reconstrucción",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/utils/brute/resetBrute.ts"
+          }
+        ]
+      },
+      {
+        "id": "reinicio",
+        "title": "Reinicio común y bruto de evento",
+        "paragraphs": [
+          "El reinicio común cuesta 100 de oro; devuelve el bruto al nivel inicial y reconstruye sus atributos iniciales, primer bono y mejoras ascendidas. El rango y las ascensiones se conservan. El camino anterior queda registrado y el actual vuelve al principio; la XP normal vuelve a cero.",
+          "Ejemplo: un bruto normal de nivel 8 y rango 10 reinicia a nivel 1, conserva rango 10 y sus mejoras ascendidas, pero pierde el nivel y las mejoras no ascendidas de ese recorrido. El cupo normal se restablece según el máximo calculado.",
+          "Un bruto de evento tiene tres reinicios gratuitos; después cuestan 100 de oro. Al reiniciar, su XP se restaura como XP total del recorrido anterior y el controlador no restablece su cupo de peleas. Las reglas y el límite de nivel del evento siguen aplicando."
+        ],
+        "links": [
+          {
+            "label": "Coste de reinicio",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/getResetCost.ts"
+          },
+          {
+            "label": "Efectos del reinicio",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/utils/brute/resetBrute.ts"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "arena",
+    "slug": "arena",
+    "title": "Arena, rivales y repetición",
+    "summary": "Qué ocurre antes y después del combate, cómo leer el historial y cuándo se renueva el cupo.",
+    "sections": [
+      {
+        "id": "elegir-rival",
+        "title": "Elegir un rival",
+        "paragraphs": [
+          "La arena ofrece rivales para el bruto seleccionado. La lista puede completar los espacios con rivales sustitutos cuando no hay suficientes candidatos; por eso un rival visible no siempre representa un emparejamiento manual ilimitado.",
+          "El nivel y la diferencia respecto del rival influyen en la selección y en la experiencia que se puede obtener. El combate se resuelve automáticamente: la decisión del jugador ocurre antes, al elegir rival, y durante la progresión."
+        ]
+      },
+      {
+        "id": "cupo",
+        "title": "Combates disponibles",
+        "paragraphs": [
+          "El cupo ordinario es de seis peleas por día y se renueva según el día UTC. Vendaje añade dos peleas disponibles si el bruto posee la habilidad.",
+          "Los torneos, eventos y otros formatos pueden gastar, devolver o no consumir el mismo cupo. Consultá la regla del modo antes de usar una pelea como si fuera una pelea de arena."
+        ]
+      },
+      {
+        "id": "experiencia",
+        "title": "Experiencia en arena normal",
+        "paragraphs": [
+          "La diferencia se calcula como tu nivel menos el nivel del rival. Si ganás con una diferencia de hasta 2, recibís 2 XP; si ganás con diferencia de 3 a 10, recibís 1 XP. Si perdés con diferencia de hasta 10, recibís 1 XP. Si tu bruto supera al rival por más de 10 niveles, recibís 0 XP tanto al ganar como al perder.",
+          "Por ejemplo, con diferencia 2 una victoria da 2 XP; con diferencia 3 o 10 da 1 XP; con diferencia 11 da 0 XP. Esta regla corresponde a una pelea válida de arena normal, no a un torneo ni a un bruto de evento."
+        ],
+        "links": [
+          {
+            "label": "Regla de XP en el código revisado",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/controllers/Fights.ts#L208"
+          }
+        ]
+      },
+      {
+        "id": "resultado",
+        "title": "Leer una repetición",
+        "bullets": [
+          "Seguí quién tiene la iniciativa y cuánto tarda en volver a actuar.",
+          "Identificá qué arma está usando cada bruto y si la acción es un golpe o un lanzamiento.",
+          "En una defensa, distinguí contra, bloqueo, evasión y desvío: se prueban en condiciones diferentes.",
+          "Revisá estados, daños, cambios de arma y acciones de mascotas antes de atribuir el resultado a un único atributo."
+        ]
+      },
+      {
+        "id": "historial",
+        "title": "Historial y estadísticas",
+        "paragraphs": [
+          "El historial ayuda a volver a una pelea y revisar el resultado. Las opciones de reproducción, velocidad, favoritos y estadísticas son herramientas para consultar; por sí solas no cambian el daño ni el progreso del bruto.",
+          "Una repetición puede caducar o dejar de estar disponible según el sistema de almacenamiento. Guardar un favorito no modifica el resultado original."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rankings",
+    "slug": "clasificacion",
+    "title": "Rango, Elo y clasificaciones",
+    "summary": "Tres formas de medir el avance, con reglas distintas.",
+    "sections": [
+      {
+        "id": "tres-medidas",
+        "title": "No confundas rango, posición y Elo",
+        "bullets": [
+          "El nivel refleja XP acumulada en el recorrido del bruto.",
+          "El rango avanza con victorias y puede habilitar un reinicio.",
+          "La posición es el lugar que ocupa un bruto o usuario en una tabla en el momento de la consulta.",
+          "Elo es una puntuación de emparejamiento/resultado que cambia según la modalidad que la utiliza."
+        ]
+      },
+      {
+        "id": "actualizacion",
+        "title": "Qué mirar en una tabla",
+        "paragraphs": [
+          "Cada tabla puede medir una actividad distinta, tener su propio periodo y actualizarse en un momento diferente. La pantalla correspondiente muestra el contexto y el periodo activo.",
+          "Una victoria en arena no implica necesariamente el mismo cambio que una victoria en torneo o guerra. Para entender un resultado, mirá la ficha del modo y no infieras una regla global a partir de una sola tabla."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tournaments",
+    "slug": "torneos",
+    "title": "Torneos",
+    "summary": "Qué cambia entre torneos diarios, globales, ilimitados y los formatos especiales.",
+    "sections": [
+      {
+        "id": "daily",
+        "title": "Torneo diario",
+        "paragraphs": [
+          "El torneo diario agrupa brutos elegibles en rondas. El progreso depende de ganar cada enfrentamiento; la inscripción, la hora de cierre y el premio se muestran en la pantalla del torneo.",
+          "Las victorias del torneo pueden contar para condiciones específicas como el rango, aunque no toda pelea de torneo equivale a una pelea de arena para XP o cupo.",
+          "Inscribir un bruto propio normal lo apunta al siguiente día UTC. Si ya tiene habilitada una subida de rango, debe resolverla antes de inscribirse. El ganador del torneo diario recibe 100 de oro y suma una victoria de torneo para el rango; cada ronda tiene su propio registro de combate."
+        ],
+        "links": [
+          {
+            "label": "Inscripción",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/controllers/Tournaments.ts"
+          },
+          {
+            "label": "Resultado y premio",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/dailyJob.ts"
+          },
+          {
+            "label": "Constantes de recompensa",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/constants.ts"
+          }
+        ]
+      },
+      {
+        "id": "global",
+        "title": "Torneo global",
+        "paragraphs": [
+          "El global reúne participantes según la ventana y las reglas que anuncia el juego. El historial muestra las rondas y permite seguir el avance aunque no haya una pelea inmediata.",
+          "El abono del premio puede ocurrir después de la resolución de la fase. La clasificación global no debe confundirse con el rango personal del bruto."
+        ]
+      },
+      {
+        "id": "unlimited",
+        "title": "Global ilimitado y torneo personalizado",
+        "paragraphs": [
+          "El formato ilimitado tiene condiciones de acceso y premios propios. Consultá la disponibilidad actual en el juego: las reglas declaradas no garantizan que una inscripción esté abierta.",
+          "`CUSTOM` aparece como tipo en el esquema de datos. La revisión de código no confirma un acceso público general para crear o disputar torneos personalizados; esta modalidad queda marcada como pendiente de disponibilidad, no como una función asegurada."
+        ]
+      },
+      {
+        "id": "rewards",
+        "title": "Antes de inscribirte",
+        "bullets": [
+          "Lee elegibilidad, hora límite, rivales y número de rondas en la pantalla del torneo.",
+          "Revisá qué pelea consume el modo y cuándo se acredita experiencia u oro.",
+          "Usá el historial del propio torneo para comprobar el resultado y el abono.",
+          "Las bonificaciones y reglas de un evento pueden cambiar el calendario normal."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "battle-royale",
+    "slug": "battle-royale",
+    "title": "Battle Royale",
+    "summary": "Un evento con bruto y progresión propios; no es una arena normal.",
+    "sections": [
+      {
+        "id": "personaje",
+        "title": "Bruto de evento",
+        "paragraphs": [
+          "Battle Royale crea o utiliza un bruto asociado al evento. Su progreso, límite de nivel, experiencia y peleas deben leerse desde la pantalla del evento; no asumas que reemplazan el historial de tu bruto habitual.",
+          "El evento puede incluir una fase de inscripción y una fase de torneo con eliminaciones. La fecha y el estado activo dependen del calendario del juego.",
+          "Cada cuenta puede crear un solo bruto para ese evento mientras esté en fase inicial. El nivel máximo se sortea entre 20 y 120 al crear el evento."
+        ],
+        "links": [
+          {
+            "label": "Creación e inscripción",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/controllers/Brutes.ts"
+          },
+          {
+            "label": "Calendario del evento",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/dailyJob.ts"
+          }
+        ]
+      },
+      {
+        "id": "progreso",
+        "title": "Seguir la fase y la recompensa",
+        "bullets": [
+          "Comprueba si la inscripción está abierta y qué bruto participa.",
+          "Mira el límite de nivel y el cupo de peleas propio del evento.",
+          "Sigue las rondas y la eliminación en el historial del evento.",
+          "Revisa el premio final y el momento de abono antes de compararlo con una recompensa de arena."
+        ],
+        "paragraphs": [
+          "El cupo base de un bruto de evento es 10 peleas por día; Vendaje añade 2 si está presente. En una pelea válida de arena, antes del límite de nivel, una victoria otorga la XP necesaria para el próximo nivel y una derrota otorga la mitad, redondeada hacia arriba. Al alcanzar el límite del evento, estas peleas dan 0 XP.",
+          "La tarea diaria inicia el torneo tras al menos dos días desde la fecha del evento si hay participantes, y avanza por rondas de eliminación. Si no hay participantes, desplaza la fecha un día. Al terminar, el ganador se convierte en bruto normal, se reinicia gratis y recibe el logro de victoria; los demás se marcan para eliminación tres días después. Antes de crear el siguiente evento se espera una pausa de tres días desde el final."
+        ],
+        "links": [
+          {
+            "label": "Fases y resultado del torneo",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/dailyJob.ts"
+          }
+        ]
+      },
+      {
+        "id": "estado",
+        "title": "Disponibilidad",
+        "paragraphs": [
+          "La existencia del tipo `battleRoyale` en el código no significa que el evento esté activo todo el año. Esta guía explica el formato de la revisión consultada; el calendario visible del juego determina si se puede jugar hoy."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "clans",
+    "slug": "clanes",
+    "title": "Clanes",
+    "summary": "Cómo entrar, coordinar el clan y entender sus puntos.",
+    "sections": [
+      {
+        "id": "entrar",
+        "title": "Crear o unirse",
+        "paragraphs": [
+          "Un clan agrupa jugadores y sus brutos para actividades colectivas. La disponibilidad de plazas, las solicitudes y los requisitos de ingreso se muestran en la ficha del clan.",
+          "Antes de salir de un clan o cambiar de rol, revisá si hay una guerra o actividad en curso que limite la acción.",
+          "Para crear un clan elegí un bruto propio que no sea de evento y no pertenezca a otro clan. El nombre debe tener entre 3 y 50 caracteres, estar disponible y superar las restricciones de nombres. El fundador se convierte en maestro y el primer jefe es Cerberus.",
+          "La capacidad inicial es de 10 brutos y puede aumentar al derrotar jefes, hasta un máximo de 50."
+        ],
+        "links": [
+          {
+            "label": "Creación del clan",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/controllers/Clans.ts"
+          },
+          {
+            "label": "Capacidad inicial",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/prisma/schema.prisma"
+          }
+        ]
+      },
+      {
+        "id": "roles",
+        "title": "Roles y permisos",
+        "paragraphs": [
+          "Los roles determinan quién puede administrar miembros, aceptar solicitudes, organizar guerras o usar otras acciones de clan. Los permisos son específicos: un rol con capacidad de coordinar no equivale a tener acceso a todas las acciones."
+        ]
+      },
+      {
+        "id": "puntos",
+        "title": "Puntos y clasificación",
+        "paragraphs": [
+          "Los puntos colectivos se calculan a partir de actividades elegibles. La tabla de clanes y la posición individual responden a sistemas diferentes; mirá el periodo y la regla que presenta cada una."
+        ]
+      },
+      {
+        "id": "relacion",
+        "title": "Guerras y jefes",
+        "paragraphs": [
+          "Las guerras requieren coordinación y selección de participantes. Para desafiar al jefe debés pertenecer al clan y disponer de una pelea; el desafío consume una pelea. El ticket que se entrega al derrotarlo no se comprueba ni se consume para iniciar ese desafío en esta revisión."
+        ],
+        "links": [
+          {
+            "label": "Desafío al jefe",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/controllers/Clans.ts"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "clan-wars",
+    "slug": "guerras",
+    "title": "Guerras de clanes",
+    "summary": "Desafíos amistosos y oficiales, participantes y rondas.",
+    "sections": [
+      {
+        "id": "tipos",
+        "title": "Amistosa y oficial",
+        "paragraphs": [
+          "El juego distingue guerras amistosas y oficiales. Las amistosas sirven para enfrentarse con otro clan; las oficiales se rigen por elegibilidad, calendario y recompensas competitivas.",
+          "Los requisitos, el límite de combatientes y las acciones para declarar o aceptar una guerra dependen del tipo. La ficha de la guerra activa muestra su fase y sus participantes."
+        ]
+      },
+      {
+        "id": "participantes",
+        "title": "Elegir combatientes",
+        "paragraphs": [
+          "El clan inscribe o activa a los brutos que participan. La selección puede quedar cerrada al iniciar la ronda; coordina qué bruto aporta cada pelea antes de confirmar.",
+          "El máximo configurado es de siete participantes por clan. Si no hay combatientes seleccionados para un lado, la tarea diaria puede elegir integrantes elegibles al azar."
+        ],
+        "links": [
+          {
+            "label": "Resolución de guerras",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/dailyJob.ts"
+          },
+          {
+            "label": "Límite de participantes",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/constants.ts"
+          }
+        ]
+      },
+      {
+        "id": "rondas",
+        "title": "Rondas y puntos",
+        "paragraphs": [
+          "La guerra avanza por enfrentamientos y rondas. Los resultados alimentan el marcador colectivo y pueden afectar premios o puntos de clan; no equivale automáticamente a experiencia de arena.",
+          "Comprueba qué combate está pendiente, qué resultado ya se sumó y qué premio se abona al cerrar la guerra.",
+          "Al cerrar una guerra oficial, el clan ganador recibe 1.000 puntos; la actualización de Elo se aplica a las guerras oficiales según el resultado."
+        ],
+        "links": [
+          {
+            "label": "Premios de guerra oficial",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/dailyJob.ts"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "economy",
+    "slug": "economia",
+    "title": "Oro y economía",
+    "summary": "Para qué sirve el oro y qué actividades pueden otorgarlo.",
+    "sections": [
+      {
+        "id": "saldo",
+        "title": "Saldo y fuentes",
+        "paragraphs": [
+          "El oro se guarda en la cuenta y puede gastarse en acciones disponibles para los brutos. Las fuentes incluyen premios y actividades concretas; el importe y el requisito pueden depender del modo o del resultado.",
+          "No cuentes una recompensa antes de que el juego la abone. El historial o la pantalla de la actividad permite verificar el saldo recibido."
+        ]
+      },
+      {
+        "id": "gastos",
+        "title": "Gastos habituales",
+        "bullets": [
+          "Crear otro bruto es gratis mientras quede una plaza disponible. Si no queda plaza, el juego calcula un coste para ampliar el límite; el importe depende de cuántos brutos tengas.",
+          "El reinicio normal cuesta 100 de oro. Los brutos de evento tienen tres reinicios gratuitos; los siguientes cuestan 100.",
+          "Los tickets u objetos de inventario se consumen según la acción descrita en su ficha.",
+          "Personalización y otras funciones pueden tener requisitos propios."
+        ],
+        "links": [
+          {
+            "label": "Coste de creación",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/getGoldNeededForNewBrute.ts"
+          },
+          {
+            "label": "Coste de reinicio",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/getResetCost.ts"
+          }
+        ]
+      },
+      {
+        "id": "decision",
+        "title": "Antes de gastar",
+        "paragraphs": [
+          "Revisa el coste actual, qué bruto afecta la acción y qué progreso conserva. Una acción irreversible debe mostrar sus consecuencias y el saldo restante antes de confirmar."
+        ]
+      },
+      {
+        "id": "sacrificio",
+        "title": "Sacrificar un bruto",
+        "paragraphs": [
+          "El sacrificio elimina al bruto y acredita oro a su cuenta según su nivel, rango y ascensiones; un bruto de evento vale 0. No se puede sacrificar el mismo día UTC de creación ni mientras sea maestro de un clan. Los alumnos del bruto sacrificado pierden ese vínculo."
+        ],
+        "links": [
+          {
+            "label": "Regla de sacrificio",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/controllers/Brutes.ts"
+          },
+          {
+            "label": "Valor del bruto",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/getBruteGoldValue.ts"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "inventory",
+    "slug": "inventario",
+    "title": "Inventario",
+    "summary": "Objetos de cuenta, objetos consumibles y dónde se usan.",
+    "sections": [
+      {
+        "id": "uso",
+        "title": "Cómo leer un objeto",
+        "paragraphs": [
+          "Un objeto puede pertenecer a la cuenta o usarse en una actividad concreta. Su ficha explica cómo se obtiene, si se consume y qué pantalla permite activarlo.",
+          "No todos los elementos llamados objeto son equipamiento durante el combate: algunos guardan un favorito, cambian un dato cosmético o habilitan un encuentro."
+        ]
+      },
+      {
+        "id": "items",
+        "title": "Objetos de esta revisión",
+        "bullets": [
+          "Ticket de jefe: se entrega al derrotar un jefe; el desafío revisado consume una pelea y no comprueba este ticket. Su uso posterior está pendiente de confirmar.",
+          "Combate favorito: guarda una pelea para encontrarla con más facilidad; no modifica su resultado.",
+          "Reinicio visual: restablece una personalización visual.",
+          "Cambio de nombre: permite solicitar un cambio sujeto a las reglas del juego.",
+          "Ficha de personalización: habilita una opción visual según sus condiciones."
+        ]
+      },
+      {
+        "id": "reserva",
+        "title": "Comprueba el alcance",
+        "paragraphs": [
+          "Antes de usar un objeto, verifica si se aplica a un bruto o a toda la cuenta, si se consume y si la acción se puede deshacer. El inventario disponible puede cambiar después de esta revisión."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dojo",
+    "slug": "dojo",
+    "title": "Dojo y alumnos",
+    "summary": "Cómo funciona el vínculo de maestro y alumno y qué progreso representa.",
+    "sections": [
+      {
+        "id": "alumno",
+        "title": "Qué es un alumno",
+        "paragraphs": [
+          "Un alumno se vincula a un maestro al crear el bruto con un maestro válido; se suma al contador de alumnos. El dojo registra esa relación, distinta del nivel, la XP de pelea y el rango.",
+          "Los hitos, límites y recompensas aparecen en la sección del dojo. Una ayuda histórica de experiencia o un bono de actividad no debe confundirse con el crecimiento permanente de atributos."
+        ],
+        "links": [
+          {
+            "label": "Creación del alumno",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/controllers/Brutes.ts"
+          }
+        ]
+      },
+      {
+        "id": "hitos",
+        "title": "Consultar los hitos",
+        "bullets": [
+          "Revisa qué alumno cuenta y qué acción crea el vínculo.",
+          "Separa los hitos alcanzados de las recompensas todavía no reclamadas.",
+          "Comprueba si un límite se aplica al bruto, al dueño de la cuenta o al dojo."
+        ],
+        "paragraphs": [
+          "Los rangos del dojo se alcanzan con 5, 10, 15, 20, 25, 30 y 50 alumnos. El juego usa esos hitos para el rango y la presentación del dojo; no atribuyas XP de combate por tener alumnos sin una regla actual que lo confirme."
+        ],
+        "links": [
+          {
+            "label": "Umbrales del dojo",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/constants.ts"
+          },
+          {
+            "label": "Cálculo del rango",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/client/src/utils/dojo.ts"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "achievements",
+    "slug": "logros",
+    "title": "Logros",
+    "summary": "Progreso, rareza, alcance y títulos asociados.",
+    "sections": [
+      {
+        "id": "progreso",
+        "title": "Una condición por logro",
+        "paragraphs": [
+          "Cada logro mide una condición concreta. Algunos pueden progresar una vez por pelea; otros cuentan victorias, usos, objetos, modos o acciones acumuladas.",
+          "La rareza identifica la categoría del logro. No representa por sí sola el esfuerzo restante, la recompensa ni el porcentaje de progreso."
+        ]
+      },
+      {
+        "id": "titulos",
+        "title": "Umbrales de títulos",
+        "paragraphs": [
+          "Varios logros tienen cinco umbrales de título. El requisito puede ser específico de ese logro o venir de la rareza general; los títulos únicos de bruto usan reglas diferentes.",
+          "Abrí la ficha de cada logro para ver los requisitos disponibles en esta revisión y cómo se relaciona con sus títulos."
+        ]
+      },
+      {
+        "id": "alcance",
+        "title": "Cuenta y bruto",
+        "paragraphs": [
+          "El juego puede atribuir el progreso al bruto o a la cuenta. Comprueba dónde se muestra el contador y si cambiar de bruto conserva el progreso.",
+          "Los valores de esta guía describen las condiciones identificadas en el código fijado. Si la pantalla del juego indica otro estado para una función temporal, prevalece el estado activo y se debe anotar la diferencia."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "titles",
+    "slug": "titulos",
+    "title": "Títulos",
+    "summary": "Qué representan los títulos y cómo se desbloquean.",
+    "sections": [
+      {
+        "id": "unlocks",
+        "title": "Desbloqueos",
+        "paragraphs": [
+          "Los títulos decoran el perfil y se desbloquean al alcanzar umbrales de logros o condiciones particulares. No son un atributo de combate.",
+          "La rareza del logro determina umbrales generales en varios casos, pero un logro puede definir valores propios. Revisá la ficha correspondiente antes de estimar cuánto falta."
+        ]
+      },
+      {
+        "id": "scope",
+        "title": "Dónde se conserva",
+        "paragraphs": [
+          "Algunos títulos corresponden a un bruto y otros pueden reflejar progreso de cuenta. El perfil y el detalle del logro son el lugar para confirmar el alcance."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sources",
+    "slug": "fuentes",
+    "title": "Fuentes y método",
+    "summary": "De dónde salen las reglas, qué revisión se consultó y qué queda condicionado.",
+    "sections": [
+      {
+        "id": "revision",
+        "title": "Revisión consultada",
+        "paragraphs": [
+          "Las reglas de gameplay se contrastaron con el repositorio público de EternalTwin fijado en el commit fec565d6800c022e4e906255cb625603c9de4e94, versión 2.101.6. La página pública mostraba esa versión al consultar, pero no expone el SHA exacto desplegado.",
+          "Los catálogos son datos estáticos incluidos en esta guía. La wiki sigue funcionando si el juego o su API no están disponibles."
+        ]
+      },
+      {
+        "id": "method",
+        "title": "Cómo leer una afirmación",
+        "bullets": [
+          "Los valores de catálogo enlazan al archivo y símbolo que los declara.",
+          "Las reglas de combate enlazan al punto del motor donde se aplican.",
+          "Los pesos de probabilidad no se muestran como porcentajes salvo que exista un denominador confirmado.",
+          "Los horarios y disponibilidad pueden cambiar; una ficha marca las condiciones dependientes del estado actual.",
+          "El texto está redactado para jugadores y no reproduce pantallas o ilustraciones del juego."
+        ]
+      },
+      {
+        "id": "credits",
+        "title": "Créditos",
+        "paragraphs": [
+          "El Bruto y el material fuente pertenecen a EternalTwin. Esta es una guía comunitaria independiente, no oficial ni afiliada.",
+          "Código consultado: https://gitlab.com/eternaltwin/labrute/labrute-react. Juego: https://mybrute.eternaltwin.org/. Las explicaciones y el diseño son propios. Los nombres, algunas descripciones y los datos de los catálogos proceden de EternalTwin y sus colaboradores. Su código se distribuye bajo PolyForm Noncommercial 1.0.0: https://polyformproject.org/licenses/noncommercial/1.0.0/."
+        ]
+      }
+    ]
+  }
+]

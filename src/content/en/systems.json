@@ -1,0 +1,659 @@
+[
+  {
+    "id": "progression",
+    "slug": "progression",
+    "title": "Progression, Destiny, and ascension",
+    "summary": "How level and rank advance, what you choose, and what a reset keeps.",
+    "sections": [
+      {
+        "id": "level",
+        "title": "Experience and the two choices",
+        "paragraphs": [
+          "The XP needed to reach level N is floor(1.2 × N + 3): moving from level 1 to 2 costs 5 XP. Choosing subtracts that threshold from available XP. Resolve a pending level-up before returning to the arena.",
+          "The game offers two choices in random order. One increases a game-selected stat by 2; for HP it adds 12 to the HP stat. The other usually offers a weapon, skill, or pet. If the chosen perk is invalid, it instead offers increases to two different stats: +1 and +1, or +6 where one is HP.",
+          "Example: if the choices are +2 Strength and a skill, pick one. If they are +2 Strength and +1 Agility / +1 Speed, you still pick only one option. HP points change the stat and need not equal the final change in displayed health."
+        ],
+        "links": [
+          {
+            "label": "Choice generation",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/getLevelUpChoices.ts"
+          },
+          {
+            "label": "XP spent on choice",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/controllers/Brutes.ts"
+          }
+        ]
+      },
+      {
+        "id": "unlocking",
+        "title": "How weapons, skills and pets appear",
+        "paragraphs": [
+          "Creating a brute rolls starting stats and one initial weapon, skill, or pet; the initial roll retries until it finds an eligible perk. Later level-ups use relative weights for categories and entries, not direct percentages: a rejected perk may become the two-stat option.",
+          "A perk you already own can improve to tier 2 and then 3; a tier 3 perk is no longer a valid upgrade. Rusty requires Truffle; Goldie requires both Truffle and Rusty. The game limits the types owned from its restricted weapon list to 13; this is not a limit of 13 weapons across the whole catalogue.",
+          "New tier 1 boosters become less likely as you acquire more; upgrading an existing booster follows a different branch. From level 80, a roll can replace the perk with stats, and becomes more frequent at higher levels. A comment and the code disagree on Bear and Panther coexistence, so no probability is presented as confirmed."
+        ],
+        "links": [
+          {
+            "label": "Roll and restrictions",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/getRandomBonus.ts"
+          },
+          {
+            "label": "Restricted weapons",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/weapons.ts"
+          },
+          {
+            "label": "Starting brute",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/createRandomBruteStats.ts"
+          }
+        ]
+      },
+      {
+        "id": "destiny",
+        "title": "Destiny and branches",
+        "paragraphs": [
+          "Destiny stores left and right choices associated with your brute’s path. When you return to a point whose choices have been saved, the game retrieves them; reopening the screen does not reroll that branch.",
+          "A reset returns the current path to the beginning and records the previous path. When you reach a fork again, you can pick the other option and discover the choices for that path. The initial perk and ascended perks are used to rebuild the brute."
+        ],
+        "links": [
+          {
+            "label": "Stored choices",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/controllers/Brutes.ts"
+          },
+          {
+            "label": "Rebuilding and previous path",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/utils/brute/resetBrute.ts"
+          }
+        ]
+      },
+      {
+        "id": "rank",
+        "title": "Ranking up",
+        "paragraphs": [
+          "There are twelve ranks, from starting index 11 to maximum index 0. To move from a rank above 0 to the next, you need 12 minus your current index in daily tournament wins: from 11 you need 1; from 10, 2; from 1, 11. This counts tournament wins towards that promotion, not individual arena fight wins.",
+          "Meeting the requirement unlocks an action that you must confirm. Ranking up is free, reduces the index by one, resets level and path, preserves ascended perks, and grants a customization token. Tournament wins towards the next promotion return to zero. For example, moving from 11 to 10 keeps the first perk and earlier ascensions, but not the previous run’s level."
+        ],
+        "links": [
+          {
+            "label": "Win requirement",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/getWinsNeededToRankUp.ts"
+          },
+          {
+            "label": "Daily tournament victory",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/dailyJob.ts"
+          },
+          {
+            "label": "Rank-up action",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/controllers/Brutes.ts"
+          }
+        ]
+      },
+      {
+        "id": "ascension",
+        "title": "Ascend a perk",
+        "paragraphs": [
+          "At rank 0, winning 12 daily tournaments plus the number of previous ascensions unlocks ascension: the first needs 12, the second 13. Choose exactly one weapon, skill, or pet your brute owns; the action is free and adds one ascension. The perk must also have a matching choice on the current Destiny path.",
+          "The chosen perk remains as an ascended perk in later runs. The game replaces its first matching choice on the current Destiny path with a stat choice. One ascended copy contributes to the perk’s tier; later choices remain subject to the tier 3 cap.",
+          "To ascend Rusty, you must already have ascended Truffle; for Goldie, Rusty must already be ascended. Example: ascending a tier 2 skill keeps one copy, not the level of your run; you can obtain later tiers if the rules allow."
+        ],
+        "links": [
+          {
+            "label": "Ascension requirements",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/controllers/Brutes.ts"
+          },
+          {
+            "label": "Destiny replacement",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/utils/brute/removeChoiceFromDestiny.ts"
+          },
+          {
+            "label": "Rebuilding",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/utils/brute/resetBrute.ts"
+          }
+        ]
+      },
+      {
+        "id": "reset",
+        "title": "Ordinary and event resets",
+        "paragraphs": [
+          "An ordinary reset costs 100 gold; it returns the brute to the starting level and rebuilds starting stats, first perk, and ascended perks. Rank and ascensions remain. The previous path is recorded and the current path starts again; regular XP returns to zero.",
+          "Example: a regular level 8 brute at rank 10 returns to level 1, keeps rank 10 and ascended perks, but loses its level and unascended perks from that run. The regular fight allowance resets to its calculated maximum.",
+          "An event brute gets three free resets; later ones cost 100 gold. Its XP is restored as the total XP from the previous run and the controller does not reset its fight allowance. Event rules and its level cap still apply."
+        ],
+        "links": [
+          {
+            "label": "Reset cost",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/getResetCost.ts"
+          },
+          {
+            "label": "Reset effects",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/utils/brute/resetBrute.ts"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "arena",
+    "slug": "arena",
+    "title": "Arena, opponents, and replays",
+    "summary": "What happens before and after a fight, how to read history, and when the daily allowance renews.",
+    "sections": [
+      {
+        "id": "opponents",
+        "title": "Choosing an opponent",
+        "paragraphs": [
+          "The arena offers opponents for the selected brute. The list can fill open slots with replacement opponents when there are not enough candidates, so a visible opponent does not always mean unlimited manual matchmaking.",
+          "Level and the gap to an opponent affect selection and XP. Fights resolve automatically: the player’s decisions happen beforehand, when choosing an opponent, and during progression."
+        ]
+      },
+      {
+        "id": "allowance",
+        "title": "Available fights",
+        "paragraphs": [
+          "The ordinary allowance is six fights per day and renews by UTC day. Bandage adds two available fights if the brute has the skill.",
+          "Tournaments, events, and other formats can spend, return, or avoid the same allowance. Check the mode’s rule before treating a fight as an arena fight."
+        ]
+      },
+      {
+        "id": "experience",
+        "title": "Experience in the regular arena",
+        "paragraphs": [
+          "The difference is your level minus the opponent’s level. A win with a difference of up to 2 grants 2 XP; a win with a difference from 3 to 10 grants 1 XP. A loss with a difference of up to 10 grants 1 XP. If your brute exceeds the opponent by more than 10 levels, both a win and a loss grant 0 XP.",
+          "For example, a win at difference 2 grants 2 XP; at 3 or 10 it grants 1 XP; at 11 it grants 0 XP. This applies to a valid regular arena fight, not a tournament or event brute."
+        ],
+        "links": [
+          {
+            "label": "XP rule in the reviewed code",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/controllers/Fights.ts#L208"
+          }
+        ]
+      },
+      {
+        "id": "replay",
+        "title": "Reading a replay",
+        "bullets": [
+          "Follow who has initiative and how long it takes them to act again.",
+          "Identify the weapon each brute is using and whether the action is a strike or a throw.",
+          "For defence, distinguish counter, block, evade, and deflection: each has different conditions.",
+          "Review states, damage, weapon changes, and pet actions before attributing the result to one stat."
+        ]
+      },
+      {
+        "id": "history",
+        "title": "History and stats",
+        "paragraphs": [
+          "History helps you return to a fight and review its result. Playback options, speed, favourites, and statistics are viewing tools; they do not change damage or brute progression.",
+          "A replay can expire or become unavailable under the storage rules. Saving a favourite does not change the original result."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rankings",
+    "slug": "rankings",
+    "title": "Rank, Elo, and leaderboards",
+    "summary": "Three ways to measure progress, each with different rules.",
+    "sections": [
+      {
+        "id": "measures",
+        "title": "Do not confuse rank, position, and Elo",
+        "bullets": [
+          "Level reflects XP accumulated during the brute’s run.",
+          "Rank advances through wins and can unlock a reset.",
+          "Position is the place a brute or account holds on a leaderboard at the time you check.",
+          "Elo is a rating that changes according to the mode using it."
+        ]
+      },
+      {
+        "id": "updates",
+        "title": "What to check on a leaderboard",
+        "paragraphs": [
+          "Each leaderboard can measure a different activity, use its own period, and update at a different time. The relevant screen provides context and the active period.",
+          "An arena win does not necessarily cause the same change as a tournament or clan-war win. Check the mode rather than inferring one global rule from a single leaderboard."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tournaments",
+    "slug": "tournaments",
+    "title": "Tournaments",
+    "summary": "How daily, global, unlimited, and special tournament formats differ.",
+    "sections": [
+      {
+        "id": "daily",
+        "title": "Daily tournament",
+        "paragraphs": [
+          "The daily tournament groups eligible brutes into rounds. Progress depends on winning each match; registration, closing time, and the prize are shown on the tournament screen.",
+          "Tournament wins can count for specific conditions such as rank, although not every tournament fight grants arena XP or uses an arena fight allowance.",
+          "Registering an owned regular brute enters it for the next UTC day. If it has rank-up available, it must resolve that first. The daily tournament winner receives 100 gold and a tournament win towards rank; each round has its own fight record."
+        ],
+        "links": [
+          {
+            "label": "Registration",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/controllers/Tournaments.ts"
+          },
+          {
+            "label": "Outcome and reward",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/dailyJob.ts"
+          },
+          {
+            "label": "Reward constants",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/constants.ts"
+          }
+        ]
+      },
+      {
+        "id": "global",
+        "title": "Global tournament",
+        "paragraphs": [
+          "The global tournament gathers participants according to its window and announced rules. History shows the rounds and lets you follow progress when no fight is immediately available.",
+          "A prize can be credited after the phase is resolved. Global standings should not be confused with a brute’s personal rank."
+        ]
+      },
+      {
+        "id": "unlimited",
+        "title": "Unlimited global and custom tournaments",
+        "paragraphs": [
+          "The unlimited format has its own access requirements and prizes. Check current availability in the game: a type declared in the data does not guarantee that registration is open.",
+          "`CUSTOM` appears as a data type. The reviewed code does not confirm general public access to create or play custom tournaments; availability is marked pending, not promised as a feature."
+        ]
+      },
+      {
+        "id": "rewards",
+        "title": "Before registering",
+        "bullets": [
+          "Read eligibility, deadline, opponents, and round count on the tournament screen.",
+          "Check which fights the mode consumes and when XP or gold is credited.",
+          "Use the tournament’s own history to verify results and payouts.",
+          "Event bonuses and rules can change the normal schedule."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "battle-royale",
+    "slug": "battle-royale",
+    "title": "Battle Royale",
+    "summary": "An event with its own brute and progression; it is not a regular arena.",
+    "sections": [
+      {
+        "id": "character",
+        "title": "Event brute",
+        "paragraphs": [
+          "Battle Royale creates or uses a brute associated with the event. Read its progress, level limit, XP, and fight allowance on the event screen; do not assume it replaces your usual brute’s history.",
+          "The event can include registration and a tournament phase with eliminations. Dates and active status depend on the game calendar.",
+          "Each account can create one brute for the event while it is in its starting phase. The maximum level is drawn between 20 and 120 when the event is created."
+        ],
+        "links": [
+          {
+            "label": "Creation and entry",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/controllers/Brutes.ts"
+          },
+          {
+            "label": "Event schedule",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/dailyJob.ts"
+          }
+        ]
+      },
+      {
+        "id": "progress",
+        "title": "Follow the phase and reward",
+        "bullets": [
+          "Check whether registration is open and which brute is participating.",
+          "Review the event’s level limit and fight allowance.",
+          "Follow rounds and elimination in event history.",
+          "Check the final prize and payout timing before comparing it with an arena reward."
+        ],
+        "paragraphs": [
+          "An event brute has a base allowance of 10 fights per day; Bandage adds 2 if present. In a valid arena fight below the level cap, a win awards the XP needed for the next level and a loss awards half, rounded up. At the event level cap, these fights award 0 XP.",
+          "The daily job starts the tournament at least two days after the event date if there are participants, then advances through elimination rounds. With no participants, it moves the date by one day. At the end, the winner becomes a regular brute, is reset for free, and receives the victory achievement; the others are marked for deletion three days later. A three-day pause follows the end before the next event is created."
+        ],
+        "links": [
+          {
+            "label": "Tournament phases and outcome",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/dailyJob.ts"
+          }
+        ]
+      },
+      {
+        "id": "status",
+        "title": "Availability",
+        "paragraphs": [
+          "The `battleRoyale` type in code does not mean that the event runs all year. This guide describes the format in the reviewed version; the game’s current calendar decides whether it can be played today."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "clans",
+    "slug": "clans",
+    "title": "Clans",
+    "summary": "How to join, coordinate a clan, and understand its points.",
+    "sections": [
+      {
+        "id": "join",
+        "title": "Create or join",
+        "paragraphs": [
+          "A clan groups players and their brutes for shared activities. Slots, applications, and entry requirements are shown on the clan page.",
+          "Before leaving a clan or changing a role, check whether an ongoing war or activity limits the action.",
+          "To create a clan, choose a brute you own that is not an event brute or already in a clan. The name must contain 3–50 characters, be available, and pass name restrictions. The founder becomes master and the first boss is Cerberus.",
+          "Starting capacity is 10 brutes and can increase by defeating bosses, up to 50."
+        ],
+        "links": [
+          {
+            "label": "Clan creation",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/controllers/Clans.ts"
+          },
+          {
+            "label": "Starting capacity",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/prisma/schema.prisma"
+          }
+        ]
+      },
+      {
+        "id": "roles",
+        "title": "Roles and permissions",
+        "paragraphs": [
+          "Roles determine who can manage members, accept applications, organize wars, and use other clan actions. Permissions are specific: a coordinating role does not automatically grant every permission."
+        ]
+      },
+      {
+        "id": "points",
+        "title": "Points and standings",
+        "paragraphs": [
+          "Collective points are calculated from eligible activities. Clan standings and individual position are different systems; check the period and rule shown for each."
+        ]
+      },
+      {
+        "id": "activities",
+        "title": "Wars and bosses",
+        "paragraphs": [
+          "Wars require coordination and fighter selection. To challenge the boss, the brute must belong to the clan and have a fight available; the challenge consumes a fight. The ticket awarded on defeat is not checked or consumed to start that challenge in this revision."
+        ],
+        "links": [
+          {
+            "label": "Boss challenge",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/controllers/Clans.ts"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "clan-wars",
+    "slug": "wars",
+    "title": "Clan wars",
+    "summary": "Friendly and official challenges, participants, and rounds.",
+    "sections": [
+      {
+        "id": "types",
+        "title": "Friendly and official",
+        "paragraphs": [
+          "The game distinguishes friendly and official wars. Friendly wars let clans fight each other; official wars have eligibility, scheduling, and competitive rewards.",
+          "Requirements, combatant limits, and the actions to declare or accept a war depend on its type. The active war page shows its phase and participants."
+        ]
+      },
+      {
+        "id": "participants",
+        "title": "Choosing fighters",
+        "paragraphs": [
+          "A clan registers or activates participating brutes. Selection may close when a round starts, so coordinate which brute contributes each fight before confirming.",
+          "The configured maximum is seven fighters per clan. If none are selected for a side, the daily job can choose eligible members at random."
+        ],
+        "links": [
+          {
+            "label": "War resolution",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/dailyJob.ts"
+          },
+          {
+            "label": "Participant limit",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/constants.ts"
+          }
+        ]
+      },
+      {
+        "id": "rounds",
+        "title": "Rounds and points",
+        "paragraphs": [
+          "A war advances through matches and rounds. Results feed the collective score and can affect clan points or prizes; they do not automatically count as arena XP.",
+          "Check which match is pending, which result has counted, and what prize is credited when the war closes.",
+          "When an official war closes, the winning clan receives 1,000 points; the Elo update applies to official wars according to the outcome."
+        ],
+        "links": [
+          {
+            "label": "Official war rewards",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/dailyJob.ts"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "economy",
+    "slug": "economy",
+    "title": "Gold and economy",
+    "summary": "What gold is used for and which activities can award it.",
+    "sections": [
+      {
+        "id": "balance",
+        "title": "Balance and sources",
+        "paragraphs": [
+          "Gold is held by the account and can be spent on available brute actions. Sources include prizes and specific activities; amounts and requirements can depend on mode or result.",
+          "Do not count a reward before the game credits it. Activity history or the relevant screen can confirm the balance change."
+        ]
+      },
+      {
+        "id": "spending",
+        "title": "Common costs",
+        "bullets": [
+          "Creating another brute is free while a slot is available. Otherwise the game calculates a cost to expand the limit; the amount depends on how many brutes you own.",
+          "A regular reset costs 100 gold. Event brutes have three free resets; later resets cost 100.",
+          "Tickets and inventory items are consumed according to the action that uses them.",
+          "Customization and other features can have their own requirements."
+        ],
+        "links": [
+          {
+            "label": "Creation cost",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/getGoldNeededForNewBrute.ts"
+          },
+          {
+            "label": "Reset cost",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/getResetCost.ts"
+          }
+        ]
+      },
+      {
+        "id": "decision",
+        "title": "Before spending",
+        "paragraphs": [
+          "Check the current cost, which brute is affected, and what progress is preserved. An irreversible action should show its consequences and remaining balance before confirmation."
+        ]
+      },
+      {
+        "id": "sacrifice",
+        "title": "Sacrificing a brute",
+        "paragraphs": [
+          "Sacrifice deletes the brute and credits its account with gold based on level, rank, and ascensions; an event brute is worth 0. It cannot be sacrificed on its UTC creation day or while it is a clan master. Its pupils lose their master link."
+        ],
+        "links": [
+          {
+            "label": "Sacrifice rule",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/controllers/Brutes.ts"
+          },
+          {
+            "label": "Brute value",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/brute/getBruteGoldValue.ts"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "inventory",
+    "slug": "inventory",
+    "title": "Inventory",
+    "summary": "Account items, consumables, and where to use them.",
+    "sections": [
+      {
+        "id": "read",
+        "title": "How to read an item",
+        "paragraphs": [
+          "An item can belong to the account or be used in a specific activity. Its details explain how it is obtained, whether it is consumed, and which screen activates it.",
+          "Not everything called an item is combat equipment: some entries save a favourite, change cosmetics, or unlock an encounter."
+        ]
+      },
+      {
+        "id": "items",
+        "title": "Items in this review",
+        "bullets": [
+          "Boss ticket: awarded when a boss is defeated; the reviewed challenge consumes a fight and does not check this ticket. Its later use remains unconfirmed.",
+          "Favourite fight: saves a fight for easier access; it does not change the result.",
+          "Visual reset: restores a visual customization.",
+          "Name change: requests a name change subject to game rules.",
+          "Customization token: unlocks a visual option subject to its conditions."
+        ]
+      },
+      {
+        "id": "scope",
+        "title": "Check the scope",
+        "paragraphs": [
+          "Before using an item, check whether it applies to a brute or the entire account, whether it is consumed, and whether the action can be undone. Available inventory can change after this review."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dojo",
+    "slug": "dojo",
+    "title": "Dojo and apprentices",
+    "summary": "How the master–apprentice link works and what its progress represents.",
+    "sections": [
+      {
+        "id": "apprentice",
+        "title": "What is an apprentice?",
+        "paragraphs": [
+          "A pupil is linked to a master when a brute is created with a valid master; the pupil count increases. The dojo records that relationship, separate from level, fight XP, and rank.",
+          "Milestones, limits, and rewards appear in the dojo section. Historical XP help or activity bonuses should not be confused with permanent stat growth."
+        ],
+        "links": [
+          {
+            "label": "Pupil creation",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/server/src/controllers/Brutes.ts"
+          }
+        ]
+      },
+      {
+        "id": "milestones",
+        "title": "Check milestones",
+        "bullets": [
+          "Review which apprentice counts and which action creates the link.",
+          "Separate reached milestones from rewards that still need to be claimed.",
+          "Check whether a limit applies to the brute, account owner, or dojo."
+        ],
+        "paragraphs": [
+          "Dojo ranks are reached at 5, 10, 15, 20, 25, 30, and 50 pupils. The game uses these milestones for dojo rank and presentation; do not assume pupils grant combat XP without a current rule confirming it."
+        ],
+        "links": [
+          {
+            "label": "Dojo thresholds",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/core/src/constants.ts"
+          },
+          {
+            "label": "Rank calculation",
+            "href": "https://gitlab.com/eternaltwin/labrute/labrute-react/-/blob/fec565d6800c022e4e906255cb625603c9de4e94/client/src/utils/dojo.ts"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "achievements",
+    "slug": "achievements",
+    "title": "Achievements",
+    "summary": "Progress, rarity, scope, and associated titles.",
+    "sections": [
+      {
+        "id": "progress",
+        "title": "Each achievement has a condition",
+        "paragraphs": [
+          "Every achievement tracks a specific condition. Some can progress once per fight; others count wins, uses, items, modes, or accumulated actions.",
+          "Rarity identifies an achievement category. It does not by itself represent remaining effort, reward, or completion percentage."
+        ]
+      },
+      {
+        "id": "titles",
+        "title": "Title thresholds",
+        "paragraphs": [
+          "Many achievements have five title thresholds. Requirements can be specific to an achievement or inherited from its general rarity; unique brute titles use different rules.",
+          "Open an achievement entry to see the requirements available in this review and its relationship to titles."
+        ]
+      },
+      {
+        "id": "scope",
+        "title": "Account or brute",
+        "paragraphs": [
+          "The game can attribute progress to a brute or an account. Check where the counter appears and whether changing brutes preserves the progress.",
+          "This guide describes conditions identified in the pinned code revision. If the game screen shows a different state for a temporary feature, the active state takes precedence and the difference should be recorded."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "titles",
+    "slug": "titles",
+    "title": "Titles",
+    "summary": "What titles represent and how they are unlocked.",
+    "sections": [
+      {
+        "id": "unlock",
+        "title": "Unlocks",
+        "paragraphs": [
+          "Titles decorate a profile and unlock after reaching achievement thresholds or meeting special conditions. They are not a combat stat.",
+          "Achievement rarity determines general thresholds in many cases, but an achievement can set its own values. Check the entry before estimating what remains."
+        ]
+      },
+      {
+        "id": "scope",
+        "title": "Where they are kept",
+        "paragraphs": [
+          "Some titles belong to a brute and others can reflect account progress. The profile and achievement details are the places to confirm their scope."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sources",
+    "slug": "sources",
+    "title": "Sources and method",
+    "summary": "Where the rules come from, which revision was consulted, and what remains conditional.",
+    "sections": [
+      {
+        "id": "revision",
+        "title": "Reviewed revision",
+        "paragraphs": [
+          "Gameplay rules were checked against EternalTwin’s public repository at commit fec565d6800c022e4e906255cb625603c9de4e94, version 2.101.6. The public game showed that version when checked, but does not expose its exact deployed SHA.",
+          "Catalogues are static data bundled with this guide. The wiki continues to work if the game or its API is unavailable."
+        ]
+      },
+      {
+        "id": "method",
+        "title": "How to read a claim",
+        "bullets": [
+          "Catalogue values link to the file and symbol that declares them.",
+          "Combat rules link to the engine location where they are applied.",
+          "Probability weights are not displayed as percentages unless the denominator is confirmed.",
+          "Schedules and availability can change; entries label conditions that depend on current state.",
+          "Text is written for players and does not reproduce game screens or illustrations."
+        ]
+      },
+      {
+        "id": "credits",
+        "title": "Credits",
+        "paragraphs": [
+          "La Brute and the source material belong to EternalTwin. This is an independent community guide; it is not official or affiliated.",
+          "Code reviewed: https://gitlab.com/eternaltwin/labrute/labrute-react. Game: https://mybrute.eternaltwin.org/. Explanations and design are original. Catalog names, some descriptions, and game data come from EternalTwin and its contributors. Their code is distributed under PolyForm Noncommercial 1.0.0: https://polyformproject.org/licenses/noncommercial/1.0.0/."
+        ]
+      }
+    ]
+  }
+]

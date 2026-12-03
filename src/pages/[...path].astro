@@ -4,6 +4,7 @@ import ArticleSections from '../components/ArticleSections.astro';
 import EntityDetail from '../components/EntityDetail.astro';
 import SearchBox from '../components/SearchBox.astro';
 import WeaponCompare from '../components/WeaponCompare.astro';
+import CatalogFilter from '../components/CatalogFilter.astro';
 import { routes, getAlternate, catalogList, catalogRoot, statList, ui } from '../lib/site-data';
 export function getStaticPaths() { return routes.map((route) => ({ params: { path: route.path }, props: { route } })); }
 const { route } = Astro.props;
@@ -13,19 +14,27 @@ const base = import.meta.env.BASE_URL;
 const href = (path: string) => `${base}${path.replace(/^\/+/, '')}/`;
 const alternate = getAlternate(route);
 const entity = route.entity;
-const title = entity?.title ?? entity?.localized?.[locale]?.label ?? (route.kind === 'home' ? t.home : route.kind === 'stats' ? t.stats : route.kind === 'compare' ? t.compare : route.kind === 'search' ? t.search : (t as any)[route.category ?? ""] ?? t.catalog);
+const anchorMap: Record<string, string> = {};
+if (entity?.sections && alternate?.entity?.sections) {
+  for (const [index, section] of entity.sections.entries()) {
+    const other = alternate.entity.sections[index];
+    if (other?.id) anchorMap[section.id] = other.id;
+  }
+}
+const title = entity?.title ?? entity?.localized?.[locale]?.label ?? (route.kind === 'home' ? t.home : route.kind === 'stats' ? t.stats : route.kind === 'compare' ? t.compare : route.kind === 'search' ? t.search : (t as any)[route.category === "modifiers" ? "catalogModifiers" : route.category ?? ""] ?? t.catalog);
 const catalog = route.category ? catalogList(route.category) : [];
 const detailRoute = (category: string, item: any) => routes.find((r) => r.locale === locale && r.kind === 'entity' && r.category === category && r.id === item.id);
 ---
-<SiteLayout locale={locale} title={title} description={entity?.summary} routePath={route.path} alternatePath={alternate?.path}>
+<SiteLayout locale={locale} title={title} description={entity?.summary ?? (route.kind === 'entity' ? (locale === 'es' ? `Ficha de ${title}: datos y mecánicas de El Bruto.` : `${title}: stats and mechanics in La Brute.`) : undefined)} routePath={route.path} alternatePath={alternate?.path} anchorMap={anchorMap}>
+{!['home','entity'].includes(route.kind) && <nav class="breadcrumbs" aria-label={locale === 'es' ? 'Ruta de navegación' : 'Breadcrumb'}><a href={href(locale)}>{t.home}</a><span aria-hidden="true">/</span><span aria-current="page">{title}</span></nav>}
 {route.kind === 'home' && <div data-pagefind-body>
   <section class="hero"><div class="hero-copy"><p class="eyebrow">{locale === 'es' ? 'La guía de juego de EternalTwin' : 'The EternalTwin gameplay guide'}</p><h1>{t.homeTitle}</h1><p class="hero-intro">{t.homeIntro}</p><a class="button-primary" href={href(locale === 'es' ? 'es/empezar' : 'en/getting-started')}>{t.firstFight}</a><SearchBox locale={locale} base={base} action={locale === 'es' ? 'es/buscar' : 'en/search'} ui={t} /></div><div class="hero-illustration"><p class="section-eyebrow">{t.topics}</p>{statList(locale).slice(0,4).map((stat: any) => <a class="illustration-line" href={href(routes.find((r) => r.locale === locale && r.kind === 'stat' && r.id === stat.id)!.path)}><span class="illustration-symbol">{stat.title.slice(0,1)}</span><span class="illustration-name">{stat.title}</span><span aria-hidden="true">→</span></a>)}</div></section>
-  <section class="section-block"><h2>{t.explore}</h2><div class="category-grid">{routes.filter((r) => r.locale === locale && (r.kind === 'catalog' || r.kind === 'system')).map((r) => <a class="category-card" href={href(r.path)}><span class="card-mark">↗</span><h3>{r.entity?.title ?? (t as any)[r.category ?? ''] ?? r.category}</h3><p>{r.entity?.summary ?? t.catalog}</p></a>)}</div></section>
+  <section class="section-block"><h2>{t.explore}</h2><div class="category-grid">{routes.filter((r) => r.locale === locale && (r.kind === 'catalog' || r.kind === 'system')).map((r) => <a class="category-card" href={href(r.path)}><span class="card-mark">↗</span><h3>{r.entity?.title ?? (t as any)[r.category === 'modifiers' ? 'catalogModifiers' : r.category ?? ''] ?? r.category}</h3><p>{r.entity?.summary ?? t.catalog}</p></a>)}</div></section>
 </div>}
 {route.kind === 'entity' && <EntityDetail entity={entity} category={route.category} locale={locale} base={base} />}
 {['article','system','stat','sources'].includes(route.kind) && <article data-pagefind-body><header class="page-heading"><p class="eyebrow">{t.siteName}</p><h1>{entity.title}</h1><p class="lead">{entity.summary}</p></header><div class="article-layout"><ArticleSections content={entity} locale={locale} base={base} /></div></article>}
 {route.kind === 'stats' && <div data-pagefind-body><header class="page-heading"><p class="eyebrow">{t.catalog}</p><h1>{t.stats}</h1><p class="lead">{t.statsIntro}</p></header><div class="entity-grid">{statList(locale).map((item: any) => <a class="entity-link" href={href(routes.find((r) => r.locale === locale && r.kind === 'stat' && r.id === item.id)!.path)}><span><span class="entity-name">{item.title}</span><br /><span class="entity-detail">{item.summary}</span></span><span aria-hidden="true">→</span></a>)}</div></div>}
-{route.kind === 'catalog' && <div data-pagefind-body><header class="page-heading"><p class="eyebrow">{t.catalog} · {catalog.length} {t.entries}</p><h1>{title}</h1><p class="lead">{(t as any)[`${route.category}Intro`] ?? t.catalog}</p>{route.category === 'weapons' && <a class="button-secondary" href={href(locale === 'es' ? 'es/armas/comparar' : 'en/weapons/compare')}>{t.compare}</a>}</header><div class="entity-grid">{catalog.map((item: any) => { const target = detailRoute(route.category ?? "", item); return target && <a class="entity-link" href={href(target.path)}><span><span class="entity-name">{item.localized?.[locale]?.label ?? item.id}</span>{item.types && <><br /><span class="entity-detail">{item.types.join(' · ')}</span></>}</span><span aria-hidden="true">→</span></a>; })}</div></div>}
+{route.kind === 'catalog' && <div data-pagefind-body><header class="page-heading"><p class="eyebrow">{t.catalog} · {catalog.length} {t.entries}</p><h1>{title}</h1><p class="lead">{(t as any)[`${route.category}Intro`] ?? t.catalog}</p>{route.category === 'weapons' && <a class="button-secondary" href={href(locale === 'es' ? 'es/armas/comparar' : 'en/weapons/compare')}>{t.compare}</a>}</header><CatalogFilter category={route.category} locale={locale} items={catalog} base={base} /></div>}
 {route.kind === 'search' && <div><header class="page-heading"><h1>{t.searches}</h1><p class="lead">{t.searchFallback}</p></header><SearchBox locale={locale} base={base} action={route.path} ui={t} /><div class="inline-links">{['stats','weapons','skills','pets'].map((category) => <a class="button-secondary" href={href(category === 'stats' ? (locale === 'es' ? 'es/atributos' : 'en/stats') : catalogRoot(category, locale))}>{(t as any)[category]}</a>)}</div></div>}
 {route.kind === 'compare' && <div><header class="page-heading"><h1>{t.compare}</h1><p class="lead">{t.compareIntro}</p></header><WeaponCompare locale={locale} /></div>}
 </SiteLayout>
